@@ -589,6 +589,7 @@ function fnPrintHtmlHeader {
         <th class='cell-no cell-no-without-indent toggle-indent clickable'>No.</th>
                               <th class='cell-no cell-no-with-indent toggle-indent clickable'>No.</th>
         <th class='cell-obj'>Object</th>      
+        <th class='cell-obj'>Child Object</th>      
         <th class='cell-desc'>Description</th>      
         <th class='cell-lib'>Library</th>                       
         <th class='cell-type cell-hide'>Type</th>
@@ -620,15 +621,18 @@ function fnPrintHtmlRow {
         [hashtable]$repeatedPrograms,
         [string]$parent_id = $null
     )
- 
+ #!!!
     # determine line number shown on screen
     if ($row.WHOTYP -in $programTypes) {
         $programNumberShownToUser = $program_number
-        $parent = ""
+$row
+        $parent = $row.WHFNAM 
+        $child = ""
     }
     else {
         $programNumberShownToUser = '' 
-        $parent = $row.WHPNAM + ' &rarr; '
+        $parent = $row.WHPNAM + ' &rarr; '        
+        $child = $row.WHFNAM   
     }
                
     $maxDepthMessage = ''
@@ -701,7 +705,7 @@ function fnPrintHtmlRow {
     $odldat = fnConvertMMDDYYToDate (fnCheckNull $objectInfo 'ODLDAT')
     $odudat = fnConvertMMDDYYToDate (fnCheckNull $objectInfo 'ODUDAT')
     $odcdat = fnConvertMMDDYYToDate (fnCheckNull $objectInfo 'ODCDAT')
-               
+#!!!               
     $html_row = @"
     <tr class='table-row' 
         data-usage='$(fnGetUsageDescription $row.WHFUSG)'
@@ -717,7 +721,8 @@ function fnPrintHtmlRow {
         <td class='cell-toggle'><$tag class='$toggleClass' data-id='$programNumberShownToUser'>$plusMinus</$tag></td>
         <td class='cell-no-without-indent'>$programNumberShownToUser</td>
             <td class='cell-no-with-indent'><span class='courier-text hide-by-default'> $indent</span> $programNumberShownToUser</td>
-            <td>$parent $($row.WHFNAM)</td>
+            <td>$parent</td>
+            <td>$child</td>
         <td class='cell-desc'>$odobtx $maxDepthMessage $repeatedProgramMessage</td>                  
         <td>$($row.WHLNAM)</td>                     
         <td>$(fnGetType $($row.WHOTYP))</td>
