@@ -1,0 +1,147 @@
+digraph ProgramHierarchy {
+
+    graph [
+        rankdir=TB,
+        bgcolor="white",
+        pad=0.5,
+        nodesep=0.5,
+        ranksep=0.8,
+        splines=polyline,
+        concentrate=false
+    ];
+
+    node [
+        fontname="Arial",
+        fontsize=10,
+        margin="0.15,0.10"
+    ];
+
+    edge [
+        fontname="Arial",
+        fontsize=8,
+        arrowsize=0.7
+    ];
+    "SALESHST" [
+        label="SALESHST\nSales history\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "SALESSUM" [
+        label="SALESSUM\nMonthly summaries\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "SALESDSPF" [
+        label="SALESDSPF\nFILE",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#F4CCCC"
+    ];
+    "COSALESR" [
+        label="COSALESR\nSales Analysis Reports\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+        "COSALESR" -> "SALESHST" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "COSALESR" -> "SALESSUM" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "COSALESR" -> "SALESDSPF" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+
+    subgraph cluster_legend {
+    
+        label="IBM i Object Types";        
+        fontsize=10;
+        fontname="Arial";
+        color="#CCCCCC";
+        rankdir=LR;
+        ranksep=0.015;
+        nodesep=0.015;
+
+        legend_program [
+            label="Program",
+            shape="box",
+            style="rounded,filled",
+            fillcolor="#D9EAF7"
+        ];
+
+        legend_srvpgm [
+            label="Service Program",
+            shape="box",
+            style="rounded,filled",
+            fillcolor="#E4D5F5"
+        ];
+
+        legend_pf [
+            label="Physical File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#F4CCCC"
+        ];
+
+        legend_lf [
+            label="Logical File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#e8c4c4"
+        ];
+
+        legend_dspf [
+            label="Display File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#D9EAD3"
+        ];        
+
+        legend_call [
+            label="Solid = Program CALL",
+            shape="plaintext"
+        ];
+
+        legend_use [
+            label="Dashed = File USE",
+            shape="plaintext"
+        ];
+
+        legend_program -> legend_srvpgm [
+            style="invis"
+        ];
+
+        legend_srvpgm -> legend_pf [
+            style="invis"
+        ];
+
+        legend_pf -> legend_lf [
+            style="invis"
+        ];
+
+        legend_lf -> legend_dspf [
+            style="invis"
+        ];
+
+        legend_dspf -> legend_call [
+            style="invis"
+        ];
+
+        legend_call -> legend_use [
+            style="invis"
+        ];
+    }
+
+}

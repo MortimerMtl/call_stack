@@ -1,0 +1,940 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS934P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS934P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Display Users</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> QSYDSUPB</div>
+        <div><b>Fields:</b> 101</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>UPDCEN</td>
+    <td class='altname'>UPDCEN</td>
+    <td class='desc'>Display century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Display/Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPDDAT</td>
+    <td class='altname'>UPDDAT</td>
+    <td class='desc'>Display date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Display/Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPDTIM</td>
+    <td class='altname'>UPDTIM</td>
+    <td class='desc'>Display time</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Display/Time/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSYST</td>
+    <td class='altname'>UPSYST</td>
+    <td class='desc'>System</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>8</td>
+    <td>System//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUPRF</td>
+    <td class='altname'>UPUPRF</td>
+    <td class='desc'>User Profile Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>User//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUSCL</td>
+    <td class='altname'>UPUSCL</td>
+    <td class='desc'>User class</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>User/Class/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPDSIN</td>
+    <td class='altname'>UPDSIN</td>
+    <td class='desc'>Display sign-on information</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>7</td>
+    <td>Display Sign-on/Information/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPWCC</td>
+    <td class='altname'>UPPWCC</td>
+    <td class='desc'>Password change century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Password/Change Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPWCD</td>
+    <td class='altname'>UPPWCD</td>
+    <td class='desc'>Password change date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Password/Change Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPWCT</td>
+    <td class='altname'>UPPWCT</td>
+    <td class='desc'>Password change time</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Password/Change Time/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPWEI</td>
+    <td class='altname'>UPPWEI</td>
+    <td class='desc'>Password expiration interval</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>Password/Expiration Interval/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPWEX</td>
+    <td class='altname'>UPPWEX</td>
+    <td class='desc'>Password set expired by command</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>4</td>
+    <td>Password Set/Expired/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPWON</td>
+    <td class='altname'>UPPWON</td>
+    <td class='desc'>Password is *NONE: *YES or *NO</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>4</td>
+    <td>Password/is *NONE/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPSOC</td>
+    <td class='altname'>UPPSOC</td>
+    <td class='desc'>Previous sign-on century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Previous Sign-on/Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPSOD</td>
+    <td class='altname'>UPPSOD</td>
+    <td class='desc'>Previous sign-on date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Previous Sign-on/Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPSOT</td>
+    <td class='altname'>UPPSOT</td>
+    <td class='desc'>Previous sign-on time</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Previous Sign-on/Time/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPNVSA</td>
+    <td class='altname'>UPNVSA</td>
+    <td class='desc'>Verifications not valid</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>Verifications/Not Valid/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPLDVS</td>
+    <td class='altname'>UPLDVS</td>
+    <td class='desc'>Limit device sessions</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>7</td>
+    <td>Limit Device/Sessions/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSPAU</td>
+    <td class='altname'>UPSPAU</td>
+    <td class='desc'>Special authorities</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>150</td>
+    <td>Special/Authorities/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPMXST</td>
+    <td class='altname'>UPMXST</td>
+    <td class='desc'>Max storage</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>Max/Storage/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPMXSU</td>
+    <td class='altname'>UPMXSU</td>
+    <td class='desc'>Storage used</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>Storage/Used/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPRLT</td>
+    <td class='altname'>UPPRLT</td>
+    <td class='desc'>Priority limit</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Priority/Limit/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPINPG</td>
+    <td class='altname'>UPINPG</td>
+    <td class='desc'>Initial Program</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Initial/Program/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPINPL</td>
+    <td class='altname'>UPINPL</td>
+    <td class='desc'>Initial program library</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Initial Program/Library/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPJBDS</td>
+    <td class='altname'>UPJBDS</td>
+    <td class='desc'>Job description</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Job/Description/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPJBDL</td>
+    <td class='altname'>UPJBDL</td>
+    <td class='desc'>Job description library</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Job Description/Library/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPOWNR</td>
+    <td class='altname'>UPOWNR</td>
+    <td class='desc'>Owner</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Owner//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPGRPF</td>
+    <td class='altname'>UPGRPF</td>
+    <td class='desc'>Group profile</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Group/Profile/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPGRAU</td>
+    <td class='altname'>UPGRAU</td>
+    <td class='desc'>Group authority</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Group/Authority/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPGRPI</td>
+    <td class='altname'>UPGRPI</td>
+    <td class='desc'>Group profile indicator: *YES or *NO</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>4</td>
+    <td>Group Profile/Indicator/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPACCD</td>
+    <td class='altname'>UPACCD</td>
+    <td class='desc'>Accounting code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>15</td>
+    <td>Accounting/code/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPMGQU</td>
+    <td class='altname'>UPMGQU</td>
+    <td class='desc'>Message queue</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Message/Queue/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPMGQL</td>
+    <td class='altname'>UPMGQL</td>
+    <td class='desc'>Message queue library</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Message Queue/Library/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPOTQU</td>
+    <td class='altname'>UPOTQU</td>
+    <td class='desc'>Output queue</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Output/Queue/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPOTQL</td>
+    <td class='altname'>UPOTQL</td>
+    <td class='desc'>Output Queue library</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Output Queue/Library/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPTEXT</td>
+    <td class='altname'>UPTEXT</td>
+    <td class='desc'>Text description</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>50</td>
+    <td>Text//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSPEN</td>
+    <td class='altname'>UPSPEN</td>
+    <td class='desc'>Special environment</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Special/Environment/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCRLB</td>
+    <td class='altname'>UPCRLB</td>
+    <td class='desc'>Current library</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Current/Library/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPINMN</td>
+    <td class='altname'>UPINMN</td>
+    <td class='desc'>Initial menu</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Initial/Menu/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPINML</td>
+    <td class='altname'>UPINML</td>
+    <td class='desc'>Initial menu library</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Initial Menu/Library/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPLTCP</td>
+    <td class='altname'>UPLTCP</td>
+    <td class='desc'>Limited capability</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Limited/Capability/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPDLVY</td>
+    <td class='altname'>UPDLVY</td>
+    <td class='desc'>Message queue delivery</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Delivery//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSVRT</td>
+    <td class='altname'>UPSVRT</td>
+    <td class='desc'>Message queue severity</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>Severity//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPRDV</td>
+    <td class='altname'>UPPRDV</td>
+    <td class='desc'>Printer device</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Printer/Device/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPATPG</td>
+    <td class='altname'>UPATPG</td>
+    <td class='desc'>Attention Program</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Attention/Program/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPATPL</td>
+    <td class='altname'>UPATPL</td>
+    <td class='desc'>Attention program library</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Attention Program/Library/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUSOP</td>
+    <td class='altname'>UPUSOP</td>
+    <td class='desc'>User options</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>240</td>
+    <td>User/Options/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUPLK</td>
+    <td class='altname'>UPUPLK</td>
+    <td class='desc'>User profile locked</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>User Profile/Locked/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUPDM</td>
+    <td class='altname'>UPUPDM</td>
+    <td class='desc'>User profile damaged</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>User Profile/Damaged/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSTAT</td>
+    <td class='altname'>UPSTAT</td>
+    <td class='desc'>Status</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Status//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPKBDB</td>
+    <td class='altname'>UPKBDB</td>
+    <td class='desc'>Keyboard buffering</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Keyboard Buffering//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPASTL</td>
+    <td class='altname'>UPASTL</td>
+    <td class='desc'>Assistance level</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Assistance Level//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPLANG</td>
+    <td class='altname'>UPLANG</td>
+    <td class='desc'>Language identifier</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Language/Identifier/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCNTR</td>
+    <td class='altname'>UPCNTR</td>
+    <td class='desc'>Region identifier</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Region/Identifier/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCCSI</td>
+    <td class='altname'>UPCCSI</td>
+    <td class='desc'>Coded character set identifier</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>Coded Character/Set Identifier/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSRT</td>
+    <td class='altname'>UPSRT</td>
+    <td class='desc'>Sort sequence</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Sort Sequence//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSRTL</td>
+    <td class='altname'>UPSRTL</td>
+    <td class='desc'>Sort sequence library</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Sort Sequence/Library/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPOBJA</td>
+    <td class='altname'>UPOBJA</td>
+    <td class='desc'>Object auditing value</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Object Auditing/Value/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPAUDL</td>
+    <td class='altname'>UPAUDL</td>
+    <td class='desc'>Action auditing value</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>640</td>
+    <td>Action Auditing/Value/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPGATY</td>
+    <td class='altname'>UPGATY</td>
+    <td class='desc'>Group authority type</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>GROUP AUTHORITY/TYPE/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSUPG</td>
+    <td class='altname'>UPSUPG</td>
+    <td class='desc'>Supplemental groups</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>150</td>
+    <td>SUPPLEMENTAL/GROUPS/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUID</td>
+    <td class='altname'>UPUID</td>
+    <td class='desc'>User ID number</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>USER ID/NUMBER/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPGID</td>
+    <td class='altname'>UPGID</td>
+    <td class='desc'>Group ID number</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>GROUP ID/NUMBER/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPSETJ</td>
+    <td class='altname'>UPSETJ</td>
+    <td class='desc'>Locale job attributes</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>160</td>
+    <td>LOCALE JOB/ATTRIBUTES/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCHID</td>
+    <td class='altname'>UPCHID</td>
+    <td class='desc'>Character Identifier Control</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CHRID/Control/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPENPW</td>
+    <td class='altname'>UPENPW</td>
+    <td class='desc'>Password present for level 0 or 1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Password Present/for Level 0 or 1/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPENPH</td>
+    <td class='altname'>UPENPH</td>
+    <td class='desc'>Password present for level 2 or 3</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Password Present/for Level 2 or 3/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPENLM</td>
+    <td class='altname'>UPENLM</td>
+    <td class='desc'>NetServer password present</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>NetServer Password/Present/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPLPWM</td>
+    <td class='altname'>UPLPWM</td>
+    <td class='desc'>Local password management</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Local Password/Management/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPWCB</td>
+    <td class='altname'>UPPWCB</td>
+    <td class='desc'>Block password change</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Block Password/Change/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPWDY</td>
+    <td class='altname'>UPPWDY</td>
+    <td class='desc'>Days before password expires</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>Days Before/Password Expires/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPEXPC</td>
+    <td class='altname'>UPEXPC</td>
+    <td class='desc'>Password expiration century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Password/Expiration Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPEXPD</td>
+    <td class='altname'>UPEXPD</td>
+    <td class='desc'>Password expiration date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Password/Expiration Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCRTC</td>
+    <td class='altname'>UPCRTC</td>
+    <td class='desc'>Creation century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Creation/Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCRTD</td>
+    <td class='altname'>UPCRTD</td>
+    <td class='desc'>Creation date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Creation/Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCRTT</td>
+    <td class='altname'>UPCRTT</td>
+    <td class='desc'>Creation time</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Creation/Time/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCHGC</td>
+    <td class='altname'>UPCHGC</td>
+    <td class='desc'>Change century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Change/Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCHGD</td>
+    <td class='altname'>UPCHGD</td>
+    <td class='desc'>Change date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Change/Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCHGT</td>
+    <td class='altname'>UPCHGT</td>
+    <td class='desc'>Change time</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Change/Time/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPLSTC</td>
+    <td class='altname'>UPLSTC</td>
+    <td class='desc'>Last used century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Last Used/Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPLSTD</td>
+    <td class='altname'>UPLSTD</td>
+    <td class='desc'>Last used date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Last Used/Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPRSTC</td>
+    <td class='altname'>UPRSTC</td>
+    <td class='desc'>Restore century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Restore/Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPRSTD</td>
+    <td class='altname'>UPRSTD</td>
+    <td class='desc'>Restore date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Restore/Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPRSTT</td>
+    <td class='altname'>UPRSTT</td>
+    <td class='desc'>Restore time</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>Restore/Time/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUENT</td>
+    <td class='altname'>UPUENT</td>
+    <td class='desc'>User entitlement required</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>User/Entitlement/Required</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUEXC</td>
+    <td class='altname'>UPUEXC</td>
+    <td class='desc'>User expiration century: 0-19xx, 1-20xx</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>User/Expiration Century/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPUEXD</td>
+    <td class='altname'>UPUEXD</td>
+    <td class='desc'>User expiration date: YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>User/Expiration Date/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPEXPI</td>
+    <td class='altname'>UPEXPI</td>
+    <td class='desc'>User expiration interval</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>User/Expiration Interval/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPEXPA</td>
+    <td class='altname'>UPEXPA</td>
+    <td class='desc'>User expiration action</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>User/Expiration Action/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPMXSTL</td>
+    <td class='altname'>UPMXSTL</td>
+    <td class='desc'>Max storage large</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>20</td>
+    <td>Max/Storage Large/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPMXSUL</td>
+    <td class='altname'>UPMXSUL</td>
+    <td class='desc'>Storage used large</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>20</td>
+    <td>Storage/Used Large/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPCRTBY</td>
+    <td class='altname'>UPCRTBY</td>
+    <td class='desc'>Created by user</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Created by/User/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPAUTCOL</td>
+    <td class='altname'>UPAUTCOL</td>
+    <td class='desc'>Authority collection active: 0=No, 1=Yes</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Authority/Collection/Active</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPAUTCOLEX</td>
+    <td class='altname'>UPAUTCOLEX</td>
+    <td class='desc'>Authority collection exists: 0=No, 1=Yes</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Authority Collection/Repository/Exists</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPOWNOBJOP</td>
+    <td class='altname'>UPOWNOBJOP</td>
+    <td class='desc'>Owned object option</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Owned/Object/Option</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPNEWOWN</td>
+    <td class='altname'>UPNEWOWN</td>
+    <td class='desc'>New owner</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>New/Owner/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPGPOPT</td>
+    <td class='altname'>UPPGPOPT</td>
+    <td class='desc'>Primary group option</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Primary/Group/Option</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPNEWPGP</td>
+    <td class='altname'>UPNEWPGP</td>
+    <td class='desc'>New primary group</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>New/Primary/Group</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPPGPAUT</td>
+    <td class='altname'>UPPGPAUT</td>
+    <td class='desc'>Primary group authority</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Primary/Group/Authority</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPMAXSIGN</td>
+    <td class='altname'>UPMAXSIGN</td>
+    <td class='desc'>Maximum sign-on attempts: 1-25 or *SYSVAL</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>Maximum/Sign-on/Attempts</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>UPENPH4</td>
+    <td class='altname'>UPENPH4</td>
+    <td class='desc'>Password present for level 4</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>Password Present/for Level 4/</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS934P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong></strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td><em>(no keys defined)</em></td>
+</tr></tbody></table></body></html>

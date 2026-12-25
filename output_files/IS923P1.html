@@ -1,0 +1,444 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS923P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS923P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Expense Summary File</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R923P1</div>
+        <div><b>Fields:</b> 39</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Unique Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>EMPUNQ</td>
+    <td class='altname'>EMPUNQ</td>
+    <td class='desc'>Employee Unique Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>EMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LINNBR</td>
+    <td class='altname'>LINNBR</td>
+    <td class='desc'>Line Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>LINNBR//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDY1</td>
+    <td class='altname'>TRNDY1</td>
+    <td class='desc'>Week Day 1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>TRNDY1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDY2</td>
+    <td class='altname'>TRNDY2</td>
+    <td class='desc'>Week Day 2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>TRNDY2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDY3</td>
+    <td class='altname'>TRNDY3</td>
+    <td class='desc'>Week Day 3</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>TRNDY3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDY4</td>
+    <td class='altname'>TRNDY4</td>
+    <td class='desc'>Week Day 4</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>TRNDY4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDY5</td>
+    <td class='altname'>TRNDY5</td>
+    <td class='desc'>Week Day 5</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>TRNDY5//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDY6</td>
+    <td class='altname'>TRNDY6</td>
+    <td class='desc'>Week Day 6</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>TRNDY6//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDY7</td>
+    <td class='altname'>TRNDY7</td>
+    <td class='desc'>Week Day 7</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>TRNDY7//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDT1</td>
+    <td class='altname'>TRNDT1</td>
+    <td class='desc'>Week Date 1</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>TRNDT1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDT2</td>
+    <td class='altname'>TRNDT2</td>
+    <td class='desc'>Week Date 2</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>TRNDT2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDT3</td>
+    <td class='altname'>TRNDT3</td>
+    <td class='desc'>Week Date 3</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>TRNDT3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDT4</td>
+    <td class='altname'>TRNDT4</td>
+    <td class='desc'>Week Date 4</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>TRNDT4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDT5</td>
+    <td class='altname'>TRNDT5</td>
+    <td class='desc'>Week Date 5</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>TRNDT5//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDT6</td>
+    <td class='altname'>TRNDT6</td>
+    <td class='desc'>Week Date 6</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>TRNDT6//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TRNDT7</td>
+    <td class='altname'>TRNDT7</td>
+    <td class='desc'>Week Date 7</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>TRNDT7//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>FRLOC1</td>
+    <td class='altname'>FRLOC1</td>
+    <td class='desc'>From Location 1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>FRLOC1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>FRLOC2</td>
+    <td class='altname'>FRLOC2</td>
+    <td class='desc'>From Location 2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>FRLOC2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>FRLOC3</td>
+    <td class='altname'>FRLOC3</td>
+    <td class='desc'>From Location 3</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>FRLOC3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>FRLOC4</td>
+    <td class='altname'>FRLOC4</td>
+    <td class='desc'>From Location 4</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>FRLOC4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>FRLOC5</td>
+    <td class='altname'>FRLOC5</td>
+    <td class='desc'>From Location 5</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>FRLOC5//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>FRLOC6</td>
+    <td class='altname'>FRLOC6</td>
+    <td class='desc'>From Location 6</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>FRLOC6//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>FRLOC7</td>
+    <td class='altname'>FRLOC7</td>
+    <td class='desc'>From Location 7</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>FRLOC7//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TOLOC1</td>
+    <td class='altname'>TOLOC1</td>
+    <td class='desc'>To Location 1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>TOLOC1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TOLOC2</td>
+    <td class='altname'>TOLOC2</td>
+    <td class='desc'>To Location 2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>TOLOC2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TOLOC3</td>
+    <td class='altname'>TOLOC3</td>
+    <td class='desc'>To Location 3</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>TOLOC3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TOLOC4</td>
+    <td class='altname'>TOLOC4</td>
+    <td class='desc'>To Location 4</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>TOLOC4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TOLOC5</td>
+    <td class='altname'>TOLOC5</td>
+    <td class='desc'>To Location 5</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>TOLOC5//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TOLOC6</td>
+    <td class='altname'>TOLOC6</td>
+    <td class='desc'>To Location 6</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>TOLOC6//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>TOLOC7</td>
+    <td class='altname'>TOLOC7</td>
+    <td class='desc'>To Location 7</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>TOLOC7//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>EXPCDE</td>
+    <td class='altname'>EXPCDE</td>
+    <td class='desc'>Expense Code</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>EXPCDE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>EXPTYP</td>
+    <td class='altname'>EXPTYP</td>
+    <td class='desc'>Expense Type</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>20</td>
+    <td>EXPTYP//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LINAMT</td>
+    <td class='altname'>LINAMT</td>
+    <td class='desc'>Expense Amount</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>10,2</td>
+    <td>LINAMT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>EXPADV</td>
+    <td class='altname'>EXPADV</td>
+    <td class='desc'>Expense Cash Advance Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>EXPADV//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>EXPLIN</td>
+    <td class='altname'>EXPLIN</td>
+    <td class='desc'>Expense Extended To Code</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>EXPLIN//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>EXPSUB</td>
+    <td class='altname'>EXPSUB</td>
+    <td class='desc'>Expense Subtotal Code</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>EXPSUB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>EXPCAT</td>
+    <td class='altname'>EXPCAT</td>
+    <td class='desc'>Expense G/L Ref#</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>20</td>
+    <td>EXPCAT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>EXPDSP</td>
+    <td class='altname'>EXPDSP</td>
+    <td class='desc'>Expense Dsp Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>EXPDSP//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS923P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong></strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td><em>(no keys defined)</em></td>
+</tr></tbody></table></body></html>

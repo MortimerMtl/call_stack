@@ -1,0 +1,373 @@
+digraph ProgramHierarchy {
+
+    graph [
+        rankdir=TB,
+        bgcolor="white",
+        pad=0.5,
+        nodesep=0.5,
+        ranksep=0.8,
+        splines=polyline,
+        concentrate=false
+    ];
+
+    node [
+        fontname="Arial",
+        fontsize=10,
+        margin="0.15,0.10"
+    ];
+
+    edge [
+        fontname="Arial",
+        fontsize=8,
+        arrowsize=0.7
+    ];
+    "ORDDTL" [
+        label="ORDDTL\nOrder detail (lines)\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "LOGERR" [
+        label="LOGERR\nLog Error\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "CNVDATE" [
+        label="CNVDATE\nConvert Date\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "ORDHDR" [
+        label="ORDHDR\nOrder header\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "ORDCOMM" [
+        label="ORDCOMM\nOrder comments\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "SFMSGSFL" [
+        label="SFMSGSFL\nSend Message\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "CUSTMAS" [
+        label="CUSTMAS\nCustomer master\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "SNDMSG" [
+        label="SNDMSG\nSnd Message\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "CONVN" [
+        label="CONVN\nConvert Date - old\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "CUSTMASL1" [
+        label="CUSTMASL1\nCustomer by number\nLF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#e8c4c4"
+    ];
+    "LOGCHG" [
+        label="LOGCHG\nLog Change\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "COENTORD" [
+        label="COENTORD\nCustomer Order Entry\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "INVAVL" [
+        label="INVAVL\nInventory availability\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "ORDDSPF" [
+        label="ORDDSPF\nOrder Entry Display\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "CUSTMASL2" [
+        label="CUSTMASL2\nCustomer by name\nLF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#e8c4c4"
+    ];
+    "CUSTADR" [
+        label="CUSTADR\nCustomer addresses\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "LOGERROR" [
+        label="LOGERROR\nLog Error\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "ALLOC" [
+        label="ALLOC\nInventory allocations\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "LOGFILE" [
+        label="LOGFILE\nFILE",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#F4CCCC"
+    ];
+    "GETCUST" [
+        label="GETCUST\nGet Customer\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "CUSTCRD" [
+        label="CUSTCRD\nCredit / limits / status\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "CUSTDSPF" [
+        label="CUSTDSPF\nCustomer Master Display\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+        "GETCUST" -> "CUSTDSPF" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "COENTORD" -> "ORDDTL" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+    "SNDMSG" -> "SFMSGSFL" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "COENTORD" -> "ORDHDR" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "COENTORD" -> "CUSTDSPF" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "LOGERROR" -> "LOGFILE" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "COENTORD" -> "CUSTMAS" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "GETCUST" -> "CUSTMASL1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+    "GETCUST" -> "LOGCHG" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "SNDMSG" -> "LOGERR" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "GETCUST" -> "CUSTMAS" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "GETCUST" -> "SNDMSG" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "COENTORD" -> "LOGERROR" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "GETCUST" -> "CUSTADR" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "CNVDATE" -> "CONVN" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "COENTORD" -> "ORDDSPF" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "COENTORD" -> "CNVDATE" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "COENTORD" -> "CUSTADR" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "GETCUST" -> "CUSTCRD" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "COENTORD" -> "INVAVL" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "COENTORD" -> "ALLOC" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "COENTORD" -> "ORDCOMM" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "COENTORD" -> "GETCUST" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "GETCUST" -> "CUSTMASL2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+
+    subgraph cluster_legend {
+    
+        label="IBM i Object Types";        
+        fontsize=10;
+        fontname="Arial";
+        color="#CCCCCC";
+        rankdir=LR;
+        ranksep=0.015;
+        nodesep=0.015;
+
+        legend_program [
+            label="Program",
+            shape="box",
+            style="rounded,filled",
+            fillcolor="#D9EAF7"
+        ];
+
+        legend_srvpgm [
+            label="Service Program",
+            shape="box",
+            style="rounded,filled",
+            fillcolor="#E4D5F5"
+        ];
+
+        legend_pf [
+            label="Physical File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#F4CCCC"
+        ];
+
+        legend_lf [
+            label="Logical File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#e8c4c4"
+        ];
+
+        legend_dspf [
+            label="Display File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#D9EAD3"
+        ];        
+
+        legend_call [
+            label="Solid = Program CALL",
+            shape="plaintext"
+        ];
+
+        legend_use [
+            label="Dashed = File USE",
+            shape="plaintext"
+        ];
+
+        legend_program -> legend_srvpgm [
+            style="invis"
+        ];
+
+        legend_srvpgm -> legend_pf [
+            style="invis"
+        ];
+
+        legend_pf -> legend_lf [
+            style="invis"
+        ];
+
+        legend_lf -> legend_dspf [
+            style="invis"
+        ];
+
+        legend_dspf -> legend_call [
+            style="invis"
+        ];
+
+        legend_call -> legend_use [
+            style="invis"
+        ];
+    }
+
+}

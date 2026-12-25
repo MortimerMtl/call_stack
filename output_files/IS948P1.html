@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS948P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS948P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Approvers Before Move to Prd</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R948P1</div>
+        <div><b>Fields:</b> 23</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Nbr</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSTYP</td>
+    <td class='altname'>ISSTYP</td>
+    <td class='desc'>Issue Type</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>ISSTYP//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>APRCD3</td>
+    <td class='altname'>APRCD3</td>
+    <td class='desc'>Approver Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>APRCD3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>APRNM3</td>
+    <td class='altname'>APRNM3</td>
+    <td class='desc'>Approver Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>40</td>
+    <td>APRNM3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>APRPF3</td>
+    <td class='altname'>APRPF3</td>
+    <td class='desc'>Approver User Profile</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>APRPF3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>APRVL3</td>
+    <td class='altname'>APRVL3</td>
+    <td class='desc'>Validate User Profile</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>APRVL3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3CRTB</td>
+    <td class='altname'>A3CRTB</td>
+    <td class='desc'>Created By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>A3CRTB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3CRTD</td>
+    <td class='altname'>A3CRTD</td>
+    <td class='desc'>Created Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>A3CRTD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3CRTT</td>
+    <td class='altname'>A3CRTT</td>
+    <td class='desc'>Created Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>A3CRTT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3CRTA</td>
+    <td class='altname'>A3CRTA</td>
+    <td class='desc'>Created AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>A3CRTA//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3UPDB</td>
+    <td class='altname'>A3UPDB</td>
+    <td class='desc'>Updated By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>A3UPDB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3UPDD</td>
+    <td class='altname'>A3UPDD</td>
+    <td class='desc'>Updated Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>A3UPDD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3UPDT</td>
+    <td class='altname'>A3UPDT</td>
+    <td class='desc'>Updated Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>A3UPDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3UPDA</td>
+    <td class='altname'>A3UPDA</td>
+    <td class='desc'>Updated AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>A3UPDA//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3DLTB</td>
+    <td class='altname'>A3DLTB</td>
+    <td class='desc'>Deleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>A3DLTB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3DLTD</td>
+    <td class='altname'>A3DLTD</td>
+    <td class='desc'>Deleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>A3DLTD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3DLTT</td>
+    <td class='altname'>A3DLTT</td>
+    <td class='desc'>Deleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>A3DLTT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3DLTA</td>
+    <td class='altname'>A3DLTA</td>
+    <td class='desc'>Deleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>A3DLTA//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3UNDB</td>
+    <td class='altname'>A3UNDB</td>
+    <td class='desc'>Undeleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>A3UNDB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3UNDD</td>
+    <td class='altname'>A3UNDD</td>
+    <td class='desc'>Undeleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>A3UNDD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3UNDT</td>
+    <td class='altname'>A3UNDT</td>
+    <td class='desc'>Undeleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>A3UNDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3UNDA</td>
+    <td class='altname'>A3UNDA</td>
+    <td class='desc'>Undeleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>A3UNDA//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>A3ACT</td>
+    <td class='altname'>A3ACT</td>
+    <td class='desc'>Active Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>A3ACT//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS948P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>IS948L1</strong></td>
+    <td>Approvers Before Move To Production By Unique Type</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>ISSTYP</b> - Issue Type <span class='type'>Alpha 3 ASC</span></div><br><div class='key-row'><b>APRCD3</b> - Approver Code <span class='type'>Alpha 3 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS948L2</strong></td>
+    <td>Approvers before move to production by code</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>APRCD3</b> - Approver Code <span class='type'>Alpha 3 ASC</span></div></td>
+</tr></tbody></table></body></html>

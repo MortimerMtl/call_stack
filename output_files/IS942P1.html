@@ -1,0 +1,774 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS942P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS942P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Issue Header File</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R942P1</div>
+        <div><b>Fields:</b> 75</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Nbr</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUNQ</td>
+    <td class='altname'>ISSUNQ</td>
+    <td class='desc'>Issue Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>7,0</td>
+    <td>ISSUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISSTS</td>
+    <td class='altname'>AISSTS</td>
+    <td class='desc'>Issue Status</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AISSTS//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARPTBY</td>
+    <td class='altname'>ARPTBY</td>
+    <td class='desc'>Reported By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>ARPTBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARPTDT</td>
+    <td class='altname'>ARPTDT</td>
+    <td class='desc'>Reported Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ARPTDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARPTTM</td>
+    <td class='altname'>ARPTTM</td>
+    <td class='desc'>Reported Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ARPTTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARPTAM</td>
+    <td class='altname'>ARPTAM</td>
+    <td class='desc'>Reported AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ARPTAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AOCNT1</td>
+    <td class='altname'>AOCNT1</td>
+    <td class='desc'>Other Contact #1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AOCNT1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AOCNT2</td>
+    <td class='altname'>AOCNT2</td>
+    <td class='desc'>Other Contact #2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AOCNT2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AASNBY</td>
+    <td class='altname'>AASNBY</td>
+    <td class='desc'>Assigned By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AASNBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AASNTO</td>
+    <td class='altname'>AASNTO</td>
+    <td class='desc'>Assigned To</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AASNTO//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AASNDT</td>
+    <td class='altname'>AASNDT</td>
+    <td class='desc'>Assigned Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>AASNDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AASNTM</td>
+    <td class='altname'>AASNTM</td>
+    <td class='desc'>Assigned Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>AASNTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AASNAM</td>
+    <td class='altname'>AASNAM</td>
+    <td class='desc'>Assigned AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AASNAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AASNPY</td>
+    <td class='altname'>AASNPY</td>
+    <td class='desc'>Assignee Priority</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>AASNPY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ADUEDT</td>
+    <td class='altname'>ADUEDT</td>
+    <td class='desc'>Due Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ADUEDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ASTRBY</td>
+    <td class='altname'>ASTRBY</td>
+    <td class='desc'>Assignee</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>ASTRBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ASTRDT</td>
+    <td class='altname'>ASTRDT</td>
+    <td class='desc'>Started on Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ASTRDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ASTRTM</td>
+    <td class='altname'>ASTRTM</td>
+    <td class='desc'>Started on Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ASTRTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ASTRAM</td>
+    <td class='altname'>ASTRAM</td>
+    <td class='desc'>Started on AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ASTRAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ATSTBY</td>
+    <td class='altname'>ATSTBY</td>
+    <td class='desc'>Tester</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>ATSTBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ATSTDT</td>
+    <td class='altname'>ATSTDT</td>
+    <td class='desc'>Started Testing Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ATSTDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ATSTTM</td>
+    <td class='altname'>ATSTTM</td>
+    <td class='desc'>Started Testing Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ATSTTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ATSTAM</td>
+    <td class='altname'>ATSTAM</td>
+    <td class='desc'>Started Testing Am/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ATSTAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ACMPBY</td>
+    <td class='altname'>ACMPBY</td>
+    <td class='desc'>Verifier</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>ACMPBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ACMPDT</td>
+    <td class='altname'>ACMPDT</td>
+    <td class='desc'>Completed Testing Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ACMPDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ACMPTM</td>
+    <td class='altname'>ACMPTM</td>
+    <td class='desc'>Completed Testing Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ACMPTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ACMPAM</td>
+    <td class='altname'>ACMPAM</td>
+    <td class='desc'>Completed Testing AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ACMPAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AMVEBY</td>
+    <td class='altname'>AMVEBY</td>
+    <td class='desc'>Moved to Production By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AMVEBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AMVEDT</td>
+    <td class='altname'>AMVEDT</td>
+    <td class='desc'>Moved to Production Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>AMVEDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AMVETM</td>
+    <td class='altname'>AMVETM</td>
+    <td class='desc'>Moved to Production Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>AMVETM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AMVEAM</td>
+    <td class='altname'>AMVEAM</td>
+    <td class='desc'>Moved to Production AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AMVEAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AREJBY</td>
+    <td class='altname'>AREJBY</td>
+    <td class='desc'>Rejected By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AREJBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AREJDT</td>
+    <td class='altname'>AREJDT</td>
+    <td class='desc'>Rejected Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>AREJDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AREJTM</td>
+    <td class='altname'>AREJTM</td>
+    <td class='desc'>Rejected Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>AREJTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AREJAM</td>
+    <td class='altname'>AREJAM</td>
+    <td class='desc'>Rejected AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AREJAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AREJR1</td>
+    <td class='altname'>AREJR1</td>
+    <td class='desc'>Rejected Reason Line 1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>60</td>
+    <td>AREJR1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AREJR2</td>
+    <td class='altname'>AREJR2</td>
+    <td class='desc'>Rejected Reason Line 2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>60</td>
+    <td>AREJR2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ASVSTS</td>
+    <td class='altname'>ASVSTS</td>
+    <td class='desc'>Status when rejected</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ASVSTS//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ATOPIC</td>
+    <td class='altname'>ATOPIC</td>
+    <td class='desc'>Subject</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>60</td>
+    <td>ATOPIC//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AFUNCD</td>
+    <td class='altname'>AFUNCD</td>
+    <td class='desc'>Functional Area Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>4</td>
+    <td>AFUNCD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AFUNCT</td>
+    <td class='altname'>AFUNCT</td>
+    <td class='desc'>Functional Area</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AFUNCT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ALOCCD</td>
+    <td class='altname'>ALOCCD</td>
+    <td class='desc'>Location Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>4</td>
+    <td>ALOCCD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ALOCAT</td>
+    <td class='altname'>ALOCAT</td>
+    <td class='desc'>Location</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>ALOCAT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AMNUNM</td>
+    <td class='altname'>AMNUNM</td>
+    <td class='desc'>Menu Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AMNUNM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AOPTIN</td>
+    <td class='altname'>AOPTIN</td>
+    <td class='desc'>Menu Option</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>AOPTIN//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>APBSEV</td>
+    <td class='altname'>APBSEV</td>
+    <td class='desc'>Severity</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>APBSEV//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>APBDES</td>
+    <td class='altname'>APBDES</td>
+    <td class='desc'>Severity Description</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>40</td>
+    <td>APBDES//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUSRPY</td>
+    <td class='altname'>AUSRPY</td>
+    <td class='desc'>User Priority</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>AUSRPY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ASYSPY</td>
+    <td class='altname'>ASYSPY</td>
+    <td class='desc'>System Priority</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>ASYSPY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISTYP</td>
+    <td class='altname'>AISTYP</td>
+    <td class='desc'>Issue Type</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>AISTYP//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISDES</td>
+    <td class='altname'>AISDES</td>
+    <td class='desc'>Issue Description</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>AISDES//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISRQ1</td>
+    <td class='altname'>AISRQ1</td>
+    <td class='desc'>Apr Before Assignment Req</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AISRQ1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISRQ2</td>
+    <td class='altname'>AISRQ2</td>
+    <td class='desc'>Apr Before Completion Req</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AISRQ2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISRQ3</td>
+    <td class='altname'>AISRQ3</td>
+    <td class='desc'>Apr Before Move to Prod Req</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AISRQ3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISAP1</td>
+    <td class='altname'>AISAP1</td>
+    <td class='desc'>Nbr of Aprs Before Assignmnt</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>AISAP1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISAP2</td>
+    <td class='altname'>AISAP2</td>
+    <td class='desc'>Nbr of Aprs Before Complete</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>AISAP2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AISAP3</td>
+    <td class='altname'>AISAP3</td>
+    <td class='desc'>Nbr of Aprs Before Move</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>AISAP3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ACRTBY</td>
+    <td class='altname'>ACRTBY</td>
+    <td class='desc'>Created By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ACRTBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ACRTDT</td>
+    <td class='altname'>ACRTDT</td>
+    <td class='desc'>Created Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ACRTDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ACRTTM</td>
+    <td class='altname'>ACRTTM</td>
+    <td class='desc'>Created Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ACRTTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ACRTAM</td>
+    <td class='altname'>ACRTAM</td>
+    <td class='desc'>Created AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ACRTAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUPDBY</td>
+    <td class='altname'>AUPDBY</td>
+    <td class='desc'>Updated By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>AUPDBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUPDDT</td>
+    <td class='altname'>AUPDDT</td>
+    <td class='desc'>Updated Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>AUPDDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUPDTM</td>
+    <td class='altname'>AUPDTM</td>
+    <td class='desc'>Updated Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>AUPDTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUPDAM</td>
+    <td class='altname'>AUPDAM</td>
+    <td class='desc'>Updated AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AUPDAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ADLTBY</td>
+    <td class='altname'>ADLTBY</td>
+    <td class='desc'>Deleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ADLTBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ADLTDT</td>
+    <td class='altname'>ADLTDT</td>
+    <td class='desc'>Deleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ADLTDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ADLTTM</td>
+    <td class='altname'>ADLTTM</td>
+    <td class='desc'>Deleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ADLTTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ADLTAM</td>
+    <td class='altname'>ADLTAM</td>
+    <td class='desc'>Deleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ADLTAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUNDBY</td>
+    <td class='altname'>AUNDBY</td>
+    <td class='desc'>Undeleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>AUNDBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUNDDT</td>
+    <td class='altname'>AUNDDT</td>
+    <td class='desc'>Undeleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>AUNDDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUNDTM</td>
+    <td class='altname'>AUNDTM</td>
+    <td class='desc'>Undeleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>AUNDTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AUNDAM</td>
+    <td class='altname'>AUNDAM</td>
+    <td class='desc'>Undeleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AUNDAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>AACT</td>
+    <td class='altname'>AACT</td>
+    <td class='desc'>Active Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>AACT//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS942P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>IS942L5</strong></td>
+    <td>Issues by Issue Type, System Priority</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>AISTYP</b> - Issue Type <span class='type'>Alpha 3 ASC</span></div><br><div class='key-row'><b>ASYSPY</b> - System Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div><br><div class='key-row'><b>AASNAM</b> - Assigned AM/PM <span class='type'>Alpha 1 ASC</span></div><br><div class='key-row'><b>AASNPY</b> - Assignee Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS942L6</strong></td>
+    <td>Issues by Location Code, System Priority</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>ALOCCD</b> - Location Code <span class='type'>Alpha 4 ASC</span></div><br><div class='key-row'><b>ASYSPY</b> - System Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div><br><div class='key-row'><b>AASNAM</b> - Assigned AM/PM <span class='type'>Alpha 1 ASC</span></div><br><div class='key-row'><b>AASNPY</b> - Assignee Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS942L7</strong></td>
+    <td>Issues by Functional Area, System Priority</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>AFUNCD</b> - Functional Area Code <span class='type'>Alpha 4 ASC</span></div><br><div class='key-row'><b>ASYSPY</b> - System Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div><br><div class='key-row'><b>AASNAM</b> - Assigned AM/PM <span class='type'>Alpha 1 ASC</span></div><br><div class='key-row'><b>AASNPY</b> - Assignee Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS942L2</strong></td>
+    <td>Issues By System Priority</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>ASYSPY</b> - System Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div><br><div class='key-row'><b>AASNAM</b> - Assigned AM/PM <span class='type'>Alpha 1 ASC</span></div><br><div class='key-row'><b>AASNPY</b> - Assignee Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS942L3</strong></td>
+    <td>Issues by Assigned Priority</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>AASNTO</b> - Assigned To <span class='type'>Alpha 30 ASC</span></div><br><div class='key-row'><b>AASNPY</b> - Assignee Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div><br><div class='key-row'><b>ASYSPY</b> - System Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS942L8</strong></td>
+    <td>Issues by Issue Type, Severity</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>AISTYP</b> - Issue Type <span class='type'>Alpha 3 ASC</span></div><br><div class='key-row'><b>APBSEV</b> - Severity <span class='type'>Zoned Decimal 3,0 ASC</span></div><br><div class='key-row'><b>ATOPIC</b> - Subject <span class='type'>Alpha 60 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS942L4</strong></td>
+    <td>Issues by User Priority</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>ARPTBY</b> - Reported By <span class='type'>Alpha 30 ASC</span></div><br><div class='key-row'><b>AUSRPY</b> - User Priority <span class='type'>Zoned Decimal 3,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS942L1</strong></td>
+    <td>Issues by Unique Issue</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>ISSUNQ</b> - Issue Number <span class='type'>Zoned Decimal 7,0 ASC</span></div></td>
+</tr></tbody></table></body></html>

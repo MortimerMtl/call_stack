@@ -1,0 +1,52 @@
+MenuCode,MenuName,MenuEng,MenuDE,Other,MenuItemNo,ProgramCall
+CO,Customer Order Management,Customer Master Maintenance,Kundenstammpflege,,1,CALL COCSTMST
+CO,Customer Order Management,Customer Order Entry,Kundenauftragseingabe,,2,CALL COENTORD
+CO,Customer Order Management,Change / Cancel Orders,Auftrag ändern / stornieren,,3,CALL COCHGORD
+CO,Customer Order Management,Order Release,Auftragsfreigabe,,4,CALL CORELORD
+CO,Customer Order Management,Backorder Processing,Rückstandsverarbeitung,,5,CALL COBKORD
+CO,Customer Order Management,Pick List Generation,Picklisten erstellen,,6,CALL COPICKLS
+CO,Customer Order Management,Shipment Confirmation,Versand bestätigen,,7,CALL COSHIPCF
+CO,Customer Order Management,Invoicing Interface,Faktura-Schnittstelle,,8,CALL COINVINT
+CO,Customer Order Management,Order Status Inquiry,Auftragsstatus Abfrage,,9,CALL COORDINQ
+CO,Customer Order Management,Sales Analysis Reports,Verkaufsstatistiken,,10,CALL COSALESR
+IC,Inventory Control,Item Master Maintenance,Artikelstammpflege,,1,CALL ICITMMST
+IC,Inventory Control,Inventory Balance Inquiry,Lagerbestandsabfrage,,2,CALL ICBALINQ
+IC,Inventory Control,Warehouse / Location Control,Lagerorte verwalten,,3,CALL ICLOCCTL
+IC,Inventory Control,Lot / Serial Tracking,Chargen- / Seriennummern,,4,CALL ICLOTSER
+IC,Inventory Control,Inventory Adjustments,Bestandskorrekturen,,5,CALL ICADJUST
+IC,Inventory Control,Cycle Counting,Zyklische Inventur,,6,CALL ICCYCCT
+IC,Inventory Control,Physical Inventory,Physische Inventur,,7,CALL ICPHYINV
+IC,Inventory Control,Inventory Valuation,Bestandsbewertung,,8,CALL ICVALRPT
+IC,Inventory Control,Transaction History,Buchungshistorie,,9,CALL ICTRNHST
+PD,Product Data Management,Bill of Material Maintenance,Stücklistenpflege,,1,CALL PDBOMMST
+PD,Product Data Management,BOM Where-Used Inquiry,Stückliste Verwendungsnachweis,,2,CALL PDBOMUSE
+PD,Product Data Management,Routing / Operations Maintenance,Arbeitspläne / Vorgänge,,3,CALL PDROUTNG
+PD,Product Data Management,Work Center Maintenance,Arbeitsplätze pflegen,,4,CALL PDWKCENT
+PD,Product Data Management,Engineering Change Control,Änderungswesen (ECO),,5,CALL PDECOCTL
+PD,Product Data Management,Revision Control,Revisionsverwaltung,,6,CALL PDREVCTL
+PD,Product Data Management,Document References,Dokumentenreferenzen,,7,CALL PDDOCREF
+PD,Product Data Management,Product Structure Reports,Produktstrukturberichte,,8,CALL PDSTRRPT
+PC,Production Control,Create Work Order,Fertigungsauftrag anlegen,,1,CALL PCWRKORD
+PC,Production Control,Change Work Order,Fertigungsauftrag ändern,,2,CALL PCCHGWO
+PC,Production Control,Release Work Order,Fertigungsauftrag freigeben,,3,CALL PCRELWO
+PC,Production Control,Component Allocation,Material reservieren,,4,CALL PCCMPALL
+PC,Production Control,Production Schedule Inquiry,Produktionsplan Abfrage,,5,CALL PCSCHINQ
+PC,Production Control,WIP Status Inquiry,WIP Status,,6,CALL PCWIPINQ
+PC,Production Control,Close Work Order,Fertigungsauftrag abschließen,,7,CALL PCCLSWO
+PC,Production Control,Production Exceptions,Produktionsausnahmen,,8,CALL PCEXCRPT
+MR,Material Requirements Planning,Forecast Maintenance,Prognosepflege,,1,CALL MRFCSTMT
+MR,Material Requirements Planning,Demand Management,Bedarfsmanagement,,2,CALL MRDMNCTL
+MR,Material Requirements Planning,Run MRP,MRP Lauf,,3,CALL MRRUNMRP
+MR,Material Requirements Planning,MRP Exception Messages,MRP Ausnahmen,,4,CALL MREXCEPT
+MR,Material Requirements Planning,Planned Order Review,Geplante Aufträge,,5,CALL MRPLNORD
+MR,Material Requirements Planning,Capacity Planning,Kapazitätsplanung,,6,CALL MRCAPPLN
+MR,Material Requirements Planning,Reschedule Recommendations,Terminverschiebungen,,7,CALL MRRESCHD
+MR,Material Requirements Planning,Pegging Inquiry,Pegging Abfrage,,8,CALL MRPEGGIN
+PO,Purchasing,Supplier Master Maintenance,Lieferantenstammpflege,,1,CALL POSUPMST
+PO,Purchasing,Purchase Order Entry,Bestellung erfassen,,2,CALL POENTPO
+PO,Purchasing,Change Purchase Order,Bestellung ändern,,3,CALL POCHGPO
+PO,Purchasing,PO Receipts,Wareneingang buchen,,4,CALL PORECEIP
+PO,Purchasing,Supplier Schedules,Lieferpläne,,5,CALL POSUPSCH
+PO,Purchasing,RFQ Processing,Anfragen (RFQ),,6,CALL PORFQCTL
+PO,Purchasing,Open PO Inquiry,Offene Bestellungen,,7,CALL POOPENIN
+PO,Purchasing,Purchasing Analysis Reports,Einkaufsstatistiken,,8,CALL POPURRPT

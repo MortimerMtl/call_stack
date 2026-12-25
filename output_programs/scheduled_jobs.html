@@ -1,0 +1,5059 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Batch Jobs</title>
+<link rel="stylesheet" href="../includes/style_scheduled_jobs.css">
+<script src='https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js'></script>
+  <script src='../includes/script_scheduled_jobs.js'></script>
+</head>
+<body>
+ 
+<span class='menubar'>
+    <span><h3>Scheduled Jobs</h3></span>
+        <div class="controls">
+                <button id="togglePrereq">
+                    <span>Show Pre-requisite Jobs</span><br>
+                </button>
+                <button id="toggleHistory">
+                    <span>Show Run History</span><br>
+                </button>
+                <button id="toggleSpecialInstructions">
+                    <span>Show Special Instructions</span><br>
+                </button>
+                         
+                <button id="copy-table">
+                    Copy Table <span class="small-font">to Word or Excel</span>
+                </button>
+
+            </div>
+    <span>
+        <a href="../output_programs/menu.html">Menus</a>
+        <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    </span>      
+</span>
+ 
+<table class="main-table" id="resultsTable">
+<thead>
+<tr>
+    <th style="width:5%;" >Robot Job</th>
+    <th style="width:10%;" >Description</th>
+    <th style="width:8%;" >Type</th>
+    <th style="width:20%;" >Command</th>    
+    <th class="thin filter-day" data-col="4" data-tooltip="Filter by Sunday">S</th>
+    <th class="thin filter-day" data-col="5" data-tooltip="Filter by Monday">M</th>
+    <th class="thin filter-day" data-col="6" data-tooltip="Filter by Tuesday">T</th>
+    <th class="thin filter-day" data-col="7"  data-tooltip="Filter by Wednesday">W</th>
+    <th class="thin filter-day" data-col="8" data-tooltip="Filter by Thursday">T</th>
+    <th class="thin filter-day" data-col="9" data-tooltip="Filter by Friday">F</th>
+    <th class="thin filter-day" data-col="10" data-tooltip="Filter by Saturday">S</th>
+    <th class="run_time_1" >Run Time 1</th>
+    <th class="run_time_2" >Run Time 2</th>
+    <th class="run_time_3" >Run Time 3</th>
+    <th style="width:15%;">Program</th>    
+    <th>Code/Cmd-Set/OID</th>
+    <th>Seq</th>
+
+</tr>
+</thead>
+<tbody><tr style="padding:3px;" data-group="MRPRUNJ">
+  
+    <td>MRPRUNJ</td>
+    <td>Import production orders from order entry or external systems</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MRPRUN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MRPRUN</a></td>
+  <td>800 
+      660 
+      978</td>
+    <td>1</td>
+    </tr>
+  <tr class='prereq-row' data-group="MRPRUNJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> MRPRUNBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="MRPRUNJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="MRPRUNJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PICKGENJ">
+  
+    <td>PICKGENJ</td>
+    <td>Run MRP (Material Requirements Planning) calculations</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PICKGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">10:10</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PICKGEN</a></td>
+  <td>978 
+      661 
+      979</td>
+    <td>2</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PICKGENJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PICKGENJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="MATISSJ">
+  
+    <td>MATISSJ</td>
+    <td>Generate picking lists for production orders</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MATISSUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MATISSUE</a></td>
+  <td>979 
+      662 
+      980</td>
+    <td>3</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="MATISSJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="MATISSJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PRODRECJ">
+  
+    <td>PRODRECJ</td>
+    <td>Post material issues to production work orders</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PRODRECEIPT)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PRODRECEIPT</a></td>
+  <td>980 
+      663 
+      981</td>
+    <td>4</td>
+    </tr>
+  <tr class='prereq-row' data-group="PRODRECJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PRODRECBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="PRODRECJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PRODRECJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="WIPRECONJ">
+  
+    <td>WIPRECONJ</td>
+    <td>Post completed production receipts to inventory</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/WIPRECON)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>WIPRECON</a></td>
+  <td>981 
+      664 
+      982</td>
+    <td>5</td>
+    </tr>
+  <tr class='prereq-row' data-group="WIPRECONJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> WIPRECONBKJ</td>
+  <td colspan="7">Job Number: 1235</td>
+  <td colspan="6">Description: Post completed production backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="WIPRECONJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="WIPRECONJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="INVPOSTJ">
+  
+    <td>INVPOSTJ</td>
+    <td>Reconcile work-in-process balances</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVPOST</a></td>
+  <td>982 
+      665 
+      983</td>
+    <td>6</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="INVPOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="INVPOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="REORDERJ">
+  
+    <td>REORDERJ</td>
+    <td>Post inventory transaction records</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/REORDCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>REORDCALC</a></td>
+  <td>983 
+      666 
+      984</td>
+    <td>7</td>
+    </tr>
+  <tr class='prereq-row' data-group="REORDERJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> REORDERBKJ</td>
+  <td colspan="7">Job Number: 1236</td>
+  <td colspan="6">Description: Post inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="REORDERJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="REORDERJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="EDIINJ">
+  
+    <td>EDIINJ</td>
+    <td>Calculate reorder quantities for stocked items</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/EDIINORD)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>EDIINORD</a></td>
+  <td>984 
+      667 
+      985</td>
+    <td>8</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="EDIINJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="EDIINJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ASNOUTJ">
+  
+    <td>ASNOUTJ</td>
+    <td>Import EDI customer orders</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/ASNCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ASNCREATE</a></td>
+  <td>985 
+      668 
+      986</td>
+    <td>9</td>
+    </tr>
+  <tr class='prereq-row' data-group="ASNOUTJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> ASNOUTBKJ</td>
+  <td colspan="7">Job Number: 1237</td>
+  <td colspan="6">Description: Import EDI backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="ASNOUTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ASNOUTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="SHIPCNFJ">
+  
+    <td>SHIPCNFJ</td>
+    <td>Create advance shipping notices for shipments</td>
+    <td>Command</td>
+    <td>CALL PGM(SHPLIB/SHIPCONF)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">16:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPCONF</a></td>
+  <td>986 
+      669 
+      987</td>
+    <td>10</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="SHIPCNFJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="SHIPCNFJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="COSTRLJ">
+  
+    <td>COSTRLJ</td>
+    <td>Confirm shipments and update order status</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/COSTROLL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>COSTROLL</a></td>
+  <td>987 
+      670 
+      988</td>
+    <td>11</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="COSTRLJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="COSTRLJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="INVVALJ">
+  
+    <td>INVVALJ</td>
+    <td>Roll up standard product costs</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVVALUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVVALUE</a></td>
+  <td>988 
+      671 
+      989</td>
+    <td>12</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="INVVALJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="INVVALJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CAPPLANJ">
+  
+    <td>CAPPLANJ</td>
+    <td>Calculate inventory valuation totals</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/CAPPLAN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CAPPLAN</a></td>
+  <td>989 
+      672 
+      990</td>
+    <td>13</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="CAPPLANJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CAPPLANJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="LOADBALJ">
+  
+    <td>LOADBALJ</td>
+    <td>Run capacity planning calculations</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/LOADBAL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">17:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>LOADBAL</a></td>
+  <td>990 
+      673 
+      991</td>
+    <td>14</td>
+    </tr>
+  <tr class='prereq-row' data-group="LOADBALJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> LOADBALBKJ</td>
+  <td colspan="7">Job Number: 1255</td>
+  <td colspan="6">Description: Run capacity planning backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="LOADBALJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="LOADBALJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="QCUPDJ">
+  
+    <td>QCUPDJ</td>
+    <td>Rebalance work center production loads</td>
+    <td>Command</td>
+    <td>CALL PGM(QCLIB/QCUPDATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>QCUPDATE</a></td>
+  <td>991 
+      674 
+      992</td>
+    <td>15</td>
+    </tr>
+  <tr class='prereq-row' data-group="QCUPDJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> QCUPDJ</td>
+  <td colspan="7">Job Number: 1256</td>
+  <td colspan="6">Description: Rebalance work center backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="QCUPDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="QCUPDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PURREQJ">
+  
+    <td>PURREQJ</td>
+    <td>Update quality control inspection results</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/PURREQGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">10:20</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PURREQGEN</a></td>
+  <td>992 
+      675 
+      993</td>
+    <td>16</td>
+    </tr>
+  <tr class='prereq-row' data-group="PURREQJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PURREQBKJ</td>
+  <td colspan="7">Job Number: 1257</td>
+  <td colspan="6">Description: QC update backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="PURREQJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PURREQJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="POCRTJ">
+  
+    <td>POCRTJ</td>
+    <td>Generate purchase requisitions from MRP output</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/POCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>POCREATE</a></td>
+  <td>993 
+      676 
+      994</td>
+    <td>17</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="POCRTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="POCRTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CYCPREPJ">
+  
+    <td>CYCPREPJ</td>
+    <td>Convert requisitions into purchase orders</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPREP)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPREP</a></td>
+  <td>994 
+      677 
+      995</td>
+    <td>18</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="CYCPREPJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CYCPREPJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CYCPOSTJ">
+  
+    <td>CYCPOSTJ</td>
+    <td>Prepare cycle count worksheets</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPOST</a></td>
+  <td>995 
+      678 
+      996</td>
+    <td>19</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="CYCPOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CYCPOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="GLPOSTJ">
+  
+    <td>GLPOSTJ</td>
+    <td>Post cycle count inventory adjustments</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/GLPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>GLPOST</a></td>
+  <td>996 
+      679 
+      997</td>
+    <td>20</td>
+    </tr>
+  <tr class='prereq-row' data-group="GLPOSTJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> GLPOSTBKJ</td>
+  <td colspan="7">Job Number: 1258</td>
+  <td colspan="6">Description: Inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="GLPOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="GLPOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="VARCALCJ">
+  
+    <td>VARCALCJ</td>
+    <td>Post manufacturing transactions to general ledger</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/VARCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>VARCALC</a></td>
+  <td>997 
+      680 
+      998</td>
+    <td>21</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="VARCALCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="VARCALCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="SHIPINVJ">
+  
+    <td>SHIPINVJ</td>
+    <td>Calculate production cost variances</td>
+    <td>Command</td>
+    <td>CALL PGM(ARLIB/SHIPINVC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPINVC</a></td>
+  <td>998 
+      681 
+      999</td>
+    <td>22</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="SHIPINVJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="SHIPINVJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PERCLSJ">
+  
+    <td>PERCLSJ</td>
+    <td>Generate invoices for shipped orders</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/PERIODCLS)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PERIODCLS</a></td>
+  <td>999 
+      682 
+      1000</td>
+    <td>23</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PERCLSJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PERCLSJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ARCHORDJ">
+  
+    <td>ARCHORDJ</td>
+    <td>Close financial accounting period</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/ORDARCH)</td>   
+
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ORDARCH</a></td>
+  <td>1000 
+      683 
+      1001</td>
+    <td>24</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ARCHORDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ARCHORDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="$TEST">
+  
+    <td>$TEST</td>
+    <td></td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MRPRUN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MRPRUN</a></td>
+  <td>807 
+      660 
+      978</td>
+    <td>25</td>
+    </tr>
+  <tr class='prereq-row' data-group="$TEST">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> MRPRUNBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="$TEST">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="$TEST">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ACTIBMCALL">
+  
+    <td>ACTIBMCALL</td>
+    <td>Activation des call home</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PICKGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">00:10</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PICKGEN</a></td>
+  <td>1227 
+      661 
+      979</td>
+    <td>26</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ACTIBMCALL">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ACTIBMCALL">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ACTIBMCALN">
+  
+    <td>ACTIBMCALN</td>
+    <td>Déactivation  call home</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MATISSUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MATISSUE</a></td>
+  <td>1228 
+      662 
+      980</td>
+    <td>27</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ACTIBMCALN">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ACTIBMCALN">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="AT4_$">
+  
+    <td>AT4_$</td>
+    <td>Soumis par GBDMEPATP4</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PRODRECEIPT)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PRODRECEIPT</a></td>
+  <td>932 
+      663 
+      981</td>
+    <td>28</td>
+    </tr>
+  <tr class='prereq-row' data-group="AT4_$">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PRODRECBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="AT4_$">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="AT4_$">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BCKSYSDEV">
+  
+    <td>BCKSYSDEV</td>
+    <td>Bck système DEV</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/WIPRECON)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>WIPRECON</a></td>
+  <td>100 
+      664 
+      982</td>
+    <td>29</td>
+    </tr>
+  <tr class='prereq-row' data-group="BCKSYSDEV">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> WIPRECONBKJ</td>
+  <td colspan="7">Job Number: 1235</td>
+  <td colspan="6">Description: Post completed production backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="BCKSYSDEV">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BCKSYSDEV">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BID_DDM">
+  
+    <td>BID_DDM</td>
+    <td>Bidon test DDM</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVPOST</a></td>
+  <td>1447 
+      665 
+      983</td>
+    <td>30</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BID_DDM">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BID_DDM">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BIDMEPAUTO">
+  
+    <td>BIDMEPAUTO</td>
+    <td>Job bidon mep auto dim 17</td>
+    <td>Other</td>
+    <td>CALL PGM(INVLIB/REORDCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>REORDCALC</a></td>
+  <td>1368 
+      666 
+      984</td>
+    <td>31</td>
+    </tr>
+  <tr class='prereq-row' data-group="BIDMEPAUTO">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> REORDERBKJ</td>
+  <td colspan="7">Job Number: 1236</td>
+  <td colspan="6">Description: Post inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="BIDMEPAUTO">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BIDMEPAUTO">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BIDONGBD">
+  
+    <td>BIDONGBD</td>
+    <td>Job bidon</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/EDIINORD)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>EDIINORD</a></td>
+  <td>787 
+      667 
+      985</td>
+    <td>32</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BIDONGBD">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BIDONGBD">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BIDONSAMED">
+  
+    <td>BIDONSAMED</td>
+    <td>Job bidon</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/ASNCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ASNCREATE</a></td>
+  <td>1294 
+      668 
+      986</td>
+    <td>33</td>
+    </tr>
+  <tr class='prereq-row' data-group="BIDONSAMED">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> ASNOUTBKJ</td>
+  <td colspan="7">Job Number: 1237</td>
+  <td colspan="6">Description: Import EDI backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="BIDONSAMED">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BIDONSAMED">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BIDONUSJOB">
+  
+    <td>BIDONUSJOB</td>
+    <td>Bidon pour User job</td>
+    <td>Command</td>
+    <td>CALL PGM(SHPLIB/SHIPCONF)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">16:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPCONF</a></td>
+  <td>977 
+      669 
+      987</td>
+    <td>34</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BIDONUSJOB">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BIDONUSJOB">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BIDON3H00">
+  
+    <td>BIDON3H00</td>
+    <td>Job bidon</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/COSTROLL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>COSTROLL</a></td>
+  <td>1192 
+      670 
+      988</td>
+    <td>35</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BIDON3H00">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BIDON3H00">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BIDON5H00">
+  
+    <td>BIDON5H00</td>
+    <td>Job bidon</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVVALUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVVALUE</a></td>
+  <td>1417 
+      671 
+      989</td>
+    <td>36</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BIDON5H00">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BIDON5H00">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BIDON5H45">
+  
+    <td>BIDON5H45</td>
+    <td>Job bidon</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/CAPPLAN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CAPPLAN</a></td>
+  <td>1107 
+      672 
+      990</td>
+    <td>37</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BIDON5H45">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BIDON5H45">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ORDIMPJ">
+  
+    <td>ORDIMPJ</td>
+    <td>Job bidon</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/LOADBAL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">17:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>LOADBAL</a></td>
+  <td>977 
+      673 
+      991</td>
+    <td>38</td>
+    </tr>
+  <tr class='prereq-row' data-group="ORDIMPJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> LOADBALBKJ</td>
+  <td colspan="7">Job Number: 1255</td>
+  <td colspan="6">Description: Run capacity planning backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="ORDIMPJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ORDIMPJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="MRPGENJ">
+  
+    <td>MRPGENJ</td>
+    <td>Run MRP generation cycle</td>
+    <td>Command</td>
+    <td>CALL PGM(QCLIB/QCUPDATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>QCUPDATE</a></td>
+  <td>2078 
+      674 
+      992</td>
+    <td>39</td>
+    </tr>
+  <tr class='prereq-row' data-group="MRPGENJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> QCUPDJ</td>
+  <td colspan="7">Job Number: 1256</td>
+  <td colspan="6">Description: Rebalance work center backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="MRPGENJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="MRPGENJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ORDSYNCJ">
+  
+    <td>ORDSYNCJ</td>
+    <td>Synchronize orders from external systems</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/PURREQGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">00:10</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PURREQGEN</a></td>
+  <td>2079 
+      675 
+      993</td>
+    <td>40</td>
+    </tr>
+  <tr class='prereq-row' data-group="ORDSYNCJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PURREQBKJ1</td>
+  <td colspan="7">Job Number: 1257</td>
+  <td colspan="6">Description: QC update backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="ORDSYNCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ORDSYNCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="STKADJJ">
+  
+    <td>STKADJJ</td>
+    <td>Adjust inventory stock balances</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/POCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>POCREATE</a></td>
+  <td>2080 
+      676 
+      994</td>
+    <td>41</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="STKADJJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="STKADJJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PRODPLNJ">
+  
+    <td>PRODPLNJ</td>
+    <td>Generate production planning schedule</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPREP)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPREP</a></td>
+  <td>2081 
+      677 
+      995</td>
+    <td>42</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PRODPLNJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PRODPLNJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="WIPUPDJ">
+  
+    <td>WIPUPDJ</td>
+    <td>Update work-in-progress status</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPOST</a></td>
+  <td>2082 
+      678 
+      996</td>
+    <td>43</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="WIPUPDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="WIPUPDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="INVADJJ">
+  
+    <td>INVADJJ</td>
+    <td>Adjust inventory discrepancies</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/GLPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>GLPOST</a></td>
+  <td>2083 
+      679 
+      997</td>
+    <td>44</td>
+    </tr>
+  <tr class='prereq-row' data-group="INVADJJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> GLPOSTBKJ</td>
+  <td colspan="7">Job Number: 1258</td>
+  <td colspan="6">Description: Inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="INVADJJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="INVADJJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="RCVPOSTJ">
+  
+    <td>RCVPOSTJ</td>
+    <td>Post receiving transactions</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/VARCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>VARCALC</a></td>
+  <td>2084 
+      680 
+      998</td>
+    <td>45</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="RCVPOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="RCVPOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="SHIPRELJ">
+  
+    <td>SHIPRELJ</td>
+    <td>Release shipments for processing</td>
+    <td>Command</td>
+    <td>CALL PGM(ARLIB/SHIPINVC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPINVC</a></td>
+  <td>2085 
+      681 
+      999</td>
+    <td>46</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="SHIPRELJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="SHIPRELJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ALLOCJ">
+  
+    <td>ALLOCJ</td>
+    <td>Allocate inventory to orders</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MRPRUN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MRPRUN</a></td>
+  <td>2086 
+      660 
+      978</td>
+    <td>47</td>
+    </tr>
+  <tr class='prereq-row' data-group="ALLOCJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> MRPRUNBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="ALLOCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ALLOCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BACKORDJ">
+  
+    <td>BACKORDJ</td>
+    <td>Process backorders</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PICKGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">00:10</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PICKGEN</a></td>
+  <td>2087 
+      661 
+      979</td>
+    <td>48</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BACKORDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BACKORDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="FORECASTJ">
+  
+    <td>FORECASTJ</td>
+    <td>Update demand forecasts</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MATISSUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MATISSUE</a></td>
+  <td>2088 
+      662 
+      980</td>
+    <td>49</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="FORECASTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="FORECASTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="SUPPLYPLNJ">
+  
+    <td>SUPPLYPLNJ</td>
+    <td>Generate supply planning projections</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PRODRECEIPT)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PRODRECEIPT</a></td>
+  <td>2089 
+      663 
+      981</td>
+    <td>50</td>
+    </tr>
+  <tr class='prereq-row' data-group="SUPPLYPLNJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PRODRECBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="SUPPLYPLNJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="SUPPLYPLNJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BOMUPDJ">
+  
+    <td>BOMUPDJ</td>
+    <td>Update bill of materials records</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/WIPRECON)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>WIPRECON</a></td>
+  <td>2090 
+      664 
+      982</td>
+    <td>51</td>
+    </tr>
+  <tr class='prereq-row' data-group="BOMUPDJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> WIPRECONBKJ</td>
+  <td colspan="7">Job Number: 1235</td>
+  <td colspan="6">Description: Post completed production backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="BOMUPDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BOMUPDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ROUTINGJ">
+  
+    <td>ROUTINGJ</td>
+    <td>Update routing operations</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVPOST</a></td>
+  <td>2091 
+      665 
+      983</td>
+    <td>52</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ROUTINGJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ROUTINGJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CAPREQJ">
+  
+    <td>CAPREQJ</td>
+    <td>Calculate capacity requirements</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/REORDCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>REORDCALC</a></td>
+  <td>2092 
+      666 
+      984</td>
+    <td>53</td>
+    </tr>
+  <tr class='prereq-row' data-group="CAPREQJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> REORDERBKJ</td>
+  <td colspan="7">Job Number: 1236</td>
+  <td colspan="6">Description: Post inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="CAPREQJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CAPREQJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="WORKLOADJ">
+  
+    <td>WORKLOADJ</td>
+    <td>Analyze machine workload</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/EDIINORD)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>EDIINORD</a></td>
+  <td>2093 
+      667 
+      985</td>
+    <td>54</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="WORKLOADJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="WORKLOADJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="SCHEDJ">
+  
+    <td>SCHEDJ</td>
+    <td>Generate detailed production schedule</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/ASNCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ASNCREATE</a></td>
+  <td>2094 
+      668 
+      986</td>
+    <td>55</td>
+    </tr>
+  <tr class='prereq-row' data-group="SCHEDJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> ASNOUTBKJ</td>
+  <td colspan="7">Job Number: 1237</td>
+  <td colspan="6">Description: Import EDI backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="SCHEDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="SCHEDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="JOBRELJ">
+  
+    <td>JOBRELJ</td>
+    <td>Release jobs to production</td>
+    <td>Command</td>
+    <td>CALL PGM(SHPLIB/SHIPCONF)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">16:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPCONF</a></td>
+  <td>2095 
+      669 
+      987</td>
+    <td>56</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="JOBRELJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="JOBRELJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="QCINSJ">
+  
+    <td>QCINSJ</td>
+    <td>Run quality control inspections</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/COSTROLL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>COSTROLL</a></td>
+  <td>2096 
+      670 
+      988</td>
+    <td>57</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="QCINSJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="QCINSJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="QCAPPRJ">
+  
+    <td>QCAPPRJ</td>
+    <td>Approve quality control results</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVVALUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVVALUE</a></td>
+  <td>2097 
+      671 
+      989</td>
+    <td>58</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="QCAPPRJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="QCAPPRJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="RETPOSTJ">
+  
+    <td>RETPOSTJ</td>
+    <td>Process return transactions</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/CAPPLAN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CAPPLAN</a></td>
+  <td>2098 
+      672 
+      990</td>
+    <td>59</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="RETPOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="RETPOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ADJPOSTJ">
+  
+    <td>ADJPOSTJ</td>
+    <td>Post inventory adjustments</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/LOADBAL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">17:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>LOADBAL</a></td>
+  <td>2099 
+      673 
+      991</td>
+    <td>60</td>
+    </tr>
+  <tr class='prereq-row' data-group="ADJPOSTJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> LOADBALBKJ</td>
+  <td colspan="7">Job Number: 1255</td>
+  <td colspan="6">Description: Run capacity planning backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="ADJPOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ADJPOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CYCLEJ">
+  
+    <td>CYCLEJ</td>
+    <td>Run cycle count processing</td>
+    <td>Command</td>
+    <td>CALL PGM(QCLIB/QCUPDATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>QCUPDATE</a></td>
+  <td>2100 
+      674 
+      992</td>
+    <td>61</td>
+    </tr>
+  <tr class='prereq-row' data-group="CYCLEJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> QCUPDJ</td>
+  <td colspan="7">Job Number: 1256</td>
+  <td colspan="6">Description: Rebalance work center backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="CYCLEJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CYCLEJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="STKVALJ">
+  
+    <td>STKVALJ</td>
+    <td>Recalculate stock valuation</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/PURREQGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">00:10</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PURREQGEN</a></td>
+  <td>2101 
+      675 
+      993</td>
+    <td>62</td>
+    </tr>
+  <tr class='prereq-row' data-group="STKVALJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PURREQBKJ2</td>
+  <td colspan="7">Job Number: 1257</td>
+  <td colspan="6">Description: QC update backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="STKVALJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="STKVALJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="COSTUPDJ">
+  
+    <td>COSTUPDJ</td>
+    <td>Update standard costing values</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/POCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>POCREATE</a></td>
+  <td>2102 
+      676 
+      994</td>
+    <td>63</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="COSTUPDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="COSTUPDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="GLINTJ">
+  
+    <td>GLINTJ</td>
+    <td>Interface transactions to general ledger</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPREP)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPREP</a></td>
+  <td>2103 
+      677 
+      995</td>
+    <td>64</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="GLINTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="GLINTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PAYPOSTJ">
+  
+    <td>PAYPOSTJ</td>
+    <td>Post vendor payments</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPOST</a></td>
+  <td>2104 
+      678 
+      996</td>
+    <td>65</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PAYPOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PAYPOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="INVPURJ">
+  
+    <td>INVPURJ</td>
+    <td>Process inventory purchases</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/GLPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>GLPOST</a></td>
+  <td>2105 
+      679 
+      997</td>
+    <td>66</td>
+    </tr>
+  <tr class='prereq-row' data-group="INVPURJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> GLPOSTBKJ</td>
+  <td colspan="7">Job Number: 1258</td>
+  <td colspan="6">Description: Inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="INVPURJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="INVPURJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ORDCLOSEJ">
+  
+    <td>ORDCLOSEJ</td>
+    <td>Close completed orders</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/VARCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>VARCALC</a></td>
+  <td>2106 
+      680 
+      998</td>
+    <td>67</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ORDCLOSEJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ORDCLOSEJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ORDOPENJ">
+  
+    <td>ORDOPENJ</td>
+    <td>Open new order batches</td>
+    <td>Command</td>
+    <td>CALL PGM(ARLIB/SHIPINVC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPINVC</a></td>
+  <td>2107 
+      681 
+      999</td>
+    <td>68</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ORDOPENJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ORDOPENJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="DATAIMPJ">
+  
+    <td>DATAIMPJ</td>
+    <td>Import external data feeds</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/PERIODCLS)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PERIODCLS</a></td>
+  <td>2108 
+      682 
+      1000</td>
+    <td>69</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="DATAIMPJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="DATAIMPJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="DATAEXPJ">
+  
+    <td>DATAEXPJ</td>
+    <td>Export reporting data</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/ORDARCH)</td>   
+
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ORDARCH</a></td>
+  <td>2109 
+      683 
+      1001</td>
+    <td>70</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="DATAEXPJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="DATAEXPJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="LOGARCHJ">
+  
+    <td>LOGARCHJ</td>
+    <td>Archive system logs</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MRPRUN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MRPRUN</a></td>
+  <td>2110 
+      660 
+      978</td>
+    <td>71</td>
+    </tr>
+  <tr class='prereq-row' data-group="LOGARCHJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> MRPRUNBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="LOGARCHJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="LOGARCHJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="AUDITJ">
+  
+    <td>AUDITJ</td>
+    <td>Run audit trail generation</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PICKGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">00:10</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PICKGEN</a></td>
+  <td>2111 
+      661 
+      979</td>
+    <td>72</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="AUDITJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="AUDITJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="USERSYNCJ">
+  
+    <td>USERSYNCJ</td>
+    <td>Synchronize user access records</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MATISSUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MATISSUE</a></td>
+  <td>2112 
+      662 
+      980</td>
+    <td>73</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="USERSYNCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="USERSYNCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="NOTIFYJ">
+  
+    <td>NOTIFYJ</td>
+    <td>Send system notifications</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PRODRECEIPT)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PRODRECEIPT</a></td>
+  <td>2113 
+      663 
+      981</td>
+    <td>74</td>
+    </tr>
+  <tr class='prereq-row' data-group="NOTIFYJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PRODRECBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="NOTIFYJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="NOTIFYJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ALERTJ">
+  
+    <td>ALERTJ</td>
+    <td>Generate exception alerts</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/WIPRECON)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>WIPRECON</a></td>
+  <td>2114 
+      664 
+      982</td>
+    <td>75</td>
+    </tr>
+  <tr class='prereq-row' data-group="ALERTJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> WIPRECONBKJ</td>
+  <td colspan="7">Job Number: 1235</td>
+  <td colspan="6">Description: Post completed production backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="ALERTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ALERTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ERRORLOGJ">
+  
+    <td>ERRORLOGJ</td>
+    <td>Log system errors</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVPOST</a></td>
+  <td>2115 
+      665 
+      983</td>
+    <td>76</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ERRORLOGJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ERRORLOGJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="MAINTJ">
+  
+    <td>MAINTJ</td>
+    <td>Run system maintenance tasks</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/REORDCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>REORDCALC</a></td>
+  <td>2116 
+      666 
+      984</td>
+    <td>77</td>
+    </tr>
+  <tr class='prereq-row' data-group="MAINTJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> REORDERBKJ</td>
+  <td colspan="7">Job Number: 1236</td>
+  <td colspan="6">Description: Post inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="MAINTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="MAINTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BACKUPJ">
+  
+    <td>BACKUPJ</td>
+    <td>Execute database backup</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/EDIINORD)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>EDIINORD</a></td>
+  <td>2117 
+      667 
+      985</td>
+    <td>78</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BACKUPJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BACKUPJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="RESTOREJ">
+  
+    <td>RESTOREJ</td>
+    <td>Restore database from backup</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/ASNCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ASNCREATE</a></td>
+  <td>2118 
+      668 
+      986</td>
+    <td>79</td>
+    </tr>
+  <tr class='prereq-row' data-group="RESTOREJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> ASNOUTBKJ</td>
+  <td colspan="7">Job Number: 1237</td>
+  <td colspan="6">Description: Import EDI backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="RESTOREJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="RESTOREJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CLEANJ">
+  
+    <td>CLEANJ</td>
+    <td>Clean temporary processing data</td>
+    <td>Command</td>
+    <td>CALL PGM(SHPLIB/SHIPCONF)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">16:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPCONF</a></td>
+  <td>2119 
+      669 
+      987</td>
+    <td>80</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="CLEANJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CLEANJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="INDEXJ">
+  
+    <td>INDEXJ</td>
+    <td>Rebuild database indexes</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/COSTROLL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>COSTROLL</a></td>
+  <td>2120 
+      670 
+      988</td>
+    <td>81</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="INDEXJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="INDEXJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="OPTIMJ">
+  
+    <td>OPTIMJ</td>
+    <td>Optimize database performance</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVVALUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVVALUE</a></td>
+  <td>2121 
+      671 
+      989</td>
+    <td>82</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="OPTIMJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="OPTIMJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="VALIDJ">
+  
+    <td>VALIDJ</td>
+    <td>Validate transaction records</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/CAPPLAN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CAPPLAN</a></td>
+  <td>2122 
+      672 
+      990</td>
+    <td>83</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="VALIDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="VALIDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CHECKJ">
+  
+    <td>CHECKJ</td>
+    <td>Run data consistency checks</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/LOADBAL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">17:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>LOADBAL</a></td>
+  <td>2123 
+      673 
+      991</td>
+    <td>84</td>
+    </tr>
+  <tr class='prereq-row' data-group="CHECKJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> LOADBALBKJ</td>
+  <td colspan="7">Job Number: 1255</td>
+  <td colspan="6">Description: Run capacity planning backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="CHECKJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CHECKJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="STATJ">
+  
+    <td>STATJ</td>
+    <td>Generate system statistics</td>
+    <td>Command</td>
+    <td>CALL PGM(QCLIB/QCUPDATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>QCUPDATE</a></td>
+  <td>2124 
+      674 
+      992</td>
+    <td>85</td>
+    </tr>
+  <tr class='prereq-row' data-group="STATJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> QCUPDJ</td>
+  <td colspan="7">Job Number: 1256</td>
+  <td colspan="6">Description: Rebalance work center backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="STATJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="STATJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="REPORTJ">
+  
+    <td>REPORTJ</td>
+    <td>Produce operational reports</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/PURREQGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">00:10</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PURREQGEN</a></td>
+  <td>2125 
+      675 
+      993</td>
+    <td>86</td>
+    </tr>
+  <tr class='prereq-row' data-group="REPORTJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PURREQBKJ3</td>
+  <td colspan="7">Job Number: 1257</td>
+  <td colspan="6">Description: QC update backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="REPORTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="REPORTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="DASHJ">
+  
+    <td>DASHJ</td>
+    <td>Update dashboard metrics</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/POCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>POCREATE</a></td>
+  <td>2126 
+      676 
+      994</td>
+    <td>87</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="DASHJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="DASHJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="INTFCJ">
+  
+    <td>INTFCJ</td>
+    <td>Process system integrations</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPREP)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPREP</a></td>
+  <td>2127 
+      677 
+      995</td>
+    <td>88</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="INTFCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="INTFCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ROBOT_JOB_NAME">
+  
+    <td>ROBOT_JOB_NAME</td>
+    <td>ROBOT_JOB_DESC</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPOST</a></td>
+  <td>2128 
+      678 
+      996</td>
+    <td>89</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ROBOT_JOB_NAME">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ROBOT_JOB_NAME">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="POREQJ">
+  
+    <td>POREQJ</td>
+    <td>Generate purchase requisitions</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/GLPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>GLPOST</a></td>
+  <td>2129 
+      679 
+      997</td>
+    <td>90</td>
+    </tr>
+  <tr class='prereq-row' data-group="POREQJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> GLPOSTBKJ</td>
+  <td colspan="7">Job Number: 1258</td>
+  <td colspan="6">Description: Inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="POREQJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="POREQJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="POVENCJ">
+  
+    <td>POVENCJ</td>
+    <td>Confirm vendor purchase orders</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/VARCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>VARCALC</a></td>
+  <td>2130 
+      680 
+      998</td>
+    <td>91</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="POVENCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="POVENCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="VENSCHJ">
+  
+    <td>VENSCHJ</td>
+    <td>Update vendor delivery schedules</td>
+    <td>Command</td>
+    <td>CALL PGM(ARLIB/SHIPINVC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPINVC</a></td>
+  <td>2131 
+      681 
+      999</td>
+    <td>92</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="VENSCHJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="VENSCHJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ASNRECVJ">
+  
+    <td>ASNRECVJ</td>
+    <td>Process advanced shipping notices</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/PERIODCLS)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PERIODCLS</a></td>
+  <td>2132 
+      682 
+      1000</td>
+    <td>93</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="ASNRECVJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ASNRECVJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="LNDCOSTJ">
+  
+    <td>LNDCOSTJ</td>
+    <td>Calculate landed cost allocations</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/ORDARCH)</td>   
+
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ORDARCH</a></td>
+  <td>2133 
+      683 
+      1001</td>
+    <td>94</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="LNDCOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="LNDCOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="FRGHTUPDJ">
+  
+    <td>FRGHTUPDJ</td>
+    <td>Update freight and shipping rates</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MRPRUN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MRPRUN</a></td>
+  <td>2134 
+      660 
+      978</td>
+    <td>95</td>
+    </tr>
+  <tr class='prereq-row' data-group="FRGHTUPDJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> MRPRUNBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="FRGHTUPDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="FRGHTUPDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CUSTSYNCJ">
+  
+    <td>CUSTSYNCJ</td>
+    <td>Sync customer master data</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PICKGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">00:20</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PICKGEN</a></td>
+  <td>2135 
+      661 
+      979</td>
+    <td>96</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="CUSTSYNCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CUSTSYNCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CRLIMITJ">
+  
+    <td>CRLIMITJ</td>
+    <td>Run credit limit verification</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MATISSUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MATISSUE</a></td>
+  <td>2136 
+      662 
+      980</td>
+    <td>97</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="CRLIMITJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CRLIMITJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ARAGINGJ">
+  
+    <td>ARAGINGJ</td>
+    <td>Generate accounts receivable aging</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PRODRECEIPT)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PRODRECEIPT</a></td>
+  <td>2137 
+      663 
+      981</td>
+    <td>98</td>
+    </tr>
+  <tr class='prereq-row' data-group="ARAGINGJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PRODRECBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="ARAGINGJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ARAGINGJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="APAGINGJ">
+  
+    <td>APAGINGJ</td>
+    <td>Generate accounts payable aging</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/WIPRECON)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>WIPRECON</a></td>
+  <td>2138 
+      664 
+      982</td>
+    <td>99</td>
+    </tr>
+  <tr class='prereq-row' data-group="APAGINGJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> WIPRECONBKJ</td>
+  <td colspan="7">Job Number: 1235</td>
+  <td colspan="6">Description: Post completed production backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="APAGINGJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="APAGINGJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="TAXCALCJ">
+  
+    <td>TAXCALCJ</td>
+    <td>Calculate regional tax liabilities</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVPOST</a></td>
+  <td>2139 
+      665 
+      983</td>
+    <td>100</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="TAXCALCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="TAXCALCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CURREVALJ">
+  
+    <td>CURREVALJ</td>
+    <td>Revalue foreign currency balances</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/REORDCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>REORDCALC</a></td>
+  <td>2140 
+      666 
+      984</td>
+    <td>101</td>
+    </tr>
+  <tr class='prereq-row' data-group="CURREVALJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> REORDERBKJ</td>
+  <td colspan="7">Job Number: 1236</td>
+  <td colspan="6">Description: Post inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="CURREVALJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CURREVALJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="RECONJ">
+  
+    <td>RECONJ</td>
+    <td>Run bank statement reconciliation</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/EDIINORD)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>EDIINORD</a></td>
+  <td>2141 
+      667 
+      985</td>
+    <td>102</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="RECONJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="RECONJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="FIXASTJ">
+  
+    <td>FIXASTJ</td>
+    <td>Calculate fixed asset depreciation</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/ASNCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ASNCREATE</a></td>
+  <td>2142 
+      668 
+      986</td>
+    <td>103</td>
+    </tr>
+  <tr class='prereq-row' data-group="FIXASTJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> ASNOUTBKJ</td>
+  <td colspan="7">Job Number: 1237</td>
+  <td colspan="6">Description: Import EDI backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="FIXASTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="FIXASTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BUDGETJ">
+  
+    <td>BUDGETJ</td>
+    <td>Process budget versus actuals</td>
+    <td>Command</td>
+    <td>CALL PGM(SHPLIB/SHIPCONF)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">16:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPCONF</a></td>
+  <td>2143 
+      669 
+      987</td>
+    <td>104</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BUDGETJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BUDGETJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="COMMISJ">
+  
+    <td>COMMISJ</td>
+    <td>Calculate sales commissions</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/COSTROLL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>COSTROLL</a></td>
+  <td>2144 
+      670 
+      988</td>
+    <td>105</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="COMMISJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="COMMISJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PRICELISTJ">
+  
+    <td>PRICELISTJ</td>
+    <td>Update global price list records</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVVALUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVVALUE</a></td>
+  <td>2145 
+      671 
+      989</td>
+    <td>106</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PRICELISTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PRICELISTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PROMOUPDJ">
+  
+    <td>PROMOUPDJ</td>
+    <td>Apply active promotional pricing</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/CAPPLAN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CAPPLAN</a></td>
+  <td>2146 
+      672 
+      990</td>
+    <td>107</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PROMOUPDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PROMOUPDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="KITASSYJ">
+  
+    <td>KITASSYJ</td>
+    <td>Process kit assembly work orders</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/LOADBAL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">17:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>LOADBAL</a></td>
+  <td>2147 
+      673 
+      991</td>
+    <td>108</td>
+    </tr>
+  <tr class='prereq-row' data-group="KITASSYJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> LOADBALBKJ</td>
+  <td colspan="7">Job Number: 1255</td>
+  <td colspan="6">Description: Run capacity planning backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="KITASSYJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="KITASSYJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="DISASSYJ">
+  
+    <td>DISASSYJ</td>
+    <td>Process product disassembly jobs</td>
+    <td>Command</td>
+    <td>CALL PGM(QCLIB/QCUPDATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>QCUPDATE</a></td>
+  <td>2148 
+      674 
+      992</td>
+    <td>109</td>
+    </tr>
+  <tr class='prereq-row' data-group="DISASSYJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> QCUPDJ</td>
+  <td colspan="7">Job Number: 1256</td>
+  <td colspan="6">Description: Rebalance work center backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="DISASSYJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="DISASSYJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="LOTTRACJ">
+  
+    <td>LOTTRACJ</td>
+    <td>Generate lot traceability reports</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/PURREQGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">00:15</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PURREQGEN</a></td>
+  <td>2149 
+      675 
+      993</td>
+    <td>110</td>
+    </tr>
+  <tr class='prereq-row' data-group="LOTTRACJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PURREQBKJ4</td>
+  <td colspan="7">Job Number: 1257</td>
+  <td colspan="6">Description: QC update backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="LOTTRACJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="LOTTRACJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="SERNUMJ">
+  
+    <td>SERNUMJ</td>
+    <td>Synchronize serial number records</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/POCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>POCREATE</a></td>
+  <td>2150 
+      676 
+      994</td>
+    <td>111</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="SERNUMJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="SERNUMJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="EXPDATEJ">
+  
+    <td>EXPDATEJ</td>
+    <td>Identify expiring stock batches</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPREP)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPREP</a></td>
+  <td>2151 
+      677 
+      995</td>
+    <td>112</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="EXPDATEJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="EXPDATEJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PICKLISTJ">
+  
+    <td>PICKLISTJ</td>
+    <td>Generate warehouse picking lists</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPOST</a></td>
+  <td>2152 
+      678 
+      996</td>
+    <td>113</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PICKLISTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PICKLISTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PUTAWAYJ">
+  
+    <td>PUTAWAYJ</td>
+    <td>Assign bin locations for putaway</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/GLPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>GLPOST</a></td>
+  <td>2153 
+      679 
+      997</td>
+    <td>114</td>
+    </tr>
+  <tr class='prereq-row' data-group="PUTAWAYJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> GLPOSTBKJ</td>
+  <td colspan="7">Job Number: 1258</td>
+  <td colspan="6">Description: Inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="PUTAWAYJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PUTAWAYJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BINREPLJ">
+  
+    <td>BINREPLJ</td>
+    <td>Trigger bin replenishment tasks</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/VARCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>VARCALC</a></td>
+  <td>2154 
+      680 
+      998</td>
+    <td>115</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BINREPLJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BINREPLJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="WHMOVJ">
+  
+    <td>WHMOVJ</td>
+    <td>Process internal warehouse moves</td>
+    <td>Command</td>
+    <td>CALL PGM(ARLIB/SHIPINVC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPINVC</a></td>
+  <td>2155 
+      681 
+      999</td>
+    <td>116</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="WHMOVJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="WHMOVJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PALLETJ">
+  
+    <td>PALLETJ</td>
+    <td>Consolidate items into pallet IDs</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/PERIODCLS)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PERIODCLS</a></td>
+  <td>2156 
+      682 
+      1000</td>
+    <td>117</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PALLETJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PALLETJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="LABORUPDJ">
+  
+    <td>LABORUPDJ</td>
+    <td>Sync shop floor labor hours</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/ORDARCH)</td>   
+
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ORDARCH</a></td>
+  <td>2157 
+      683 
+      1001</td>
+    <td>118</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="LABORUPDJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="LABORUPDJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="SCRAPJ">
+  
+    <td>SCRAPJ</td>
+    <td>Post production scrap transactions</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MRPRUN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MRPRUN</a></td>
+  <td>2158 
+      660 
+      978</td>
+    <td>119</td>
+    </tr>
+  <tr class='prereq-row' data-group="SCRAPJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> MRPRUNBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="SCRAPJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="SCRAPJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="REWORKJ">
+  
+    <td>REWORKJ</td>
+    <td>Initialize rework production orders</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PICKGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">00:10</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PICKGEN</a></td>
+  <td>2159 
+      661 
+      979</td>
+    <td>120</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="REWORKJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="REWORKJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="TOOLMNTJ">
+  
+    <td>TOOLMNTJ</td>
+    <td>Schedule machine tooling maintenance</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/MATISSUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>MATISSUE</a></td>
+  <td>2160 
+      662 
+      980</td>
+    <td>121</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="TOOLMNTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="TOOLMNTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="DOWNTIMJ">
+  
+    <td>DOWNTIMJ</td>
+    <td>Log equipment downtime events</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/PRODRECEIPT)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PRODRECEIPT</a></td>
+  <td>2161 
+      663 
+      981</td>
+    <td>122</td>
+    </tr>
+  <tr class='prereq-row' data-group="DOWNTIMJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PRODRECBKJ</td>
+  <td colspan="7">Job Number: 1234</td>
+  <td colspan="6">Description: Post material backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="DOWNTIMJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="DOWNTIMJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="OEEALGOJ">
+  
+    <td>OEEALGOJ</td>
+    <td>Calculate overall equipment effectiveness</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/WIPRECON)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>WIPRECON</a></td>
+  <td>2162 
+      664 
+      982</td>
+    <td>123</td>
+    </tr>
+  <tr class='prereq-row' data-group="OEEALGOJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> WIPRECONBKJ</td>
+  <td colspan="7">Job Number: 1235</td>
+  <td colspan="6">Description: Post completed production backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="OEEALGOJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="OEEALGOJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BYPRODJ">
+  
+    <td>BYPRODJ</td>
+    <td>Account for by-product generation</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVPOST</a></td>
+  <td>2163 
+      665 
+      983</td>
+    <td>124</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BYPRODJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BYPRODJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="COPRODJ">
+  
+    <td>COPRODJ</td>
+    <td>Process co-product production splits</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/REORDCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>REORDCALC</a></td>
+  <td>2164 
+      666 
+      984</td>
+    <td>125</td>
+    </tr>
+  <tr class='prereq-row' data-group="COPRODJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> REORDERBKJ</td>
+  <td colspan="7">Job Number: 1236</td>
+  <td colspan="6">Description: Post inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="COPRODJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="COPRODJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BOMVALJ">
+  
+    <td>BOMVALJ</td>
+    <td>Validate BOM structural integrity</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/EDIINORD)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>EDIINORD</a></td>
+  <td>2165 
+      667 
+      985</td>
+    <td>126</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="BOMVALJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BOMVALJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="ECOPROCJ">
+  
+    <td>ECOPROCJ</td>
+    <td>Process engineering change orders</td>
+    <td>Command</td>
+    <td>CALL PGM(EDILIB/ASNCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>ASNCREATE</a></td>
+  <td>2166 
+      668 
+      986</td>
+    <td>127</td>
+    </tr>
+  <tr class='prereq-row' data-group="ECOPROCJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> ASNOUTBKJ</td>
+  <td colspan="7">Job Number: 1237</td>
+  <td colspan="6">Description: Import EDI backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="ECOPROCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="ECOPROCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="PLMINTJ">
+  
+    <td>PLMINTJ</td>
+    <td>Interface with PLM design software</td>
+    <td>Command</td>
+    <td>CALL PGM(SHPLIB/SHIPCONF)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">16:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>SHIPCONF</a></td>
+  <td>2167 
+      669 
+      987</td>
+    <td>128</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="PLMINTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="PLMINTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="KITSPLTJ">
+  
+    <td>KITSPLTJ</td>
+    <td>Deconstruct kits into components</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/COSTROLL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>COSTROLL</a></td>
+  <td>2168 
+      670 
+      988</td>
+    <td>129</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="KITSPLTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="KITSPLTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="TRNPOSTJ">
+  
+    <td>TRNPOSTJ</td>
+    <td>Post inter-company transfer orders</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/INVVALUE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>INVVALUE</a></td>
+  <td>2169 
+      671 
+      989</td>
+    <td>130</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="TRNPOSTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="TRNPOSTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="STKRESRVJ">
+  
+    <td>STKRESRVJ</td>
+    <td>Soft-reserve inventory for projects</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/CAPPLAN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CAPPLAN</a></td>
+  <td>2170 
+      672 
+      990</td>
+    <td>131</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="STKRESRVJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="STKRESRVJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="DROPSHPJ">
+  
+    <td>DROPSHPJ</td>
+    <td>Process drop-shipment fulfillment</td>
+    <td>Command</td>
+    <td>CALL PGM(MFGLIB/LOADBAL)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">17:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>LOADBAL</a></td>
+  <td>2171 
+      673 
+      991</td>
+    <td>132</td>
+    </tr>
+  <tr class='prereq-row' data-group="DROPSHPJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> LOADBALBKJ</td>
+  <td colspan="7">Job Number: 1255</td>
+  <td colspan="6">Description: Run capacity planning backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="DROPSHPJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="DROPSHPJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="BACKLUSHJ">
+  
+    <td>BACKLUSHJ</td>
+    <td>Execute backflush inventory relief</td>
+    <td>Command</td>
+    <td>CALL PGM(QCLIB/QCUPDATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">20:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>QCUPDATE</a></td>
+  <td>2172 
+      674 
+      992</td>
+    <td>133</td>
+    </tr>
+  <tr class='prereq-row' data-group="BACKLUSHJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> QCUPDJ</td>
+  <td colspan="7">Job Number: 1256</td>
+  <td colspan="6">Description: Rebalance work center backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="BACKLUSHJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="BACKLUSHJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="VARIANCJ">
+  
+    <td>VARIANCJ</td>
+    <td>Calculate production cost variances</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/PURREQGEN)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">10:30</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>PURREQGEN</a></td>
+  <td>2173 
+      675 
+      993</td>
+    <td>134</td>
+    </tr>
+  <tr class='prereq-row' data-group="VARIANCJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> PURREQBKJ</td>
+  <td colspan="7">Job Number: 1257</td>
+  <td colspan="6">Description: QC update backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="VARIANCJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="VARIANCJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="YIELDALJ">
+  
+    <td>YIELDALJ</td>
+    <td>Analyze production yield percentages</td>
+    <td>Command</td>
+    <td>CALL PGM(PURLIB/POCREATE)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>POCREATE</a></td>
+  <td>2174 
+      676 
+      994</td>
+    <td>135</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="YIELDALJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="YIELDALJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="UOMCONVJ">
+  
+    <td>UOMCONVJ</td>
+    <td>Process unit of measure conversions</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPREP)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">03:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPREP</a></td>
+  <td>2175 
+      677 
+      995</td>
+    <td>136</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="UOMCONVJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="UOMCONVJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="LABTESTJ">
+  
+    <td>LABTESTJ</td>
+    <td>Sync laboratory test specifications</td>
+    <td>Command</td>
+    <td>CALL PGM(INVLIB/CNTPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:00</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>CNTPOST</a></td>
+  <td>2176 
+      678 
+      996</td>
+    <td>137</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="LABTESTJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="LABTESTJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="CERTGENJ">
+  
+    <td>CERTGENJ</td>
+    <td>Generate certificates of analysis</td>
+    <td>Command</td>
+    <td>CALL PGM(FINLIB/GLPOST)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">05:45</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>GLPOST</a></td>
+  <td>2177 
+      679 
+      997</td>
+    <td>138</td>
+    </tr>
+  <tr class='prereq-row' data-group="CERTGENJ">
+  <td colspan="2"></td>
+  <td colspan="2"><b>Pre-requisite job:</b> GLPOSTBKJ</td>
+  <td colspan="7">Job Number: 1258</td>
+  <td colspan="6">Description: Inventory backup</td>
+</tr>
+<tr class="special-instructions-row" data-group="CERTGENJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="CERTGENJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+<tr style="padding:3px;" data-group="SHELFLIFJ">
+  
+    <td>SHELFLIFJ</td>
+    <td>Update shelf-life remaining status</td>
+    <td>Command</td>
+    <td>CALL PGM(COSTLIB/VARCALC)</td>   
+
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin">Y</td>   
+    <td class="thin"></td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>   
+    <td class="thin">99:99</td>
+
+  <td><a href='../output-programs/not_found.html'>VARCALC</a></td>
+  <td>2178 
+      680 
+      998</td>
+    <td>139</td>
+    </tr>
+  
+<tr class="special-instructions-row" data-group="SHELFLIFJ">
+  <td colspan="17">Special Instructions</td>  
+</tr>
+<tr class="history-row" data-group="SHELFLIFJ">
+  <td colspan="2">Last run" YYY-MM-DD  HH:MM</td>
+  <td colspan="2">Run Time HH:MM:SS</td>
+  <td colspan="10">Completion Message:</td>
+  <td colspan="3"></td>
+</tr>
+</tbody>
+</table>
+ 
+</body>
+</html>

@@ -1,0 +1,300 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS945P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS945P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Issue Severity Definition</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R945P1</div>
+        <div><b>Fields:</b> 21</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Nbr</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSTYP</td>
+    <td class='altname'>ISSTYP</td>
+    <td class='desc'>Issue Type</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>ISSTYP//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMSEV</td>
+    <td class='altname'>PBMSEV</td>
+    <td class='desc'>Problem Severity</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>PBMSEV//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMDES</td>
+    <td class='altname'>PBMDES</td>
+    <td class='desc'>Problem Description</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>40</td>
+    <td>PBMDES//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMCBY</td>
+    <td class='altname'>PBMCBY</td>
+    <td class='desc'>Created By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>PBMCBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMCDT</td>
+    <td class='altname'>PBMCDT</td>
+    <td class='desc'>Created Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>PBMCDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMCTM</td>
+    <td class='altname'>PBMCTM</td>
+    <td class='desc'>Created Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>PBMCTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMCAM</td>
+    <td class='altname'>PBMCAM</td>
+    <td class='desc'>Created AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>PBMCAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMUBY</td>
+    <td class='altname'>PBMUBY</td>
+    <td class='desc'>Updated By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>PBMUBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMUDT</td>
+    <td class='altname'>PBMUDT</td>
+    <td class='desc'>Updated Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>PBMUDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMUTM</td>
+    <td class='altname'>PBMUTM</td>
+    <td class='desc'>Updated Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>PBMUTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMUAM</td>
+    <td class='altname'>PBMUAM</td>
+    <td class='desc'>Updated AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>PBMUAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMDBY</td>
+    <td class='altname'>PBMDBY</td>
+    <td class='desc'>Deleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>PBMDBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMDDT</td>
+    <td class='altname'>PBMDDT</td>
+    <td class='desc'>Deleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>PBMDDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMDTM</td>
+    <td class='altname'>PBMDTM</td>
+    <td class='desc'>Deleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>PBMDTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMDAM</td>
+    <td class='altname'>PBMDAM</td>
+    <td class='desc'>Deleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>PBMDAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMUNB</td>
+    <td class='altname'>PBMUNB</td>
+    <td class='desc'>Undeleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>PBMUNB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMUND</td>
+    <td class='altname'>PBMUND</td>
+    <td class='desc'>Undeleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>PBMUND//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMUNT</td>
+    <td class='altname'>PBMUNT</td>
+    <td class='desc'>Undeleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>PBMUNT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMUNA</td>
+    <td class='altname'>PBMUNA</td>
+    <td class='desc'>Undeleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>PBMUNA//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>PBMACT</td>
+    <td class='altname'>PBMACT</td>
+    <td class='desc'>Active Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>PBMACT//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS945P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>IS945L1</strong></td>
+    <td>Issue Severity by Unqiue Type</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>ISSTYP</b> - Issue Type <span class='type'>Alpha 3 ASC</span></div><br><div class='key-row'><b>PBMSEV</b> - Problem Severity <span class='type'>Zoned Decimal 3,0 ASC</span></div></td>
+</tr></tbody></table></body></html>

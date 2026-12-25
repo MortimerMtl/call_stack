@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS944P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS944P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Locations</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R944P1</div>
+        <div><b>Fields:</b> 20</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Nbr</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPLCD</td>
+    <td class='altname'>CMPLCD</td>
+    <td class='desc'>Location Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>4</td>
+    <td>CMPLCD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPLOC</td>
+    <td class='altname'>CMPLOC</td>
+    <td class='desc'>Location Description</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>CMPLOC//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCCBY</td>
+    <td class='altname'>LOCCBY</td>
+    <td class='desc'>Created By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>LOCCBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCCDT</td>
+    <td class='altname'>LOCCDT</td>
+    <td class='desc'>Created Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>LOCCDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCCTM</td>
+    <td class='altname'>LOCCTM</td>
+    <td class='desc'>Created Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>LOCCTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCCAM</td>
+    <td class='altname'>LOCCAM</td>
+    <td class='desc'>Created AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>LOCCAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCUBY</td>
+    <td class='altname'>LOCUBY</td>
+    <td class='desc'>Updated By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>LOCUBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCUDT</td>
+    <td class='altname'>LOCUDT</td>
+    <td class='desc'>Updated Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>LOCUDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCUTM</td>
+    <td class='altname'>LOCUTM</td>
+    <td class='desc'>Updated Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>LOCUTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCUAM</td>
+    <td class='altname'>LOCUAM</td>
+    <td class='desc'>Updated AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>LOCUAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCDBY</td>
+    <td class='altname'>LOCDBY</td>
+    <td class='desc'>Deleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>LOCDBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCDDT</td>
+    <td class='altname'>LOCDDT</td>
+    <td class='desc'>Deleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>LOCDDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCDTM</td>
+    <td class='altname'>LOCDTM</td>
+    <td class='desc'>Deleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>LOCDTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCDAM</td>
+    <td class='altname'>LOCDAM</td>
+    <td class='desc'>Deleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>LOCDAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCUNB</td>
+    <td class='altname'>LOCUNB</td>
+    <td class='desc'>Undeleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>LOCUNB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCUND</td>
+    <td class='altname'>LOCUND</td>
+    <td class='desc'>Undeleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>LOCUND//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCUNT</td>
+    <td class='altname'>LOCUNT</td>
+    <td class='desc'>Undeleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>LOCUNT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCUNA</td>
+    <td class='altname'>LOCUNA</td>
+    <td class='desc'>Undeleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>LOCUNA//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LOCACT</td>
+    <td class='altname'>LOCACT</td>
+    <td class='desc'>Active Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>LOCACT//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS944P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>IS944L1</strong></td>
+    <td>Locations by Unique Code</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>CMPLCD</b> - Location Code <span class='type'>Alpha 4 ASC</span></div></td>
+</tr></tbody></table></body></html>

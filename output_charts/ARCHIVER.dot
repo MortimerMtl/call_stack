@@ -1,0 +1,409 @@
+digraph ProgramHierarchy {
+
+    graph [
+        rankdir=TB,
+        bgcolor="white",
+        pad=0.5,
+        nodesep=0.5,
+        ranksep=0.8,
+        splines=polyline,
+        concentrate=false
+    ];
+
+    node [
+        fontname="Arial",
+        fontsize=10,
+        margin="0.15,0.10"
+    ];
+
+    edge [
+        fontname="Arial",
+        fontsize=8,
+        arrowsize=0.7
+    ];
+    "IS936C4" [
+        label="IS936C4\nSource Archive - Maaitain Archive\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS936C2" [
+        label="IS936C2\nSource Archive - Maintain Archive\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "&WKFIL" [
+        label="&WKFIL\nFILE",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#F4CCCC"
+    ];
+    "SNDMSGX" [
+        label="SNDMSGX\nSend Message\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "&CURFIL" [
+        label="&CURFIL\nFILE",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#F4CCCC"
+    ];
+    "IS936C3" [
+        label="IS936C3\nSource Archive - Maintain Archive\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS510R0" [
+        label="IS510R0\nSource Archive System Guide\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "RMVMSGX" [
+        label="RMVMSGX\nRemove Message\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "QDDSSRC" [
+        label="QDDSSRC\nSource - DDS\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "ARCHIVED" [
+        label="ARCHIVED\nMaintain Source Archive\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS936C1" [
+        label="IS936C1\nSource Archive - Maintain Archive\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "OLDSRC" [
+        label="OLDSRC\nFILE",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#F4CCCC"
+    ];
+    "IS510D0" [
+        label="IS510D0\nSource Archive System Guide\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS936R1" [
+        label="IS936R1\nSource Archive - Maintain Archive\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS935DTA" [
+        label="IS935DTA\n*DTAARA",
+        shape="ellipse",
+        style="filled",
+        fillcolor="#E8E8E8"
+    ];
+    "ARCHIVEP" [
+        label="ARCHIVEP\nMaintain Source Archive\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS935L2" [
+        label="IS935L2\nSource Archive - Edit Option\nLF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#e8c4c4"
+    ];
+    "IS936C5" [
+        label="IS936C5\nSource Archive - Maintain Archive\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS936D1" [
+        label="IS936D1\nSource Archive - Maintain Archive\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS935P1" [
+        label="IS935P1\nSource Archive - Edit Option\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "*VARIABLE" [
+        label="*VARIABLE\n*PGM",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "ARCHIVER" [
+        label="ARCHIVER\nMaintain Source Archive\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS935R1" [
+        label="IS935R1\nSource Archive - Edit Option\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+        "ARCHIVER" -> "ARCHIVEP" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+    "ARCHIVER" -> "IS510R0" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "ARCHIVER" -> "*VARIABLE" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS936R1" -> "IS936C3" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS936C2" -> "&WKFIL" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "IS936R1" -> "IS935P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS936C2" -> "IS935DTA" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS936R1" -> "IS935L2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS936C2" -> "OLDSRC" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+    "ARCHIVER" -> "SNDMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS936C2" -> "QDDSSRC" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "IS510R0" -> "IS510D0" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+    "IS936R1" -> "IS936C2" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS936C5" -> "IS935DTA" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS936C5" -> "&CURFIL" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS936R1" -> "RMVMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS936R1" -> "SNDMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS936C5" -> "IS935R1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS936C5" -> "OLDSRC" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS935R1" -> "IS935P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS936C1" -> "IS936R1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS936R1" -> "IS936C5" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "ARCHIVER" -> "RMVMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS936R1" -> "IS936C4" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS936R1" -> "IS936D1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS936C2" -> "IS935R1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS936C3" -> "OLDSRC" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "ARCHIVER" -> "ARCHIVED" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+    "ARCHIVER" -> "IS936C1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS936C5" -> "QDDSSRC" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+
+    subgraph cluster_legend {
+    
+        label="IBM i Object Types";        
+        fontsize=10;
+        fontname="Arial";
+        color="#CCCCCC";
+        rankdir=LR;
+        ranksep=0.015;
+        nodesep=0.015;
+
+        legend_program [
+            label="Program",
+            shape="box",
+            style="rounded,filled",
+            fillcolor="#D9EAF7"
+        ];
+
+        legend_srvpgm [
+            label="Service Program",
+            shape="box",
+            style="rounded,filled",
+            fillcolor="#E4D5F5"
+        ];
+
+        legend_pf [
+            label="Physical File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#F4CCCC"
+        ];
+
+        legend_lf [
+            label="Logical File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#e8c4c4"
+        ];
+
+        legend_dspf [
+            label="Display File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#D9EAD3"
+        ];        
+
+        legend_call [
+            label="Solid = Program CALL",
+            shape="plaintext"
+        ];
+
+        legend_use [
+            label="Dashed = File USE",
+            shape="plaintext"
+        ];
+
+        legend_program -> legend_srvpgm [
+            style="invis"
+        ];
+
+        legend_srvpgm -> legend_pf [
+            style="invis"
+        ];
+
+        legend_pf -> legend_lf [
+            style="invis"
+        ];
+
+        legend_lf -> legend_dspf [
+            style="invis"
+        ];
+
+        legend_dspf -> legend_call [
+            style="invis"
+        ];
+
+        legend_call -> legend_use [
+            style="invis"
+        ];
+    }
+
+}

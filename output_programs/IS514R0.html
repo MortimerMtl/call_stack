@@ -1,0 +1,140 @@
+﻿<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <title>Program IS514R0 Hierarchy</title>
+  <link rel='stylesheet' href='../includes/style.css'>
+  <script src='https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js'></script>
+  <script src='../includes/script.js'></script>
+</head>
+<body>
+<span class='menubar'>
+    <span><h3>Program Hierarchy Analysis</h3></span>
+    <span><a href="menus.html">Menus</a></span>
+    <span><a href="batchJobs.html">Batch Jobs</a></span>
+</span>
+<div class='header-info'>
+    <div class='top-banner'>
+        <h3>Program: IS514R0</h3>
+        <p><strong>Library:</strong> ACMECORP</p>
+        <p><strong>Description:</strong> Work Spool File Command</p>
+    </div>
+</div>
+<div style='margin: 10px 0;'>              
+     <button id="toggleDepthBtn">
+        <span>Current Program Depth = 2</span><br>
+        <span class='small-font'>Click to show greater depth </span>
+     </button>
+     <button id="toggleObjectTypes">
+        <span>Currently showing only Programs</span><br>
+        <span class='small-font'>Click to show all objects</span>
+     </button>
+     <button id='copy-table'>Copy Table for <br>Word/Excel</button>   
+</div>
+ 
+<table class='table main-table' id='resultsTable'>
+  <thead>
+    <tr class='header'>
+        <th class='cell-toggle'></th>
+        <th class='cell-no cell-no-without-indent toggle-indent clickable'>No.</th>
+                              <th class='cell-no cell-no-with-indent toggle-indent clickable'>No.</th>
+        <th class='cell-obj'>Object</th>      
+        <th class='cell-desc'>Description</th>      
+        <th class='cell-lib'>Library</th>                       
+        <th class='cell-type cell-hide'>Type</th>
+        <th class='cell-attr cell-hide'>Attr</th>
+        <th class='cell-usage cell-hide'>Usage</th>
+        <th class='cell-size cell-hide'>Size</th>
+        <th class='cell-created cell-hide'>Created</th>
+        <th class='cell-owner cell-hide'>Owner</th>
+        <th class='cell-modified cell-hide'>Modified</th>
+        <th class='cell-last cell-hide'>Last Used</th>
+        <th class='cell-days cell-hide'>Days</th>
+    </tr>
+  </thead>
+  <tbody>    <tr class='table-row' 
+        data-usage=''
+        data-depth='1' 
+                              data-repeat-program='False' 
+        data-program-number='1'
+        data-parent-id='0'
+        data-category='Program'
+        data-type='Program'
+        data-calls='True'
+        data-files='True'
+        style='background-color: #b4d1ff'>
+        <td class='cell-toggle'><button class='toggle-button toggle-calls toggle-files' data-id='1'>-</button></td>
+        <td class='cell-no-without-indent'>1</td>
+                              <td class='cell-no-with-indent'><span class='courier-text hide-by-default'> &nbsp;&rdsh; </span> 1</td>
+                              <td> IS514R0</td>
+        <td class='cell-desc'>Work Spool File Command  </td>                  
+        <td></td>                     
+        <td>Program</td>
+        <td>RPGLE</td>
+        <td></td>         
+        <td>131072</td>
+        <td>2022-10-31</td>
+        <td>ACMECORP</td>      
+        <td> </td>
+        <td> </td>
+        <td>276</td>        
+    </tr>    <tr class='table-row' 
+        data-usage='In/Out'
+        data-depth='1' 
+                              data-repeat-program='False' 
+        data-program-number='1.1'
+        data-parent-id='1'
+        data-category='File'
+        data-type='File'
+        data-calls='False'
+        data-files='False'
+        style='background-color: #b4d1ff'>
+        <td class='cell-toggle'><span class='toggle-button ' data-id=''>&nbsp;</span></td>
+        <td class='cell-no-without-indent'></td>
+                              <td class='cell-no-with-indent'><span class='courier-text hide-by-default'> &nbsp;</span> </td>
+                              <td>IS514R0 &rarr;  IS514D0</td>
+        <td class='cell-desc'>Work Spool File Command  </td>                  
+        <td>ACMECORP</td>                     
+        <td>File</td>
+        <td>DSPF</td>
+        <td>In/Out</td>         
+        <td>8192</td>
+        <td>2022-10-31</td>
+        <td>ACMECORP</td>      
+        <td> </td>
+        <td> </td>
+        <td>277</td>        
+    </tr>    <tr class='table-row' 
+        data-usage=''
+        data-depth='2' 
+                              data-repeat-program='False' 
+        data-program-number='1.1'
+        data-parent-id='1'
+        data-category='Program'
+        data-type='Program'
+        data-calls='False'
+        data-files='False'
+        style='background-color: #bfd8ff'>
+        <td class='cell-toggle'><span class='toggle-button ' data-id='1.1'>&nbsp;</span></td>
+        <td class='cell-no-without-indent'>1.1</td>
+                              <td class='cell-no-with-indent'><span class='courier-text hide-by-default'> &nbsp;&nbsp;&rdsh; </span> 1.1</td>
+                              <td> CMDC58</td>
+        <td class='cell-desc'>Command: Work with Spool File  </td>                  
+        <td>*LIBL</td>                     
+        <td>Program</td>
+        <td>CLP</td>
+        <td></td>         
+        <td>40960</td>
+        <td>2022-10-31</td>
+        <td>ACMECORP</td>      
+        <td> </td>
+        <td> </td>
+        <td>169</td>        
+    </tr></body></table><br>
+<span class='' id='repeat-button'>Repeating Programs</span><br>
+<table id='footer-table'><tbody>
+<tr><td>Program Name</td><td>Times Repeated</td></tr>
+<tr class='table-row'><td> IS514R0</td> <td> 1</td></tr>
+</tbody></table>
+<br/><br/><br></body></html>
+

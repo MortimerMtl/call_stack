@@ -1,0 +1,915 @@
+digraph ProgramHierarchy {
+
+    graph [
+        rankdir=TB,
+        bgcolor="white",
+        pad=0.5,
+        nodesep=0.5,
+        ranksep=0.8,
+        splines=polyline,
+        concentrate=false
+    ];
+
+    node [
+        fontname="Arial",
+        fontsize=10,
+        margin="0.15,0.10"
+    ];
+
+    edge [
+        fontname="Arial",
+        fontsize=8,
+        arrowsize=0.7
+    ];
+    "IS933D1" [
+        label="IS933D1\nSet Tickler Date  Range\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS932P1" [
+        label="IS932P1\nMaintain Address Book Notes\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "ADDRESSP" [
+        label="ADDRESSP\nAddress Book System\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS931P2" [
+        label="IS931P2\nAddress Book Next Numbers File\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS931R2" [
+        label="IS931R2\nMaintain Address Book - Add Mode\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS934R1" [
+        label="IS934R1\nLoad User Profiles to Address Book\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "QSYSPRT" [
+        label="QSYSPRT\nFILE",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#F4CCCC"
+    ];
+    "IS921P2" [
+        label="IS921P2\nHelp Text Detail File\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS931C7" [
+        label="IS931C7\nAsk Question\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS921R5" [
+        label="IS921R5\nHelp Text Maintenance - Display Detail\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS931P6" [
+        label="IS931P6\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS931C1" [
+        label="IS931C1\nMaintain Address Book\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS921R9" [
+        label="IS921R9\nHelp Text Maintenance - Interactive Mode\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS932R1" [
+        label="IS932R1\nMaintain Address Book Notes\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "*VARIABLE" [
+        label="*VARIABLE\n*PGM",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS931P7" [
+        label="IS931P7\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "SNDMSGX" [
+        label="SNDMSGX\nSend Message\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS921R3" [
+        label="IS921R3\nHelp Text Maintenance - Change Detail\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS931D1" [
+        label="IS931D1\nMaintain Address Book\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS932D1" [
+        label="IS932D1\nMaintain Address Book Notes\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "ADDRESSD" [
+        label="ADDRESSD\nAddress Book System\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "RMVMSGX" [
+        label="RMVMSGX\nRemove Message\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS931R3" [
+        label="IS931R3\nMaintain Address Book - Change Mode\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS503R0" [
+        label="IS503R0\nDisplay Address Book Guide\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS503D0" [
+        label="IS503D0\nDisplay Address Book Guide\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS921D5" [
+        label="IS921D5\nHelp Text Maintenance - Display Detail\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS931L1" [
+        label="IS931L1\nAddress Book by Company Name\nLF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#e8c4c4"
+    ];
+    "IS921P1" [
+        label="IS921P1\nHelp Text Header File\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS931P3" [
+        label="IS931P3\nAddress Book Display Preferences\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS921R8" [
+        label="IS921R8\nHelp Text Maintenance - Print Text\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS931D2" [
+        label="IS931D2\nMaintain Address Book - Add Mode\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS933R1" [
+        label="IS933R1\nSet Tickler Date Range\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS931L3" [
+        label="IS931L3\nAddress Book by First Name\nLF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#e8c4c4"
+    ];
+    "IS934P1" [
+        label="IS934P1\nOutput file for DSPUSRPRF\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS933P1" [
+        label="IS933P1\nTickler Date Range\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS934C1" [
+        label="IS934C1\nLoad User Profiles to Address Book\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS931L2" [
+        label="IS931L2\nAddress Book by Last Name\nLF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#e8c4c4"
+    ];
+    "IS931C6" [
+        label="IS931C6\nSend Message\nCL Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS921D3" [
+        label="IS921D3\nHelp Text Maintenance - Change Detail\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+    "IS931P1" [
+        label="IS931P1\nAddress Book\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "ADDRESSR" [
+        label="ADDRESSR\nAddress Book System\nRPG Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "*ALL" [
+        label="*ALL\nFILE",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#F4CCCC"
+    ];
+    "QPDSPAJB" [
+        label="QPDSPAJB\nFILE",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#F4CCCC"
+    ];
+    "IS954P1" [
+        label="IS954P1\nHelp Text Maint - Security File\nPF\nACMECORP",
+        shape="cylinder",
+        style="filled",
+        fillcolor="#d4b1b1"
+    ];
+    "IS931R1" [
+        label="IS931R1\nMaintain Address Book\nRPGLE Pgm\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAF7"
+    ];
+    "IS931D3" [
+        label="IS931D3\nMaintain Address Bokk - Change Mode\nDSPF\nACMECORP",
+        shape="box",
+        style="rounded,filled",
+        fillcolor="#D9EAD3"
+    ];
+        "IS921R3" -> "IS921D3" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+        "IS933R1" -> "IS933P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+    "IS931R2" -> "SNDMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931C7" -> "IS931P7" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "IS921R9" -> "IS921P2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+        "IS931R1" -> "IS931L2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931C6" -> "IS931P6" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "IS931R3" -> "IS931P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS934C1" -> "IS931L1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "ADDRESSR" -> "IS934C1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931R2" -> "IS931P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS932R1" -> "IS932P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+    "IS931R3" -> "SNDMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "ADDRESSR" -> "IS503R0" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS931R1" -> "IS931R3" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931C1" -> "IS931L3" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS933R1" -> "IS921R5" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931R2" -> "IS931P2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS931R1" -> "IS932R1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS934R1" -> "IS931L3" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS921R8" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931R1" -> "IS931P3" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "ADDRESSR" -> "ADDRESSP" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+    "IS931R2" -> "IS921R5" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS934C1" -> "IS931L2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS934C1" -> "IS931P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+    "IS931R2" -> "IS921R9" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS931R3" -> "IS921R9" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS933R1" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS931R1" -> "IS931C6" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS934C1" -> "IS934R1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS921R5" -> "IS921D5" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+        "IS931R1" -> "IS931L3" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS932R1" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS933R1" -> "IS954P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931R1" -> "IS933P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "IS931C1" -> "IS932P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+    "IS921R3" -> "IS921R8" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931R1" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS931R3" -> "IS921R5" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS921R9" -> "IS921R3" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS931R1" -> "IS931R2" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931R2" -> "IS954P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "ADDRESSR" -> "ADDRESSD" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+        "IS931R3" -> "IS931D3" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "ADDRESSR" -> "IS933R1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931R2" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS921R5" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS934R1" -> "IS931P2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS921R8" -> "QSYSPRT" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "ADDRESSR" -> "*VARIABLE" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931C6" -> "QPDSPAJB" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+        "IS921R3" -> "IS921P2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+        "IS932R1" -> "IS954P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS933R1" -> "IS933D1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931C1" -> "IS931L1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931R3" -> "IS954P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS503R0" -> "IS503D0" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+        "IS931R1" -> "IS954P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS931R1" -> "IS921R5" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS921R8" -> "IS921P2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+    "IS931C1" -> "IS931R1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931C7" -> "QPDSPAJB" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Upd"
+    ];
+    "IS931R1" -> "RMVMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS933R1" -> "IS921R9" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS932R1" -> "SNDMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "ADDRESSR" -> "SNDMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS931R1" -> "IS921R9" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931R1" -> "IS931P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS934C1" -> "IS931L3" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS933R1" -> "RMVMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "ADDRESSR" -> "RMVMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS931R3" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931R1" -> "IS931L1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS932R1" -> "IS921R9" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS933R1" -> "SNDMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS921R5" -> "IS921P2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label="Outp/Upd"
+    ];
+        "IS921R3" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931R1" -> "IS931D1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS931R3" -> "RMVMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS931R1" -> "SNDMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS931R1" -> "IS931C7" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS921R9" -> "IS921P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS934C1" -> "*ALL" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931C1" -> "IS931P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS934R1" -> "IS934P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931C1" -> "IS931L2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS932R1" -> "IS932D1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS932R1" -> "IS921R5" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+    "IS931R2" -> "RMVMSGX" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS934C1" -> "IS932P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+        "IS931R2" -> "IS931D2" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "IS921R5" -> "IS921R8" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+        "IS934C1" -> "IS934P1" [
+           style="dashed",
+           color="#999999",
+           arrowhead="vee",
+           label=""
+    ];
+    "ADDRESSR" -> "IS931C1" [
+        style="solid",
+        color="#555555",
+        arrowhead="normal"
+    ];
+
+    subgraph cluster_legend {
+    
+        label="IBM i Object Types";        
+        fontsize=10;
+        fontname="Arial";
+        color="#CCCCCC";
+        rankdir=LR;
+        ranksep=0.015;
+        nodesep=0.015;
+
+        legend_program [
+            label="Program",
+            shape="box",
+            style="rounded,filled",
+            fillcolor="#D9EAF7"
+        ];
+
+        legend_srvpgm [
+            label="Service Program",
+            shape="box",
+            style="rounded,filled",
+            fillcolor="#E4D5F5"
+        ];
+
+        legend_pf [
+            label="Physical File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#F4CCCC"
+        ];
+
+        legend_lf [
+            label="Logical File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#e8c4c4"
+        ];
+
+        legend_dspf [
+            label="Display File",
+            shape="cylinder",
+            style="filled",
+            fillcolor="#D9EAD3"
+        ];        
+
+        legend_call [
+            label="Solid = Program CALL",
+            shape="plaintext"
+        ];
+
+        legend_use [
+            label="Dashed = File USE",
+            shape="plaintext"
+        ];
+
+        legend_program -> legend_srvpgm [
+            style="invis"
+        ];
+
+        legend_srvpgm -> legend_pf [
+            style="invis"
+        ];
+
+        legend_pf -> legend_lf [
+            style="invis"
+        ];
+
+        legend_lf -> legend_dspf [
+            style="invis"
+        ];
+
+        legend_dspf -> legend_call [
+            style="invis"
+        ];
+
+        legend_call -> legend_use [
+            style="invis"
+        ];
+    }
+
+}

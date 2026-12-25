@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS935P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS935P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Source Archive File</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R935P1</div>
+        <div><b>Fields:</b> 9</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>ARCKEY</td>
+    <td class='altname'>ARCKEY</td>
+    <td class='desc'>Member Key</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ARCKEY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARCMBR</td>
+    <td class='altname'>ARCMBR</td>
+    <td class='desc'>Member Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ARCMBR//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARCFIL</td>
+    <td class='altname'>ARCFIL</td>
+    <td class='desc'>Source File Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ARCFIL//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARCLIB</td>
+    <td class='altname'>ARCLIB</td>
+    <td class='desc'>Source Library Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ARCLIB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARCTYP</td>
+    <td class='altname'>ARCTYP</td>
+    <td class='desc'>Source Type</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ARCTYP//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARCTXT</td>
+    <td class='altname'>ARCTXT</td>
+    <td class='desc'>Source Text</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>50</td>
+    <td>ARCTXT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARCUSR</td>
+    <td class='altname'>ARCUSR</td>
+    <td class='desc'>Updated By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ARCUSR//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARCDTE</td>
+    <td class='altname'>ARCDTE</td>
+    <td class='desc'>Update Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ARCDTE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ARCTME</td>
+    <td class='altname'>ARCTME</td>
+    <td class='desc'>Update Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ARCTME//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS935P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>IS935L1</strong></td>
+    <td>Source Archive - Edit Option</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>ARCLIB</b> - Source Library Name <span class='type'>Alpha 10 ASC</span></div><br><div class='key-row'><b>ARCFIL</b> - Source File Name <span class='type'>Alpha 10 ASC</span></div><br><div class='key-row'><b>ARCMBR</b> - Member Name <span class='type'>Alpha 10 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS935L2</strong></td>
+    <td>Source Archive - Edit Option</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>ARCMBR</b> - Member Name <span class='type'>Alpha 10 ASC</span></div><br><div class='key-row'><b>ARCFIL</b> - Source File Name <span class='type'>Alpha 10 ASC</span></div><br><div class='key-row'><b>ARCLIB</b> - Source Library Name <span class='type'>Alpha 10 ASC</span></div></td>
+</tr></tbody></table></body></html>

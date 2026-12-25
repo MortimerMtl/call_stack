@@ -1,0 +1,396 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS941P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS941P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Issue Type Definition</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R941P1</div>
+        <div><b>Fields:</b> 33</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Nbr</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSTYP</td>
+    <td class='altname'>ISSTYP</td>
+    <td class='desc'>Issue Type</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>ISSTYP//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSDES</td>
+    <td class='altname'>ISSDES</td>
+    <td class='desc'>Issue Description</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>ISSDES//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSRQ1</td>
+    <td class='altname'>ISSRQ1</td>
+    <td class='desc'>Apr Before Assignment Req</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISSRQ1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSRQ2</td>
+    <td class='altname'>ISSRQ2</td>
+    <td class='desc'>Apr Before Completion Req</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISSRQ2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSRQ3</td>
+    <td class='altname'>ISSRQ3</td>
+    <td class='desc'>Apr Before Move to Prod Req</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISSRQ3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSAP1</td>
+    <td class='altname'>ISSAP1</td>
+    <td class='desc'>Nbr of Aprs Before Assignmnt</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>ISSAP1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSAP2</td>
+    <td class='altname'>ISSAP2</td>
+    <td class='desc'>Nbr of Aprs Before Complete</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>ISSAP2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSAP3</td>
+    <td class='altname'>ISSAP3</td>
+    <td class='desc'>Nbr of Aprs Before Move</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>ISSAP3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISRFL1</td>
+    <td class='altname'>ISRFL1</td>
+    <td class='desc'>Required - Functional Area</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISRFL1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISRFL2</td>
+    <td class='altname'>ISRFL2</td>
+    <td class='desc'>Required - Location</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISRFL2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISRFL3</td>
+    <td class='altname'>ISRFL3</td>
+    <td class='desc'>Required - Reported By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISRFL3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISRFL4</td>
+    <td class='altname'>ISRFL4</td>
+    <td class='desc'>Required - User Req Pty</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISRFL4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISRFL5</td>
+    <td class='altname'>ISRFL5</td>
+    <td class='desc'>Required - Menu Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISRFL5//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISRFL6</td>
+    <td class='altname'>ISRFL6</td>
+    <td class='desc'>Required - Menu Option</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISRFL6//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISRFL7</td>
+    <td class='altname'>ISRFL7</td>
+    <td class='desc'>Required - Issue Severity</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISRFL7//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSCBY</td>
+    <td class='altname'>ISSCBY</td>
+    <td class='desc'>Created By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ISSCBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSCDT</td>
+    <td class='altname'>ISSCDT</td>
+    <td class='desc'>Created Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ISSCDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSCTM</td>
+    <td class='altname'>ISSCTM</td>
+    <td class='desc'>Created Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ISSCTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSCAM</td>
+    <td class='altname'>ISSCAM</td>
+    <td class='desc'>Created AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISSCAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUBY</td>
+    <td class='altname'>ISSUBY</td>
+    <td class='desc'>Updated By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ISSUBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUDT</td>
+    <td class='altname'>ISSUDT</td>
+    <td class='desc'>Updated Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ISSUDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUTM</td>
+    <td class='altname'>ISSUTM</td>
+    <td class='desc'>Updated Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ISSUTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUAM</td>
+    <td class='altname'>ISSUAM</td>
+    <td class='desc'>Updated AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISSUAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSDBY</td>
+    <td class='altname'>ISSDBY</td>
+    <td class='desc'>Deleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ISSDBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSDDT</td>
+    <td class='altname'>ISSDDT</td>
+    <td class='desc'>Deleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ISSDDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSDTM</td>
+    <td class='altname'>ISSDTM</td>
+    <td class='desc'>Deleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ISSDTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSDAM</td>
+    <td class='altname'>ISSDAM</td>
+    <td class='desc'>Deleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISSDAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUNB</td>
+    <td class='altname'>ISSUNB</td>
+    <td class='desc'>Undeleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>ISSUNB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUND</td>
+    <td class='altname'>ISSUND</td>
+    <td class='desc'>Undeleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>ISSUND//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUNT</td>
+    <td class='altname'>ISSUNT</td>
+    <td class='desc'>Undeleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>ISSUNT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUNA</td>
+    <td class='altname'>ISSUNA</td>
+    <td class='desc'>Undeleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISSUNA//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSACT</td>
+    <td class='altname'>ISSACT</td>
+    <td class='desc'>Active Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>ISSACT//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS941P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>IS941L1</strong></td>
+    <td>Issue Type Master by Unique Issue</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div><br><div class='key-row'><b>ISSTYP</b> - Issue Type <span class='type'>Alpha 3 ASC</span></div></td>
+</tr></tbody></table></body></html>

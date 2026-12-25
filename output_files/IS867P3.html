@@ -1,0 +1,764 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS867P3 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS867P3</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Std Cost Conversion File</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R867P3</div>
+        <div><b>Fields:</b> 79</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Unique Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNFIL1</td>
+    <td class='altname'>CNFIL1</td>
+    <td class='desc'>1st File Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNFIL1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNMBR1</td>
+    <td class='altname'>CNMBR1</td>
+    <td class='desc'>File Member</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNMBR1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNITM1</td>
+    <td class='altname'>CNITM1</td>
+    <td class='desc'>Field - Item Number</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNITM1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNWHS1</td>
+    <td class='altname'>CNWHS1</td>
+    <td class='desc'>Field - Location</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNWHS1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNCST1</td>
+    <td class='altname'>CNCST1</td>
+    <td class='desc'>Field - Standard Cost</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNCST1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNLN1A</td>
+    <td class='altname'>CNLN1A</td>
+    <td class='desc'>Field Length - Item Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>CNLN1A//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNLN1B</td>
+    <td class='altname'>CNLN1B</td>
+    <td class='desc'>Field Length - Location</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>CNLN1B//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNDTE1</td>
+    <td class='altname'>CNDTE1</td>
+    <td class='desc'>File 1 Effectivity Date Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CNDTE1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN1MM</td>
+    <td class='altname'>CN1MM</td>
+    <td class='desc'>Field - Eff Date MM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN1MM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN1DD</td>
+    <td class='altname'>CN1DD</td>
+    <td class='desc'>Field - Eff Date DD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN1DD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN1YY</td>
+    <td class='altname'>CN1YY</td>
+    <td class='desc'>Field - Eff Date YY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN1YY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN1C</td>
+    <td class='altname'>CN1C</td>
+    <td class='desc'>Field - Eff Date CC</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN1C//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN1CY</td>
+    <td class='altname'>CN1CY</td>
+    <td class='desc'>Field - Eff Date CCYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN1CY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN1MDY</td>
+    <td class='altname'>CN1MDY</td>
+    <td class='desc'>Field - Eff Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN1MDY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN1YMD</td>
+    <td class='altname'>CN1YMD</td>
+    <td class='desc'>Field - Eff Date YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN1YMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C1CYMD</td>
+    <td class='altname'>C1CYMD</td>
+    <td class='desc'>Field - Eff Date CCYYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C1CYMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C1MDCY</td>
+    <td class='altname'>C1MDCY</td>
+    <td class='desc'>Field - Eff Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C1MDCY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN2MM</td>
+    <td class='altname'>CN2MM</td>
+    <td class='desc'>Field - Obs Date MM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN2MM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN2DD</td>
+    <td class='altname'>CN2DD</td>
+    <td class='desc'>Field - Obs Date DD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN2DD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN2YY</td>
+    <td class='altname'>CN2YY</td>
+    <td class='desc'>Field - Obs Date YY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN2YY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN2C</td>
+    <td class='altname'>CN2C</td>
+    <td class='desc'>Field - Obs Date CC</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN2C//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN2CY</td>
+    <td class='altname'>CN2CY</td>
+    <td class='desc'>Field - Obs Date CCYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN2CY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN2MDY</td>
+    <td class='altname'>CN2MDY</td>
+    <td class='desc'>Field - Obs Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN2MDY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN2YMD</td>
+    <td class='altname'>CN2YMD</td>
+    <td class='desc'>Field - Obs Date YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN2YMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C2CYMD</td>
+    <td class='altname'>C2CYMD</td>
+    <td class='desc'>Field - Obs Date CCYYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C2CYMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C2MDCY</td>
+    <td class='altname'>C2MDCY</td>
+    <td class='desc'>Field - Obs Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C2MDCY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNFIL2</td>
+    <td class='altname'>CNFIL2</td>
+    <td class='desc'>2nd File Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNFIL2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNMBR2</td>
+    <td class='altname'>CNMBR2</td>
+    <td class='desc'>File Member</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNMBR2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNITM2</td>
+    <td class='altname'>CNITM2</td>
+    <td class='desc'>Field - Item Number</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNITM2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNWHS2</td>
+    <td class='altname'>CNWHS2</td>
+    <td class='desc'>Field - Location</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNWHS2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNCST2</td>
+    <td class='altname'>CNCST2</td>
+    <td class='desc'>Field - Standard Cost</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNCST2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNLN2A</td>
+    <td class='altname'>CNLN2A</td>
+    <td class='desc'>Field Length - Item Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>CNLN2A//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNLN2B</td>
+    <td class='altname'>CNLN2B</td>
+    <td class='desc'>Field Length - Location</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>CNLN2B//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNDTE2</td>
+    <td class='altname'>CNDTE2</td>
+    <td class='desc'>File 2 Effectivity Date Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CNDTE2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN3MM</td>
+    <td class='altname'>CN3MM</td>
+    <td class='desc'>Field - Eff Date MM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN3MM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN3DD</td>
+    <td class='altname'>CN3DD</td>
+    <td class='desc'>Field - Eff Date DD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN3DD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN3YY</td>
+    <td class='altname'>CN3YY</td>
+    <td class='desc'>Field - Eff Date YY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN3YY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN3C</td>
+    <td class='altname'>CN3C</td>
+    <td class='desc'>Field - Eff Date CC</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN3C//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN3CY</td>
+    <td class='altname'>CN3CY</td>
+    <td class='desc'>Field - Eff Date CCYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN3CY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN3MDY</td>
+    <td class='altname'>CN3MDY</td>
+    <td class='desc'>Field - Eff Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN3MDY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN3YMD</td>
+    <td class='altname'>CN3YMD</td>
+    <td class='desc'>Field - Eff Date YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN3YMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C3CYMD</td>
+    <td class='altname'>C3CYMD</td>
+    <td class='desc'>Field - Eff Date CCYYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C3CYMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C3MDCY</td>
+    <td class='altname'>C3MDCY</td>
+    <td class='desc'>Field - Eff Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C3MDCY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN4MM</td>
+    <td class='altname'>CN4MM</td>
+    <td class='desc'>Field - Obs Date MM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN4MM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN4DD</td>
+    <td class='altname'>CN4DD</td>
+    <td class='desc'>Field - Obs Date DD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN4DD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN4YY</td>
+    <td class='altname'>CN4YY</td>
+    <td class='desc'>Field - Obs Date YY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN4YY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN4C</td>
+    <td class='altname'>CN4C</td>
+    <td class='desc'>Field - Obs Date CC</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN4C//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN4CY</td>
+    <td class='altname'>CN4CY</td>
+    <td class='desc'>Field - Obs Date CCYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN4CY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN4MDY</td>
+    <td class='altname'>CN4MDY</td>
+    <td class='desc'>Field - Obs Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN4MDY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN4YMD</td>
+    <td class='altname'>CN4YMD</td>
+    <td class='desc'>Field - Obs Date YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN4YMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C4CYMD</td>
+    <td class='altname'>C4CYMD</td>
+    <td class='desc'>Field - Obs Date CCYYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C4CYMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C4MDCY</td>
+    <td class='altname'>C4MDCY</td>
+    <td class='desc'>Field - Obs Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C4MDCY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNFIL3</td>
+    <td class='altname'>CNFIL3</td>
+    <td class='desc'>3rd File Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNFIL3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNMBR3</td>
+    <td class='altname'>CNMBR3</td>
+    <td class='desc'>File Member</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNMBR3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNITM3</td>
+    <td class='altname'>CNITM3</td>
+    <td class='desc'>Field - Item Number</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNITM3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNWHS3</td>
+    <td class='altname'>CNWHS3</td>
+    <td class='desc'>Field - Location</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNWHS3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNCST3</td>
+    <td class='altname'>CNCST3</td>
+    <td class='desc'>Field - Standard Cost</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNCST3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNLN3A</td>
+    <td class='altname'>CNLN3A</td>
+    <td class='desc'>Field Length - Item Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>CNLN3A//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNLN3B</td>
+    <td class='altname'>CNLN3B</td>
+    <td class='desc'>Field Length - Location</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>CNLN3B//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNDTE3</td>
+    <td class='altname'>CNDTE3</td>
+    <td class='desc'>File 3 Effectivity Date Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CNDTE3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN5MM</td>
+    <td class='altname'>CN5MM</td>
+    <td class='desc'>Field - Eff Date MM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN5MM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN5DD</td>
+    <td class='altname'>CN5DD</td>
+    <td class='desc'>Field - Eff Date DD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN5DD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN5YY</td>
+    <td class='altname'>CN5YY</td>
+    <td class='desc'>Field - Eff Date YY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN5YY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN5C</td>
+    <td class='altname'>CN5C</td>
+    <td class='desc'>Field - Eff Date CC</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN5C//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN5CY</td>
+    <td class='altname'>CN5CY</td>
+    <td class='desc'>Field - Eff Date CCYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN5CY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN5MDY</td>
+    <td class='altname'>CN5MDY</td>
+    <td class='desc'>Field - Eff Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN5MDY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN5YMD</td>
+    <td class='altname'>CN5YMD</td>
+    <td class='desc'>Field - Eff Date YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN5YMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C5CYMD</td>
+    <td class='altname'>C5CYMD</td>
+    <td class='desc'>Field - Eff Date CCYYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C5CYMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C5MDCY</td>
+    <td class='altname'>C5MDCY</td>
+    <td class='desc'>Field - Eff Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C5MDCY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN6MM</td>
+    <td class='altname'>CN6MM</td>
+    <td class='desc'>Field - Obs Date MM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN6MM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN6DD</td>
+    <td class='altname'>CN6DD</td>
+    <td class='desc'>Field - Obs Date DD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN6DD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN6YY</td>
+    <td class='altname'>CN6YY</td>
+    <td class='desc'>Field - Obs Date YY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN6YY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN6C</td>
+    <td class='altname'>CN6C</td>
+    <td class='desc'>Field - Obs Date CC</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN6C//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN6CY</td>
+    <td class='altname'>CN6CY</td>
+    <td class='desc'>Field - Obs Date CCYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN6CY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN6MDY</td>
+    <td class='altname'>CN6MDY</td>
+    <td class='desc'>Field - Obs Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN6MDY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CN6YMD</td>
+    <td class='altname'>CN6YMD</td>
+    <td class='desc'>Field - Obs Date YYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CN6YMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C6CYMD</td>
+    <td class='altname'>C6CYMD</td>
+    <td class='desc'>Field - Obs Date CCYYMMDD</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C6CYMD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>C6MDCY</td>
+    <td class='altname'>C6MDCY</td>
+    <td class='desc'>Field - Obs Date MMDDYY</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>C6MDCY//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS867P3</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong></strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td><em>(no keys defined)</em></td>
+</tr></tbody></table></body></html>

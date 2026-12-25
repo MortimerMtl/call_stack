@@ -1,0 +1,392 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS231P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS231P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Address Book</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R231P1</div>
+        <div><b>Fields:</b> 31</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CNTUNQ</td>
+    <td class='altname'>CNTUNQ</td>
+    <td class='desc'>Contact Unique Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CNTUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTCNF</td>
+    <td class='altname'>CNTCNF</td>
+    <td class='desc'>Contact 1st Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>15</td>
+    <td>CNTCNF//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTCNL</td>
+    <td class='altname'>CNTCNL</td>
+    <td class='desc'>Contact Last Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>25</td>
+    <td>CNTCNL//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTCMP</td>
+    <td class='altname'>CNTCMP</td>
+    <td class='desc'>Company Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>30</td>
+    <td>CNTCMP//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTAD1</td>
+    <td class='altname'>CNTAD1</td>
+    <td class='desc'>Address Line 1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>25</td>
+    <td>CNTAD1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTAD2</td>
+    <td class='altname'>CNTAD2</td>
+    <td class='desc'>Address Line 2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>25</td>
+    <td>CNTAD2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTCTY</td>
+    <td class='altname'>CNTCTY</td>
+    <td class='desc'>City</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>20</td>
+    <td>CNTCTY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTSTE</td>
+    <td class='altname'>CNTSTE</td>
+    <td class='desc'>State</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>2</td>
+    <td>CNTSTE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTZP5</td>
+    <td class='altname'>CNTZP5</td>
+    <td class='desc'>Zip Code</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CNTZP5//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTZP4</td>
+    <td class='altname'>CNTZP4</td>
+    <td class='desc'>Zip Code</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>4,0</td>
+    <td>CNTZP4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTPH1</td>
+    <td class='altname'>CNTPH1</td>
+    <td class='desc'>Phone 1</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>10,0</td>
+    <td>CNTPH1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTEX1</td>
+    <td class='altname'>CNTEX1</td>
+    <td class='desc'>Extension 1</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>4,0</td>
+    <td>CNTEX1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTLC1</td>
+    <td class='altname'>CNTLC1</td>
+    <td class='desc'>Location 1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNTLC1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTPH2</td>
+    <td class='altname'>CNTPH2</td>
+    <td class='desc'>Phone 2</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>10,0</td>
+    <td>CNTPH2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTEX2</td>
+    <td class='altname'>CNTEX2</td>
+    <td class='desc'>Extension 2</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>4,0</td>
+    <td>CNTEX2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTLC2</td>
+    <td class='altname'>CNTLC2</td>
+    <td class='desc'>Location 2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CNTLC2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTFX1</td>
+    <td class='altname'>CNTFX1</td>
+    <td class='desc'>Fax 1</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>10,0</td>
+    <td>CNTFX1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTFX2</td>
+    <td class='altname'>CNTFX2</td>
+    <td class='desc'>Fax 2</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>10,0</td>
+    <td>CNTFX2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTPAG</td>
+    <td class='altname'>CNTPAG</td>
+    <td class='desc'>Pager</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>10,0</td>
+    <td>CNTPAG//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTEML</td>
+    <td class='altname'>CNTEML</td>
+    <td class='desc'>E-Mail Address</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>40</td>
+    <td>CNTEML//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTDT1</td>
+    <td class='altname'>CNTDT1</td>
+    <td class='desc'>Misc Info #1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>70</td>
+    <td>CNTDT1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTDT2</td>
+    <td class='altname'>CNTDT2</td>
+    <td class='desc'>Misc Info #2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>70</td>
+    <td>CNTDT2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTTK1</td>
+    <td class='altname'>CNTTK1</td>
+    <td class='desc'>1st Tickler Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CNTTK1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTRN1</td>
+    <td class='altname'>CNTRN1</td>
+    <td class='desc'>1st Tickler Reason</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>60</td>
+    <td>CNTRN1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTTK2</td>
+    <td class='altname'>CNTTK2</td>
+    <td class='desc'>2nd Tickler Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CNTTK2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTRN2</td>
+    <td class='altname'>CNTRN2</td>
+    <td class='desc'>2nd Tickler Reason</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>60</td>
+    <td>CNTRN2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTGP1</td>
+    <td class='altname'>CNTGP1</td>
+    <td class='desc'>1st Group Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>5</td>
+    <td>CNTGP1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTGP2</td>
+    <td class='altname'>CNTGP2</td>
+    <td class='desc'>2nd Group Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>5</td>
+    <td>CNTGP2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTGP3</td>
+    <td class='altname'>CNTGP3</td>
+    <td class='desc'>3rd Group Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>5</td>
+    <td>CNTGP3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTGP4</td>
+    <td class='altname'>CNTGP4</td>
+    <td class='desc'>4th Group Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>5</td>
+    <td>CNTGP4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CNTGP5</td>
+    <td class='altname'>CNTGP5</td>
+    <td class='desc'>5th Group Code</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>5</td>
+    <td>CNTGP5//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS231P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>IS231L1</strong></td>
+    <td>Vendor Address Book by Company Name</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CNTCMP</b> - Company Name <span class='type'>Alpha 30 ASC</span></div><br><div class='key-row'><b>CNTCNF</b> - Contact 1st Name <span class='type'>Alpha 15 ASC</span></div><br><div class='key-row'><b>CNTCNL</b> - Contact Last Name <span class='type'>Alpha 25 ASC</span></div><br><div class='key-row'><b>CNTUNQ</b> - Contact Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS231L2</strong></td>
+    <td>Vendor Address Book by Last Name</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CNTCNL</b> - Contact Last Name <span class='type'>Alpha 25 ASC</span></div><br><div class='key-row'><b>CNTCNF</b> - Contact 1st Name <span class='type'>Alpha 15 ASC</span></div><br><div class='key-row'><b>CNTUNQ</b> - Contact Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>IS231L3</strong></td>
+    <td>Vendor Address Book by First Name</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CNTCNF</b> - Contact 1st Name <span class='type'>Alpha 15 ASC</span></div><br><div class='key-row'><b>CNTCNL</b> - Contact Last Name <span class='type'>Alpha 25 ASC</span></div><br><div class='key-row'><b>CNTUNQ</b> - Contact Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div></td>
+</tr></tbody></table></body></html>

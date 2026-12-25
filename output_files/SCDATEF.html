@@ -1,0 +1,368 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>SCDATEF - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> SCDATEF</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> DATE CONVERSION</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> DATFMT</div>
+        <div><b>Fields:</b> 28</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>MMDEC</td>
+    <td class='altname'>MMDEC</td>
+    <td class='desc'>MONTH          DEC(2,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>MM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>DDDEC</td>
+    <td class='altname'>DDDEC</td>
+    <td class='desc'>DAY            DEC(2,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>DD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>YYDEC</td>
+    <td class='altname'>YYDEC</td>
+    <td class='desc'>YEAR           DEC(2,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>YY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CDEC</td>
+    <td class='altname'>CDEC</td>
+    <td class='desc'>CENTURY CODE   DEC(1,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>1,0</td>
+    <td>C//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>MMCHR</td>
+    <td class='altname'>MMCHR</td>
+    <td class='desc'>MONTH          CHAR(2)</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>2</td>
+    <td>MM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>DDCHR</td>
+    <td class='altname'>DDCHR</td>
+    <td class='desc'>DAY            CHAR(2)</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>2</td>
+    <td>DD//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>YYCHR</td>
+    <td class='altname'>YYCHR</td>
+    <td class='desc'>YEAR           CHAR(2)</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>2</td>
+    <td>YY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CCHR</td>
+    <td class='altname'>CCHR</td>
+    <td class='desc'>CENTURY CODE   CHAR(1)</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>C//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>MDYDEC</td>
+    <td class='altname'>MDYDEC</td>
+    <td class='desc'>MMDDYY DATE    DEC(6,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>4,0</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>DMYDEC</td>
+    <td class='altname'>DMYDEC</td>
+    <td class='desc'>DDMMYY DATE    DEC(6,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>4,0</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>YMDDEC</td>
+    <td class='altname'>YMDDEC</td>
+    <td class='desc'>YYMMDD         DEC(6,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>4,0</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>MDYCHR</td>
+    <td class='altname'>MDYCHR</td>
+    <td class='desc'>MMDDYY DATE    CHAR(6)</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>DMYCHR</td>
+    <td class='altname'>DMYCHR</td>
+    <td class='desc'>DDMMYY DATE    CHAR(6)</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>YMDCHR</td>
+    <td class='altname'>YMDCHR</td>
+    <td class='desc'>YYMMDD DATE    CHAR(6)</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>6</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>YYJULD</td>
+    <td class='altname'>YYJULD</td>
+    <td class='desc'>YYDDD DATE     DEC(5,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>YYJULC</td>
+    <td class='altname'>YYJULC</td>
+    <td class='desc'>YYMMDD DATE    CHAR(5)</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>5</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>DAY</td>
+    <td class='altname'>DAY</td>
+    <td class='desc'>DAY OF WEEK</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>WEEK/DAY/</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>DAYSHT</td>
+    <td class='altname'>DAYSHT</td>
+    <td class='desc'>ABBREVIATED DAY OF WEEK</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>DAY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>MONTH</td>
+    <td class='altname'>MONTH</td>
+    <td class='desc'>MONTH</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>9</td>
+    <td>MONTH//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>MTHSHT</td>
+    <td class='altname'>MTHSHT</td>
+    <td class='desc'>ABBREVIATED MONTH</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>3</td>
+    <td>MONTH//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LNGDTU</td>
+    <td class='altname'>LNGDTU</td>
+    <td class='desc'>LONG DATE - MONTH DAY, YEAR</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>18</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>LNGDTE</td>
+    <td class='altname'>LNGDTE</td>
+    <td class='desc'>LONG DATE - DAY MONTH YEAR</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>18</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>FULLYR</td>
+    <td class='altname'>FULLYR</td>
+    <td class='desc'>YEAR (WITH CENTURY)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>YEAR//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>JUL1</td>
+    <td class='altname'>JUL1</td>
+    <td class='desc'>DAY OFFSET FROM 1 JAN 1901</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>3,0</td>
+    <td>DAYS/SINCE/01/01/01</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>JUL2</td>
+    <td class='altname'>JUL2</td>
+    <td class='desc'>DAY OFFSET FROM 1 JAN CURR</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>2,0</td>
+    <td>DAYS/SINCE/1 JAN</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CYJUL1</td>
+    <td class='altname'>CYJUL1</td>
+    <td class='desc'>CYDDD DATE     DEC(7,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>4,0</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CYMDDT</td>
+    <td class='altname'>CYMDDT</td>
+    <td class='desc'>CYMMDD         DEC(8,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>MDCYDT</td>
+    <td class='altname'>MDCYDT</td>
+    <td class='desc'>MDCYDD         DEC(8,0)</td>
+    <td class='type'>Packed Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>DATE//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using SCDATEF</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>SCDATELF</strong></td>
+    <td>Date file by Julian Date</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>JUL1</b> - DAY OFFSET FROM 1 JAN 1901 <span class='type'>Packed Decimal 3,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>SCDATEL2</strong></td>
+    <td>Date file by MDY</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>MDCYDT</b> - MDCYDD         DEC(8,0) <span class='type'>Packed Decimal 5,0 ASC</span></div></td>
+</tr><tr>
+    <td><strong>SCDATEL3</strong></td>
+    <td>Date file by MDY</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>MDYDEC</b> - MMDDYY DATE    DEC(6,0) <span class='type'>Packed Decimal 4,0 ASC</span></div></td>
+</tr></tbody></table></body></html>

@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <title>Program IS506R0 Hierarchy</title>
+  <link rel='stylesheet' href='../includes/style.css'>
+		<script src='https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js'></script>
+		<script src='../includes/script.js'></script>
+</head>
+<body>
+ 
+<div class="header-container">
+    <div class="menubar">
+        <div class="title">Program Hierarchy Analysis</div>
+        <nav>
+            <a href="../output_charts/IS506R0.html">Chart</a>
+            <a href="menu.html">Menus</a>
+            <a href="scheduled_jobs.html">Scheduled Jobs</a>
+            <a href="../output_files/File_Fields.html">Files</a>
+        </nav>
+    </div>
+
+    <div class="header-info">
+        <div class="top-banner">
+            <div class="program-info">
+                <strong>Program:</strong> IS506R0 &nbsp;|&nbsp;
+                <strong>Library:</strong> ACMECORP &nbsp;|&nbsp;
+                <strong>Description:</strong> Overview of Demo Menu System
+            </div>
+				<div class='controls'>
+		<button id='toggleDepthBtn'>
+			<span>Current Program Depth = 2</span><br>
+			<span class='small-font'>Click to show greater depth </span>
+		</button>
+
+		<button id='toggleObjectTypes'>
+				<span>Currently showing only Programs</span><br/>
+				<span class='small-font'>Click to show all objects</span>
+		</button>
+
+		<button id='copy-table'>
+			Copy Table <span class='small-font'>to Word or Excel</span>
+		</button>
+		</div>
+        </div>
+    </div>
+</div> 
+<table class='table main-table' id='resultsTable'>
+  <thead>
+    <tr class='header'>
+        <th class='cell-toggle'></th>
+        <th class='cell-no cell-no-without-indent toggle-indent clickable'>No.</th>
+                              <th class='cell-no cell-no-with-indent toggle-indent clickable'>No.</th>
+        <th class='cell-obj'>Object</th>      
+        <th class='cell-desc'>Description</th>      
+        <th class='cell-lib'>Library</th>                       
+        <th class='cell-type cell-hide'>Type</th>
+        <th class='cell-attr cell-hide'>Attr</th>
+        <th class='cell-usage cell-hide'>Usage</th>
+        <th class='cell-size cell-hide'>Size</th>
+        <th class='cell-created cell-hide'>Created</th>
+        <th class='cell-owner cell-hide'>Owner</th>
+        <th class='cell-modified cell-hide'>Modified</th>
+        <th class='cell-last cell-hide'>Last Used</th>
+        <th class='cell-days cell-hide'>Days</th>
+        <th class='cell-days cell-hide'>Source</th>
+    </tr>
+  </thead>
+  <tbody>    <tr class='table-row' 
+        data-usage=''
+        data-depth='1' 
+        data-repeat-program='False' 
+        data-program-number='1'
+        data-parent-id='0'
+        data-category='Program'
+        data-type='Program'
+        data-calls='True'
+        data-files='True'
+        style='background-color: #b4d1ff'>
+        <td class='cell-toggle'><button class='toggle-button toggle-calls toggle-files' data-id='1'>-</button></td>
+        <td class='cell-no-without-indent'>1</td>
+            <td class='cell-no-with-indent'><span class='courier-text hide-by-default'> &nbsp;&rdsh; </span> 1</td>
+            <td> IS506R0</td>
+        <td class='cell-desc'>Overview of Demo Menu System  </td>                  
+        <td></td>                     
+        <td>Program</td>
+        <td>RPGLE</td>
+        <td></td>         
+        <td>126976</td>
+        <td> </td>
+        <td>ACMECORP</td>      
+        <td> </td>
+        <td> </td>
+        <td>726</td>        
+        <td class='small'><a href="file_NA.html">RPGLE</a></td>
+    </tr>    <tr class='table-row' 
+        data-usage='In/Out/Upd'
+        data-depth='1' 
+        data-repeat-program='False' 
+        data-program-number='1.1'
+        data-parent-id='1'
+        data-category='File'
+        data-type='File'
+        data-calls='False'
+        data-files='False'
+        style='background-color: #b4d1ff'>
+        <td class='cell-toggle'><span class='toggle-button ' data-id=''>&nbsp;</span></td>
+        <td class='cell-no-without-indent'></td>
+            <td class='cell-no-with-indent'><span class='courier-text hide-by-default'> &nbsp;</span> </td>
+            <td>IS506R0 &rarr;  IS506D0</td>
+        <td class='cell-desc'>Overview of Demo Menu System  </td>                  
+        <td>ACMECORP</td>                     
+        <td>File</td>
+        <td>DSPF</td>
+        <td>In/Out/Upd</td>         
+        <td>8192</td>
+        <td> </td>
+        <td>ACMECORP</td>      
+        <td> </td>
+        <td> </td>
+        <td>726</td>        
+        <td class='small'><a href="file_NA.html">DSPF</a></td>
+    </tr></body></table><br>
+<span class='' id='repeat-button'>Repeating Programs</span><br>
+<table id='footer-table'><tbody>
+<tr><td>Program Name</td><td>Times Repeated</td></tr>
+</tbody></table>
+<br/><br/><br></body></html>
+

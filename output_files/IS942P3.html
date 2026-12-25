@@ -1,0 +1,300 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS942P3 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS942P3</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Issue Tech Detail</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R942P3</div>
+        <div><b>Fields:</b> 21</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Nbr</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>ISSUNQ</td>
+    <td class='altname'>ISSUNQ</td>
+    <td class='desc'>Issue Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>7,0</td>
+    <td>ISSUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CTCSEQ</td>
+    <td class='altname'>CTCSEQ</td>
+    <td class='desc'>Tech Seq Nbr</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CTCSEQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CTCTXT</td>
+    <td class='altname'>CTCTXT</td>
+    <td class='desc'>Tech Text Line</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>600</td>
+    <td>CTCTXT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CCRTBY</td>
+    <td class='altname'>CCRTBY</td>
+    <td class='desc'>Created By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CCRTBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CCRTDT</td>
+    <td class='altname'>CCRTDT</td>
+    <td class='desc'>Created Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CCRTDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CCRTTM</td>
+    <td class='altname'>CCRTTM</td>
+    <td class='desc'>Created Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>CCRTTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CCRTAM</td>
+    <td class='altname'>CCRTAM</td>
+    <td class='desc'>Created AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CCRTAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CUPDBY</td>
+    <td class='altname'>CUPDBY</td>
+    <td class='desc'>Updated By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CUPDBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CUPDDT</td>
+    <td class='altname'>CUPDDT</td>
+    <td class='desc'>Updated Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CUPDDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CUPDTM</td>
+    <td class='altname'>CUPDTM</td>
+    <td class='desc'>Updated Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>CUPDTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CUPDAM</td>
+    <td class='altname'>CUPDAM</td>
+    <td class='desc'>Updated AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CUPDAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CDLTBY</td>
+    <td class='altname'>CDLTBY</td>
+    <td class='desc'>Deleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CDLTBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CDLTDT</td>
+    <td class='altname'>CDLTDT</td>
+    <td class='desc'>Deleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CDLTDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CDLTTM</td>
+    <td class='altname'>CDLTTM</td>
+    <td class='desc'>Deleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>CDLTTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CDLTAM</td>
+    <td class='altname'>CDLTAM</td>
+    <td class='desc'>Deleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CDLTAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CUNDBY</td>
+    <td class='altname'>CUNDBY</td>
+    <td class='desc'>Undeleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CUNDBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CUNDDT</td>
+    <td class='altname'>CUNDDT</td>
+    <td class='desc'>Undeleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CUNDDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CUNDTM</td>
+    <td class='altname'>CUNDTM</td>
+    <td class='desc'>Undeleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>CUNDTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CUNDAM</td>
+    <td class='altname'>CUNDAM</td>
+    <td class='desc'>Undeleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CUNDAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CACT</td>
+    <td class='altname'>CACT</td>
+    <td class='desc'>Active Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CACT//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS942P3</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong></strong></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td><em>(no keys defined)</em></td>
+</tr></tbody></table></body></html>

@@ -1,0 +1,237 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBM i Hierarchy - ARCHIVER</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+            color: #222;
+            background: #fafafa;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+
+            width: 100%;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+
+            border-bottom: 2px solid #7FA9C4;
+        }
+
+        .header-info {
+            text-align: left;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 1.6em;
+            color: #1a3a5c;
+        }
+        .header a {
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.05em;
+            padding: 6px 14px;
+            border: 1px solid #0066cc;
+            border-radius: 4px;
+            background: #fff;
+        }
+        .header a:hover {
+            background: #0066cc;
+            color: #fff;
+        }
+.program-name {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #1a3a5c;
+    margin-bottom: 4px;
+}
+
+.description {
+    font-size: 0.95em;
+    color: #555;
+    line-height: 1.4;
+}
+
+.library {
+    font-size: 0.85em;
+    color: #777;
+    margin-top: 2px;
+}
+
+.index-link {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.05em;
+    margin-left: 20px;
+}
+
+.index-link:hover {    
+    color: #fff;
+}
+
+.diagram {
+    margin: 25px 0;
+    background: #fff;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+
+    overflow: visible;
+}
+
+.diagram img {
+    display: block;
+
+    width: auto;
+    height: auto;
+
+    max-width: none;
+
+    /* Prevent browser from shrinking the graph */
+    min-width: 1200px;
+}
+        
+        .lists {
+            display: flex;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        .list-box {
+            flex: 1;
+            min-width: 280px;
+            background: #fff;
+            padding: 18px 22px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        .list-box h2 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: 2px solid #7FA9C4;
+            color: #1a3a5c;
+            font-size: 1.25em;
+        }
+        .list-box ul {
+            list-style-type: disc;
+            padding-left: 22px;
+            margin: 0;
+        }
+        .list-box li {
+            margin: 5px 0;
+            line-height: 1.4;
+        }
+        .type {
+            color: #666;
+            font-size: 0.88em;
+        }
+        .count {
+            color: #888;
+            font-size: 0.9em;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-info">
+            <div class="program-name">ARCHIVER</div>
+            <div class="description">Maintain Source Archive</div>
+            <div class="library">ACMECORP</div>            
+        </div>
+
+        <a class="index-link" href="../output_programs/ARCHIVER.html">Return</a>
+        
+    </div>
+
+    <div class="diagram">
+        <img src="ARCHIVER.svg" alt="Program / File hierarchy for ARCHIVER" />
+    </div>
+
+    <div class="lists">
+        <div class="list-box">
+            <h2>Programs used <span class="count">(12)</span></h2>
+            <ul><li><strong>*VARIABLE</strong>&nbsp;
+                     <span class="type">(*PGM)</span></li>
+<li><strong>ARCHIVER</strong>&nbsp;
+            <span class="type">(RPG Pgm)</span>&nbsp;
+            <span class="desc">Maintain Source Archive</span></li>
+<li><strong>IS510R0</strong>&nbsp;
+            <span class="type">(RPGLE Pgm)</span>&nbsp;
+            <span class="desc">Source Archive System Guide</span></li>
+<li><strong>IS935R1</strong>&nbsp;
+            <span class="type">(RPGLE Pgm)</span>&nbsp;
+            <span class="desc">Source Archive - Edit Option</span></li>
+<li><strong>IS936C1</strong>&nbsp;
+            <span class="type">(CL Pgm)</span>&nbsp;
+            <span class="desc">Source Archive - Maintain Archive</span></li>
+<li><strong>IS936C2</strong>&nbsp;
+            <span class="type">(CL Pgm)</span>&nbsp;
+            <span class="desc">Source Archive - Maintain Archive</span></li>
+<li><strong>IS936C3</strong>&nbsp;
+            <span class="type">(CL Pgm)</span>&nbsp;
+            <span class="desc">Source Archive - Maintain Archive</span></li>
+<li><strong>IS936C4</strong>&nbsp;
+            <span class="type">(CL Pgm)</span>&nbsp;
+            <span class="desc">Source Archive - Maaitain Archive</span></li>
+<li><strong>IS936C5</strong>&nbsp;
+            <span class="type">(CL Pgm)</span>&nbsp;
+            <span class="desc">Source Archive - Maintain Archive</span></li>
+<li><strong>IS936R1</strong>&nbsp;
+            <span class="type">(RPGLE Pgm)</span>&nbsp;
+            <span class="desc">Source Archive - Maintain Archive</span></li>
+<li><strong>RMVMSGX</strong>&nbsp;
+            <span class="type">(CL Pgm)</span>&nbsp;
+            <span class="desc">Remove Message</span></li>
+<li><strong>SNDMSGX</strong>&nbsp;
+            <span class="type">(CL Pgm)</span>&nbsp;
+            <span class="desc">Send Message</span></li>
+            </ul>
+        </div>
+
+        <div class="list-box">
+            <h2>Files used <span class="count">(11)</span></h2>
+            <ul><li><strong>&amp;CURFIL</strong> 
+            <span class="type">(FILE)</span></li>
+<li><strong>&amp;WKFIL</strong> 
+            <span class="type">(FILE)</span></li>
+<li><strong>ARCHIVED</strong> 
+            <span class="type">(DSPF)</span>
+            <span class="desc">Maintain Source Archive</span></li>
+<li><strong>ARCHIVEP</strong> 
+            <span class="type">(PF)</span>
+            <span class="desc">Maintain Source Archive</span></li>
+<li><strong>IS510D0</strong> 
+            <span class="type">(DSPF)</span>
+            <span class="desc">Source Archive System Guide</span></li>
+<li><strong>IS935DTA</strong> 
+            <span class="type">(*DTAARA)</span></li>
+<li><strong>IS935L2</strong> 
+            <span class="type">(LF)</span>
+            <span class="desc">Source Archive - Edit Option</span></li>
+<li><strong>IS935P1</strong> 
+            <span class="type">(PF)</span>
+            <span class="desc">Source Archive - Edit Option</span></li>
+<li><strong>IS936D1</strong> 
+            <span class="type">(DSPF)</span>
+            <span class="desc">Source Archive - Maintain Archive</span></li>
+<li><strong>OLDSRC</strong> 
+            <span class="type">(FILE)</span></li>
+<li><strong>QDDSSRC</strong> 
+            <span class="type">(PF)</span>
+            <span class="desc">Source - DDS</span></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

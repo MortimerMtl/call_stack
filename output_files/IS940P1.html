@@ -1,0 +1,460 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>IS940P1 - Fields</title>
+<link rel='stylesheet' href='../includes/style.css'>
+
+<style>
+body { 
+    margin: 15px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.5;
+}
+
+.menubar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    background: #f0f4f8; 
+    padding: 10px 15px; 
+    border-radius: 6px; 
+    margin-bottom: 15px;
+}
+
+.compact-header {
+    background: #f7f9fc; 
+    border: 1px solid #d0d7e2; 
+    border-radius: 6px;
+    padding: 12px; 
+    margin-bottom: 20px;
+}
+.compact-row { 
+    display: flex; 
+    gap: 25px; 
+    flex-wrap: wrap; 
+    font-size: 14px;
+}
+
+.main-table {
+    border-collapse: collapse;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.main-table th, .main-table td {
+    border: 1px solid #d0d7e2;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* STICKY HEADER */
+.main-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #f7f9fc;
+}
+
+.main-table th {
+    background: #f7f9fc;
+    position: sticky;
+    top: 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    font-weight: 600;
+}
+
+.name { font-weight: 600; width: 140px; }
+.altname { width: 140px; color: #555; }
+.desc { min-width: 220px; }
+.type, .field_length { text-align: center; width: 110px; }
+.ref_file { font-size: 13px; color: #0066cc; }
+
+/* Key rows in logical section */
+.key-row { padding: 3px 0; border-bottom: 1px dashed #eee; }
+</style>
+</head>
+<body>
+
+<div class="menubar">
+    <h3>File Field Analysis</h3>
+    <a href="File_Fields.html">File Index</a>
+    <a href="../output_programs/menu.html">Menu</a>
+    <a href="../output_programs/scheduled_jobs.html">Scheduled Jobs</a>
+    <a href="../output_programs/index_top_level_programs.html">Top level Programs</a>    
+</div>
+
+<div class="compact-header">
+    <div class="compact-row">
+        <div><b>File:</b> IS940P1</div>
+        <div><b>Library:</b> FASTBREED</div>
+        <div><b>Description:</b> Company Master File</div>
+    </div>
+    <div class="compact-row">
+        <div><b>Format:</b> R940P1</div>
+        <div><b>Fields:</b> 41</div>
+        <div><b>Created:</b> </div>
+        <div><b>Retrieved:</b> </div>
+    </div>
+</div>
+
+<h3>Fields</h3>
+<table class="main-table">
+<thead>
+<tr>
+    <th>Field</th>
+    <th>Long Name</th>
+    <th>Description</th>
+    <th>Type</th>
+    <th>Len,Dec</th>
+    <th>Column Headings</th>
+    <th>Ref File</th>
+</tr>
+</thead>
+<tbody><tr>
+    <td class='name'>CMPUNQ</td>
+    <td class='altname'>CMPUNQ</td>
+    <td class='desc'>Company Unique Number</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPUNQ//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPNME</td>
+    <td class='altname'>CMPNME</td>
+    <td class='desc'>Company Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>40</td>
+    <td>CMPNME//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPAD1</td>
+    <td class='altname'>CMPAD1</td>
+    <td class='desc'>Address Line 1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>25</td>
+    <td>CMPAD1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPAD2</td>
+    <td class='altname'>CMPAD2</td>
+    <td class='desc'>Address Line 2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>25</td>
+    <td>CMPAD2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPCTY</td>
+    <td class='altname'>CMPCTY</td>
+    <td class='desc'>City</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>20</td>
+    <td>CMPCTY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPSTE</td>
+    <td class='altname'>CMPSTE</td>
+    <td class='desc'>State</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>2</td>
+    <td>CMPSTE//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPZP5</td>
+    <td class='altname'>CMPZP5</td>
+    <td class='desc'>Zip Code</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>5,0</td>
+    <td>CMPZP5//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPZP4</td>
+    <td class='altname'>CMPZP4</td>
+    <td class='desc'>Zip Code</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>4,0</td>
+    <td>CMPZP4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPCN1</td>
+    <td class='altname'>CMPCN1</td>
+    <td class='desc'>Contact #1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>40</td>
+    <td>CMPCN1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPPH1</td>
+    <td class='altname'>CMPPH1</td>
+    <td class='desc'>Phone #1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>15</td>
+    <td>CMPPH1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPFX1</td>
+    <td class='altname'>CMPFX1</td>
+    <td class='desc'>Fax #1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>15</td>
+    <td>CMPFX1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPPG1</td>
+    <td class='altname'>CMPPG1</td>
+    <td class='desc'>Pager #1</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>15</td>
+    <td>CMPPG1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPCN2</td>
+    <td class='altname'>CMPCN2</td>
+    <td class='desc'>Contact #2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>40</td>
+    <td>CMPCN2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPPH2</td>
+    <td class='altname'>CMPPH2</td>
+    <td class='desc'>Phone #2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>15</td>
+    <td>CMPPH2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPFX2</td>
+    <td class='altname'>CMPFX2</td>
+    <td class='desc'>Fax #2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>15</td>
+    <td>CMPFX2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPPG2</td>
+    <td class='altname'>CMPPG2</td>
+    <td class='desc'>Pager #2</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>15</td>
+    <td>CMPPG2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPRQ1</td>
+    <td class='altname'>CMPRQ1</td>
+    <td class='desc'>Required - Functional Area</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPRQ1//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPRQ2</td>
+    <td class='altname'>CMPRQ2</td>
+    <td class='desc'>Required - Location</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPRQ2//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPRQ3</td>
+    <td class='altname'>CMPRQ3</td>
+    <td class='desc'>Required - Reported By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPRQ3//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPRQ4</td>
+    <td class='altname'>CMPRQ4</td>
+    <td class='desc'>Required - User Req Pty</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPRQ4//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPRQ5</td>
+    <td class='altname'>CMPRQ5</td>
+    <td class='desc'>Required - Menu Name</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPRQ5//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPRQ6</td>
+    <td class='altname'>CMPRQ6</td>
+    <td class='desc'>Required - Menu Option</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPRQ6//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPRQ7</td>
+    <td class='altname'>CMPRQ7</td>
+    <td class='desc'>Required - Issue Types</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPRQ7//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPRQ8</td>
+    <td class='altname'>CMPRQ8</td>
+    <td class='desc'>Required - Issue Severity</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPRQ8//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPCBY</td>
+    <td class='altname'>CMPCBY</td>
+    <td class='desc'>Created By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CMPCBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPCDT</td>
+    <td class='altname'>CMPCDT</td>
+    <td class='desc'>Created Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CMPCDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPCTM</td>
+    <td class='altname'>CMPCTM</td>
+    <td class='desc'>Created Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>CMPCTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPCAM</td>
+    <td class='altname'>CMPCAM</td>
+    <td class='desc'>Created AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPCAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPUBY</td>
+    <td class='altname'>CMPUBY</td>
+    <td class='desc'>Updated By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CMPUBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPUDT</td>
+    <td class='altname'>CMPUDT</td>
+    <td class='desc'>Updated Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CMPUDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPUTM</td>
+    <td class='altname'>CMPUTM</td>
+    <td class='desc'>Updated Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>CMPUTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPUAM</td>
+    <td class='altname'>CMPUAM</td>
+    <td class='desc'>Updated AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPUAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPDBY</td>
+    <td class='altname'>CMPDBY</td>
+    <td class='desc'>Deleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CMPDBY//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPDDT</td>
+    <td class='altname'>CMPDDT</td>
+    <td class='desc'>Deleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CMPDDT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPDTM</td>
+    <td class='altname'>CMPDTM</td>
+    <td class='desc'>Deleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>CMPDTM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPDAM</td>
+    <td class='altname'>CMPDAM</td>
+    <td class='desc'>Deleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPDAM//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPUNB</td>
+    <td class='altname'>CMPUNB</td>
+    <td class='desc'>Undeleted By</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>10</td>
+    <td>CMPUNB//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPUND</td>
+    <td class='altname'>CMPUND</td>
+    <td class='desc'>Undeleted Date</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>8,0</td>
+    <td>CMPUND//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPUNT</td>
+    <td class='altname'>CMPUNT</td>
+    <td class='desc'>Undeleted Time</td>
+    <td class='type'>Zoned Decimal</td>
+    <td class='field_length'>6,0</td>
+    <td>CMPUNT//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPUNA</td>
+    <td class='altname'>CMPUNA</td>
+    <td class='desc'>Undeleted AM/PM</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPUNA//</td>
+    <td class='ref_file'>/</td>
+</tr><tr>
+    <td class='name'>CMPACT</td>
+    <td class='altname'>CMPACT</td>
+    <td class='desc'>Active Flag</td>
+    <td class='type'>Alpha</td>
+    <td class='field_length'>1</td>
+    <td>CMPACT//</td>
+    <td class='ref_file'>/</td>
+</tr></tbody></table><h3>Logical Files using IS940P1</h3>
+<table class='main-table'>
+<thead>
+    <tr>
+        <th>Logical File</th>
+        <th>Description</th>
+        <th>Library</th>
+        <th>Member</th>
+        <th>Access Path Keys</th>
+    </tr>
+</thead>
+<tbody><tr>
+    <td><strong>IS940L1</strong></td>
+    <td>Company Master File by Company Name</td>
+    <td>FASTBREED</td>
+    <td></td>
+    <td><div class='key-row'><b>CMPNME</b> - Company Name <span class='type'>Alpha 40 ASC</span></div><br><div class='key-row'><b>CMPUNQ</b> - Company Unique Number <span class='type'>Zoned Decimal 5,0 ASC</span></div></td>
+</tr></tbody></table></body></html>
