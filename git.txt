@@ -1,0 +1,27 @@
+1. logoin to Git 
+
+2. Git
+git 
+
+3. goto project root 
+cd ...
+
+3. Push all local changes to a remote github repository 
+
+git add -A
+
+2. Commit the staged changes with a descriptive message:bash
+
+git commit -m "Update files"
+
+3. Push the commit to your remote repository (replace main with master if your branch uses that name):bash 
+
+git push origin main
+
+2. Pull all remote changes to your local machine
+
+git pull
+
+git fetch --all
+
+
