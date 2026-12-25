@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBM i Hierarchy - COINVINT</title>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: true, theme: 'default', flowchart: { useMaxWidth: false } });
+</script>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; color: #222; background: #fafafa; }
+header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid #7FA9C4; padding-bottom: 12px; }
+h1 { margin: 0 0 5px; color: #1a3a5c; font-size: 1.6em; }
+.description { color: #555; }
+.library { color: #777; font-size: .9em; margin-top: 3px; }
+a { color: #06c; }
+.diagram { overflow: auto; background: white; padding: 20px; margin: 25px 0; border: 1px solid #ddd; border-radius: 6px; }
+.mermaid { min-width: max-content; }
+.lists { display: flex; flex-wrap: wrap; gap: 25px; margin-top: 30px; }
+.list-box { flex: 1; min-width: 280px; background: white; padding: 18px 22px; border: 1px solid #ddd; border-radius: 6px; }
+h2 { color: #1a3a5c; font-size: 1.2em; border-bottom: 2px solid #7FA9C4; padding-bottom: 7px; }
+li { margin: 6px 0; line-height: 1.4; }
+.type { color: #666; font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>COINVINT</h1>
+    <div class="description">Invoicing Interface</div>
+    <div class="library">ACMECORP</div>
+  </div>
+  <a href="../output_programs/COINVINT.html">Return</a>
+</header>
+
+<div class="diagram">
+<pre class="mermaid">
+flowchart TD
+N1[&quot;COINVINT&lt;br/&gt;Invoicing Interface&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N2[&quot;INVHDR&lt;br/&gt;Invoice header&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N3[&quot;INVDTL&lt;br/&gt;Invoice lines&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N4[&quot;TAXDTL&lt;br/&gt;Tax breakdown&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N5[&quot;AROPEN&lt;br/&gt;A/R open items&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N6[&quot;INVDSPF&lt;br/&gt;FILE&quot;]
+class N3 fileObject
+class N6 fileObject
+class N5 fileObject
+class N2 fileObject
+class N1 program
+class N4 fileObject
+N1 -.-&gt; N2
+N1 -. &quot;Upd&quot; .-&gt; N3
+N1 -. &quot;Upd&quot; .-&gt; N4
+N1 -. &quot;Upd&quot; .-&gt; N5
+N1 -. &quot;Upd&quot; .-&gt; N6
+classDef program fill:#D9EAF7,stroke:#52758A,color:#222;
+classDef serviceProgram fill:#E4D5F5,stroke:#8064A2,color:#222;
+classDef fileObject fill:#F4CCCC,stroke:#A66,color:#222;
+</pre>
+</div>
+
+<div class="lists">
+  <section class="list-box">
+    <h2>Programs used (1)</h2>
+    <ul>
+      <li><strong>COINVINT</strong> <span class='type'>(RPG Pgm)</span> Invoicing Interface</li>
+    </ul>
+  </section>
+  <section class="list-box">
+    <h2>Files used (5)</h2>
+    <ul>
+      <li><strong>AROPEN</strong> <span class='type'>(PF)</span> A/R open items</li>
+      <li><strong>INVDSPF</strong> <span class='type'>(FILE)</span> </li>
+      <li><strong>INVDTL</strong> <span class='type'>(PF)</span> Invoice lines</li>
+      <li><strong>INVHDR</strong> <span class='type'>(PF)</span> Invoice header</li>
+      <li><strong>TAXDTL</strong> <span class='type'>(PF)</span> Tax breakdown</li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>

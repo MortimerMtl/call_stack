@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBM i Hierarchy - IS503R0</title>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: true, theme: 'default', flowchart: { useMaxWidth: false } });
+</script>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; color: #222; background: #fafafa; }
+header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid #7FA9C4; padding-bottom: 12px; }
+h1 { margin: 0 0 5px; color: #1a3a5c; font-size: 1.6em; }
+.description { color: #555; }
+.library { color: #777; font-size: .9em; margin-top: 3px; }
+a { color: #06c; }
+.diagram { overflow: auto; background: white; padding: 20px; margin: 25px 0; border: 1px solid #ddd; border-radius: 6px; }
+.mermaid { min-width: max-content; }
+.lists { display: flex; flex-wrap: wrap; gap: 25px; margin-top: 30px; }
+.list-box { flex: 1; min-width: 280px; background: white; padding: 18px 22px; border: 1px solid #ddd; border-radius: 6px; }
+h2 { color: #1a3a5c; font-size: 1.2em; border-bottom: 2px solid #7FA9C4; padding-bottom: 7px; }
+li { margin: 6px 0; line-height: 1.4; }
+.type { color: #666; font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>IS503R0</h1>
+    <div class="description">Display Address Book Guide</div>
+    <div class="library">ACMECORP</div>
+  </div>
+  <a href="../output_programs/IS503R0.html">Return</a>
+</header>
+
+<div class="diagram">
+<pre class="mermaid">
+flowchart TD
+N1[&quot;IS503R0&lt;br/&gt;Display Address Book Guide&lt;br/&gt;RPGLE Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N2[&quot;IS503D0&lt;br/&gt;Display Address Book Guide&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+class N1 program
+class N2 fileObject
+N1 -. &quot;Outp/Upd&quot; .-&gt; N2
+classDef program fill:#D9EAF7,stroke:#52758A,color:#222;
+classDef serviceProgram fill:#E4D5F5,stroke:#8064A2,color:#222;
+classDef fileObject fill:#F4CCCC,stroke:#A66,color:#222;
+</pre>
+</div>
+
+<div class="lists">
+  <section class="list-box">
+    <h2>Programs used (1)</h2>
+    <ul>
+      <li><strong>IS503R0</strong> <span class='type'>(RPGLE Pgm)</span> Display Address Book Guide</li>
+    </ul>
+  </section>
+  <section class="list-box">
+    <h2>Files used (1)</h2>
+    <ul>
+      <li><strong>IS503D0</strong> <span class='type'>(DSPF)</span> Display Address Book Guide</li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>

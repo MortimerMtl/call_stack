@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBM i Hierarchy - COCHGORD</title>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: true, theme: 'default', flowchart: { useMaxWidth: false } });
+</script>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; color: #222; background: #fafafa; }
+header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid #7FA9C4; padding-bottom: 12px; }
+h1 { margin: 0 0 5px; color: #1a3a5c; font-size: 1.6em; }
+.description { color: #555; }
+.library { color: #777; font-size: .9em; margin-top: 3px; }
+a { color: #06c; }
+.diagram { overflow: auto; background: white; padding: 20px; margin: 25px 0; border: 1px solid #ddd; border-radius: 6px; }
+.mermaid { min-width: max-content; }
+.lists { display: flex; flex-wrap: wrap; gap: 25px; margin-top: 30px; }
+.list-box { flex: 1; min-width: 280px; background: white; padding: 18px 22px; border: 1px solid #ddd; border-radius: 6px; }
+h2 { color: #1a3a5c; font-size: 1.2em; border-bottom: 2px solid #7FA9C4; padding-bottom: 7px; }
+li { margin: 6px 0; line-height: 1.4; }
+.type { color: #666; font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>COCHGORD</h1>
+    <div class="description">Change / Cancel Orders</div>
+    <div class="library">ACMECORP</div>
+  </div>
+  <a href="../output_programs/COCHGORD.html">Return</a>
+</header>
+
+<div class="diagram">
+<pre class="mermaid">
+flowchart TD
+N1[&quot;COCHGORD&lt;br/&gt;Change / Cancel Orders&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N2[&quot;ORDHDR&lt;br/&gt;Order header&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N3[&quot;ORDDTL&lt;br/&gt;Order detail (lines)&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N4[&quot;ORDHIST&lt;br/&gt;Change history&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N5[&quot;ORDCANC&lt;br/&gt;Cancelled orders&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N6[&quot;ORDDSPF&lt;br/&gt;Order Entry Display&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N7[&quot;LOGERROR&lt;br/&gt;Log Error&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N8[&quot;LOGFILE&lt;br/&gt;FILE&quot;]
+class N3 fileObject
+class N6 fileObject
+class N5 fileObject
+class N8 fileObject
+class N7 program
+class N2 fileObject
+class N1 program
+class N4 fileObject
+N1 -.-&gt; N2
+N1 -.-&gt; N3
+N1 -. &quot;Upd&quot; .-&gt; N4
+N1 -. &quot;Upd&quot; .-&gt; N5
+N1 -. &quot;Upd&quot; .-&gt; N6
+N1 --&gt; N7
+N7 -.-&gt; N8
+classDef program fill:#D9EAF7,stroke:#52758A,color:#222;
+classDef serviceProgram fill:#E4D5F5,stroke:#8064A2,color:#222;
+classDef fileObject fill:#F4CCCC,stroke:#A66,color:#222;
+</pre>
+</div>
+
+<div class="lists">
+  <section class="list-box">
+    <h2>Programs used (2)</h2>
+    <ul>
+      <li><strong>COCHGORD</strong> <span class='type'>(RPG Pgm)</span> Change / Cancel Orders</li>
+      <li><strong>LOGERROR</strong> <span class='type'>(RPG Pgm)</span> Log Error</li>
+    </ul>
+  </section>
+  <section class="list-box">
+    <h2>Files used (6)</h2>
+    <ul>
+      <li><strong>LOGFILE</strong> <span class='type'>(FILE)</span> </li>
+      <li><strong>ORDCANC</strong> <span class='type'>(PF)</span> Cancelled orders</li>
+      <li><strong>ORDDSPF</strong> <span class='type'>(DSPF)</span> Order Entry Display</li>
+      <li><strong>ORDDTL</strong> <span class='type'>(PF)</span> Order detail (lines)</li>
+      <li><strong>ORDHDR</strong> <span class='type'>(PF)</span> Order header</li>
+      <li><strong>ORDHIST</strong> <span class='type'>(PF)</span> Change history</li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>

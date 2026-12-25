@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBM i Hierarchy - COCSTMST</title>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: true, theme: 'default', flowchart: { useMaxWidth: false } });
+</script>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; color: #222; background: #fafafa; }
+header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid #7FA9C4; padding-bottom: 12px; }
+h1 { margin: 0 0 5px; color: #1a3a5c; font-size: 1.6em; }
+.description { color: #555; }
+.library { color: #777; font-size: .9em; margin-top: 3px; }
+a { color: #06c; }
+.diagram { overflow: auto; background: white; padding: 20px; margin: 25px 0; border: 1px solid #ddd; border-radius: 6px; }
+.mermaid { min-width: max-content; }
+.lists { display: flex; flex-wrap: wrap; gap: 25px; margin-top: 30px; }
+.list-box { flex: 1; min-width: 280px; background: white; padding: 18px 22px; border: 1px solid #ddd; border-radius: 6px; }
+h2 { color: #1a3a5c; font-size: 1.2em; border-bottom: 2px solid #7FA9C4; padding-bottom: 7px; }
+li { margin: 6px 0; line-height: 1.4; }
+.type { color: #666; font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>COCSTMST</h1>
+    <div class="description">Customer Master Maintenance</div>
+    <div class="library">ACMECORP</div>
+  </div>
+  <a href="../output_programs/COCSTMST.html">Return</a>
+</header>
+
+<div class="diagram">
+<pre class="mermaid">
+flowchart TD
+N1[&quot;COCSTMST&lt;br/&gt;Customer Master Maintenance&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N2[&quot;CUSTMAS&lt;br/&gt;Customer master&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N3[&quot;CUSTADR&lt;br/&gt;Customer addresses&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N4[&quot;CUSTCRD&lt;br/&gt;Credit / limits / status&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N5[&quot;CUSTMASL1&lt;br/&gt;Customer by number&lt;br/&gt;LF&lt;br/&gt;Library: ACMECORP&quot;]
+N6[&quot;CUSTMASL2&lt;br/&gt;Customer by name&lt;br/&gt;LF&lt;br/&gt;Library: ACMECORP&quot;]
+N7[&quot;CUSTDSPF&lt;br/&gt;Customer Master Display&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N8[&quot;GETCUST&lt;br/&gt;Get Customer&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N9[&quot;SNDMSG&lt;br/&gt;Snd Message&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N10[&quot;LOGERR&lt;br/&gt;Log Error&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N11[&quot;SFMSGSFL&lt;br/&gt;Send Message&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N12[&quot;LOGCHG&lt;br/&gt;Log Change&lt;br/&gt;CL Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N13[&quot;CNVDATE&lt;br/&gt;Convert Date&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N14[&quot;CONVN&lt;br/&gt;Convert Date - old&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N15[&quot;LOGERROR&lt;br/&gt;Log Error&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N16[&quot;LOGFILE&lt;br/&gt;FILE&quot;]
+N17[&quot;GETMSG&lt;br/&gt;Get Message&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N18[&quot;UPDCUST&lt;br/&gt;Update Customer Information&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N19[&quot;VCUSTH&lt;br/&gt;View Customer History&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N20[&quot;UPDCRED&lt;br/&gt;Update Customer Credit Information&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N21[&quot;VCREDH&lt;br/&gt;View Customer Credit History&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+class N12 program
+class N4 fileObject
+class N17 program
+class N8 program
+class N20 program
+class N21 program
+class N18 program
+class N16 fileObject
+class N9 program
+class N19 program
+class N14 program
+class N15 program
+class N11 program
+class N7 fileObject
+class N2 fileObject
+class N6 fileObject
+class N3 fileObject
+class N1 program
+class N5 fileObject
+class N10 program
+class N13 program
+N1 -.-&gt; N2
+N1 -.-&gt; N3
+N1 -.-&gt; N4
+N1 -.-&gt; N5
+N1 -.-&gt; N6
+N1 -.-&gt; N7
+N1 --&gt; N8
+N8 -.-&gt; N2
+N8 -.-&gt; N3
+N8 -. &quot;Upd&quot; .-&gt; N4
+N8 -. &quot;Upd&quot; .-&gt; N5
+N8 -. &quot;Upd&quot; .-&gt; N6
+N8 -. &quot;Upd&quot; .-&gt; N7
+N8 --&gt; N9
+N9 --&gt; N10
+N9 --&gt; N11
+N8 --&gt; N12
+N1 --&gt; N13
+N13 --&gt; N14
+N1 --&gt; N15
+N15 -.-&gt; N16
+N1 --&gt; N17
+N1 --&gt; N18
+N18 -.-&gt; N2
+N18 -.-&gt; N3
+N18 -.-&gt; N4
+N18 -. &quot;Upd&quot; .-&gt; N5
+N18 -. &quot;Upd&quot; .-&gt; N6
+N18 -. &quot;Upd&quot; .-&gt; N7
+N18 --&gt; N8
+N18 --&gt; N13
+N1 --&gt; N19
+N19 -.-&gt; N2
+N19 -.-&gt; N3
+N19 -.-&gt; N4
+N19 -. &quot;Outp/Upd&quot; .-&gt; N5
+N19 -. &quot;Outp/Upd&quot; .-&gt; N6
+N19 -. &quot;Outp/Upd&quot; .-&gt; N7
+N19 --&gt; N8
+N19 --&gt; N13
+N1 --&gt; N20
+N20 -. &quot;Upd&quot; .-&gt; N2
+N20 -. &quot;Upd&quot; .-&gt; N3
+N20 -.-&gt; N4
+N20 -.-&gt; N5
+N20 -.-&gt; N6
+N20 -.-&gt; N7
+N20 --&gt; N8
+N20 --&gt; N13
+N1 --&gt; N21
+N21 -. &quot;Outp/Upd&quot; .-&gt; N2
+N21 -.-&gt; N3
+N21 -.-&gt; N4
+N21 -.-&gt; N5
+N21 -.-&gt; N6
+N21 -. &quot;Upd&quot; .-&gt; N7
+N21 --&gt; N8
+N21 --&gt; N13
+classDef program fill:#D9EAF7,stroke:#52758A,color:#222;
+classDef serviceProgram fill:#E4D5F5,stroke:#8064A2,color:#222;
+classDef fileObject fill:#F4CCCC,stroke:#A66,color:#222;
+</pre>
+</div>
+
+<div class="lists">
+  <section class="list-box">
+    <h2>Programs used (14)</h2>
+    <ul>
+      <li><strong>CNVDATE</strong> <span class='type'>(RPG Pgm)</span> Convert Date</li>
+      <li><strong>COCSTMST</strong> <span class='type'>(RPG Pgm)</span> Customer Master Maintenance</li>
+      <li><strong>CONVN</strong> <span class='type'>(RPG Pgm)</span> Convert Date - old</li>
+      <li><strong>GETCUST</strong> <span class='type'>(RPG Pgm)</span> Get Customer</li>
+      <li><strong>GETMSG</strong> <span class='type'>(RPG Pgm)</span> Get Message</li>
+      <li><strong>LOGCHG</strong> <span class='type'>(CL Pgm)</span> Log Change</li>
+      <li><strong>LOGERR</strong> <span class='type'>(RPG Pgm)</span> Log Error</li>
+      <li><strong>LOGERROR</strong> <span class='type'>(RPG Pgm)</span> Log Error</li>
+      <li><strong>SFMSGSFL</strong> <span class='type'>(RPG Pgm)</span> Send Message</li>
+      <li><strong>SNDMSG</strong> <span class='type'>(RPG Pgm)</span> Snd Message</li>
+      <li><strong>UPDCRED</strong> <span class='type'>(RPG Pgm)</span> Update Customer Credit Information</li>
+      <li><strong>UPDCUST</strong> <span class='type'>(RPG Pgm)</span> Update Customer Information</li>
+      <li><strong>VCREDH</strong> <span class='type'>(RPG Pgm)</span> View Customer Credit History</li>
+      <li><strong>VCUSTH</strong> <span class='type'>(RPG Pgm)</span> View Customer History</li>
+    </ul>
+  </section>
+  <section class="list-box">
+    <h2>Files used (7)</h2>
+    <ul>
+      <li><strong>CUSTADR</strong> <span class='type'>(PF)</span> Customer addresses</li>
+      <li><strong>CUSTCRD</strong> <span class='type'>(PF)</span> Credit / limits / status</li>
+      <li><strong>CUSTDSPF</strong> <span class='type'>(DSPF)</span> Customer Master Display</li>
+      <li><strong>CUSTMAS</strong> <span class='type'>(PF)</span> Customer master</li>
+      <li><strong>CUSTMASL1</strong> <span class='type'>(LF)</span> Customer by number</li>
+      <li><strong>CUSTMASL2</strong> <span class='type'>(LF)</span> Customer by name</li>
+      <li><strong>LOGFILE</strong> <span class='type'>(FILE)</span> </li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>

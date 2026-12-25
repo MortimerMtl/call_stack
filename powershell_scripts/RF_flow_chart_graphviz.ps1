@@ -27,10 +27,10 @@
 #
 # Output:
 #
-#   ../output_charts/<PROGRAM>.dot
-#   ../output_charts/<PROGRAM>.svg
-#   ../output_charts/<PROGRAM>.png
-#   ../output_charts/<PROGRAM>.html   (diagram + lists of programs/files)
+#   ../output_charts_graphviz/<PROGRAM>.dot
+#   ../output_charts_graphviz/<PROGRAM>.svg
+#   ../output_charts_graphviz/<PROGRAM>.png
+#   ../output_charts_graphviz/<PROGRAM>.html   (diagram + lists of programs/files)
 #
 # Requirements:
 #

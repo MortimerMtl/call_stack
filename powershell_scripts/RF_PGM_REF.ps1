@@ -563,7 +563,8 @@ function fnPrintHtmlHeader {
     <div class="menubar">
         <div class="title">Program Hierarchy Analysis</div>
         <nav>
-            <a href="../output_charts/$(fnCheckNull $objectInfo 'ODOBNM').html">Chart</a>
+            <a href="../output_charts_graphviz/$(fnCheckNull $objectInfo 'ODOBNM').html">Graphviz Chart </a>
+            <a href="../output_charts_mermaid/$(fnCheckNull $objectInfo 'ODOBNM').html">Mermaid Chart</a>
             <a href="menu.html">Menus</a>
             <a href="scheduled_jobs.html">Scheduled Jobs</a>
             <a href="../output_files/File_Fields.html">Files</a>

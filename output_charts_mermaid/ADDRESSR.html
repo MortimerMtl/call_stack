@@ -1,0 +1,292 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IBM i Hierarchy - ADDRESSR</title>
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: true, theme: 'default', flowchart: { useMaxWidth: false } });
+</script>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; color: #222; background: #fafafa; }
+header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid #7FA9C4; padding-bottom: 12px; }
+h1 { margin: 0 0 5px; color: #1a3a5c; font-size: 1.6em; }
+.description { color: #555; }
+.library { color: #777; font-size: .9em; margin-top: 3px; }
+a { color: #06c; }
+.diagram { overflow: auto; background: white; padding: 20px; margin: 25px 0; border: 1px solid #ddd; border-radius: 6px; }
+.mermaid { min-width: max-content; }
+.lists { display: flex; flex-wrap: wrap; gap: 25px; margin-top: 30px; }
+.list-box { flex: 1; min-width: 280px; background: white; padding: 18px 22px; border: 1px solid #ddd; border-radius: 6px; }
+h2 { color: #1a3a5c; font-size: 1.2em; border-bottom: 2px solid #7FA9C4; padding-bottom: 7px; }
+li { margin: 6px 0; line-height: 1.4; }
+.type { color: #666; font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>ADDRESSR</h1>
+    <div class="description">Address Book System</div>
+    <div class="library">ACMECORP</div>
+  </div>
+  <a href="../output_programs/ADDRESSR.html">Return</a>
+</header>
+
+<div class="diagram">
+<pre class="mermaid">
+flowchart TD
+N1[&quot;ADDRESSR&lt;br/&gt;Address Book System&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N2[&quot;ADDRESSP&lt;br/&gt;Address Book System&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N3[&quot;ADDRESSD&lt;br/&gt;Address Book System&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N4[&quot;RMVMSGX&lt;br/&gt;Remove Message&lt;br/&gt;CL Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N5[&quot;IS503R0&lt;br/&gt;Display Address Book Guide&lt;br/&gt;RPGLE Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N6[&quot;IS503D0&lt;br/&gt;Display Address Book Guide&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N7[&quot;IS931C1&lt;br/&gt;Maintain Address Book&lt;br/&gt;CL Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N8[&quot;IS931P1&lt;br/&gt;Address Book&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N9[&quot;IS931L1&lt;br/&gt;Address Book by Company Name&lt;br/&gt;LF&lt;br/&gt;Library: ACMECORP&quot;]
+N10[&quot;IS931L2&lt;br/&gt;Address Book by Last Name&lt;br/&gt;LF&lt;br/&gt;Library: ACMECORP&quot;]
+N11[&quot;IS931L3&lt;br/&gt;Address Book by First Name&lt;br/&gt;LF&lt;br/&gt;Library: ACMECORP&quot;]
+N12[&quot;IS932P1&lt;br/&gt;Maintain Address Book Notes&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N13[&quot;IS931R1&lt;br/&gt;Maintain Address Book&lt;br/&gt;RPGLE Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N14[&quot;IS931P3&lt;br/&gt;Address Book Display Preferences&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N15[&quot;IS933P1&lt;br/&gt;Tickler Date Range&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N16[&quot;IS954P1&lt;br/&gt;Help Text Maint - Security File&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N17[&quot;IS921P1&lt;br/&gt;Help Text Header File&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N18[&quot;IS931D1&lt;br/&gt;Maintain Address Book&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N19[&quot;IS921R5&lt;br/&gt;Help Text Maintenance - Display Detail&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N20[&quot;IS921P2&lt;br/&gt;Help Text Detail File&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N21[&quot;IS921D5&lt;br/&gt;Help Text Maintenance - Display Detail&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N22[&quot;IS921R8&lt;br/&gt;Help Text Maintenance - Print Text&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N23[&quot;QSYSPRT&lt;br/&gt;FILE&quot;]
+N24[&quot;IS921R9&lt;br/&gt;Help Text Maintenance - Interactive Mode&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N25[&quot;IS921R3&lt;br/&gt;Help Text Maintenance - Change Detail&lt;br/&gt;RPG Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N26[&quot;IS921D3&lt;br/&gt;Help Text Maintenance - Change Detail&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N27[&quot;IS931C6&lt;br/&gt;Send Message&lt;br/&gt;CL Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N28[&quot;IS931P6&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N29[&quot;QPDSPAJB&lt;br/&gt;FILE&quot;]
+N30[&quot;IS931C7&lt;br/&gt;Ask Question&lt;br/&gt;CL Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N31[&quot;IS931P7&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N32[&quot;IS931R2&lt;br/&gt;Maintain Address Book - Add Mode&lt;br/&gt;RPGLE Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N33[&quot;IS931P2&lt;br/&gt;Address Book Next Numbers File&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N34[&quot;IS931D2&lt;br/&gt;Maintain Address Book - Add Mode&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N35[&quot;SNDMSGX&lt;br/&gt;Send Message&lt;br/&gt;CL Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N36[&quot;IS931R3&lt;br/&gt;Maintain Address Book - Change Mode&lt;br/&gt;RPGLE Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N37[&quot;IS931D3&lt;br/&gt;Maintain Address Bokk - Change Mode&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N38[&quot;IS932R1&lt;br/&gt;Maintain Address Book Notes&lt;br/&gt;RPGLE Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N39[&quot;IS932D1&lt;br/&gt;Maintain Address Book Notes&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N40[&quot;IS933R1&lt;br/&gt;Set Tickler Date Range&lt;br/&gt;RPGLE Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N41[&quot;IS933D1&lt;br/&gt;Set Tickler Date  Range&lt;br/&gt;DSPF&lt;br/&gt;Library: ACMECORP&quot;]
+N42[&quot;IS934C1&lt;br/&gt;Load User Profiles to Address Book&lt;br/&gt;CL Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N43[&quot;IS934P1&lt;br/&gt;Output file for DSPUSRPRF&lt;br/&gt;PF&lt;br/&gt;Library: ACMECORP&quot;]
+N44[&quot;*ALL&lt;br/&gt;FILE&quot;]
+N45[&quot;IS934R1&lt;br/&gt;Load User Profiles to Address Book&lt;br/&gt;RPGLE Pgm&lt;br/&gt;Library: ACMECORP&quot;]
+N46[&quot;*VARIABLE&lt;br/&gt;*PGM&quot;]
+class N26 fileObject
+class N6 fileObject
+class N14 fileObject
+class N37 fileObject
+class N41 fileObject
+class N23 fileObject
+class N45 program
+class N32 program
+class N25 program
+class N22 program
+class N44 fileObject
+class N31 fileObject
+class N29 fileObject
+class N19 program
+class N1 program
+class N17 fileObject
+class N9 fileObject
+class N43 fileObject
+class N21 fileObject
+class N15 fileObject
+class N34 fileObject
+class N24 program
+class N42 program
+class N5 program
+class N16 fileObject
+class N35 program
+class N20 fileObject
+class N10 fileObject
+class N40 program
+class N11 fileObject
+class N33 fileObject
+class N28 fileObject
+class N46 program
+class N12 fileObject
+class N8 fileObject
+class N3 fileObject
+class N38 program
+class N4 program
+class N13 program
+class N2 fileObject
+class N39 fileObject
+class N27 program
+class N30 program
+class N7 program
+class N18 fileObject
+class N36 program
+N1 -. &quot;Outp/Upd&quot; .-&gt; N2
+N1 -. &quot;Outp/Upd&quot; .-&gt; N3
+N1 --&gt; N4
+N1 --&gt; N5
+N5 -. &quot;Outp/Upd&quot; .-&gt; N6
+N1 --&gt; N7
+N7 -.-&gt; N8
+N7 -.-&gt; N9
+N7 -.-&gt; N10
+N7 -.-&gt; N11
+N7 -. &quot;Upd&quot; .-&gt; N12
+N7 --&gt; N13
+N13 -.-&gt; N11
+N13 -.-&gt; N10
+N13 -.-&gt; N9
+N13 -.-&gt; N8
+N13 -. &quot;Upd&quot; .-&gt; N14
+N13 -. &quot;Upd&quot; .-&gt; N15
+N13 -.-&gt; N16
+N13 -.-&gt; N17
+N13 -.-&gt; N18
+N13 --&gt; N19
+N19 -.-&gt; N17
+N19 -. &quot;Outp/Upd&quot; .-&gt; N20
+N19 -. &quot;Outp/Upd&quot; .-&gt; N21
+N19 --&gt; N22
+N22 -.-&gt; N17
+N22 -. &quot;Outp/Upd&quot; .-&gt; N20
+N22 -.-&gt; N23
+N13 --&gt; N24
+N24 -.-&gt; N17
+N24 -. &quot;Outp/Upd&quot; .-&gt; N20
+N24 --&gt; N25
+N25 -. &quot;Outp/Upd&quot; .-&gt; N20
+N25 -.-&gt; N17
+N25 -. &quot;Outp/Upd&quot; .-&gt; N26
+N25 --&gt; N22
+N13 --&gt; N27
+N27 -. &quot;Upd&quot; .-&gt; N28
+N27 -. &quot;Upd&quot; .-&gt; N29
+N13 --&gt; N30
+N30 -. &quot;Upd&quot; .-&gt; N31
+N30 -. &quot;Upd&quot; .-&gt; N29
+N13 --&gt; N32
+N32 -.-&gt; N17
+N32 -.-&gt; N16
+N32 -.-&gt; N33
+N32 -.-&gt; N8
+N32 -.-&gt; N34
+N32 --&gt; N19
+N32 --&gt; N24
+N32 --&gt; N4
+N32 --&gt; N35
+N13 --&gt; N36
+N36 -.-&gt; N17
+N36 -.-&gt; N16
+N36 -.-&gt; N8
+N36 -.-&gt; N37
+N36 --&gt; N19
+N36 --&gt; N24
+N36 --&gt; N4
+N36 --&gt; N35
+N13 --&gt; N38
+N38 -.-&gt; N17
+N38 -.-&gt; N16
+N38 -. &quot;Outp/Upd&quot; .-&gt; N12
+N38 -.-&gt; N39
+N38 --&gt; N19
+N38 --&gt; N24
+N38 --&gt; N35
+N13 --&gt; N4
+N13 --&gt; N35
+N1 --&gt; N40
+N40 -.-&gt; N17
+N40 -.-&gt; N16
+N40 -. &quot;Upd&quot; .-&gt; N15
+N40 -.-&gt; N41
+N40 --&gt; N19
+N40 --&gt; N24
+N40 --&gt; N4
+N40 --&gt; N35
+N1 --&gt; N42
+N42 -. &quot;Upd&quot; .-&gt; N8
+N42 -.-&gt; N9
+N42 -.-&gt; N10
+N42 -.-&gt; N11
+N42 -.-&gt; N12
+N42 -.-&gt; N43
+N42 -.-&gt; N44
+N42 --&gt; N45
+N45 -.-&gt; N43
+N45 -.-&gt; N11
+N45 -.-&gt; N33
+N1 --&gt; N35
+N1 --&gt; N46
+classDef program fill:#D9EAF7,stroke:#52758A,color:#222;
+classDef serviceProgram fill:#E4D5F5,stroke:#8064A2,color:#222;
+classDef fileObject fill:#F4CCCC,stroke:#A66,color:#222;
+</pre>
+</div>
+
+<div class="lists">
+  <section class="list-box">
+    <h2>Programs used (19)</h2>
+    <ul>
+      <li><strong>*VARIABLE</strong> <span class='type'>(*PGM)</span> </li>
+      <li><strong>ADDRESSR</strong> <span class='type'>(RPG Pgm)</span> Address Book System</li>
+      <li><strong>IS503R0</strong> <span class='type'>(RPGLE Pgm)</span> Display Address Book Guide</li>
+      <li><strong>IS921R3</strong> <span class='type'>(RPG Pgm)</span> Help Text Maintenance - Change Detail</li>
+      <li><strong>IS921R5</strong> <span class='type'>(RPG Pgm)</span> Help Text Maintenance - Display Detail</li>
+      <li><strong>IS921R8</strong> <span class='type'>(RPG Pgm)</span> Help Text Maintenance - Print Text</li>
+      <li><strong>IS921R9</strong> <span class='type'>(RPG Pgm)</span> Help Text Maintenance - Interactive Mode</li>
+      <li><strong>IS931C1</strong> <span class='type'>(CL Pgm)</span> Maintain Address Book</li>
+      <li><strong>IS931C6</strong> <span class='type'>(CL Pgm)</span> Send Message</li>
+      <li><strong>IS931C7</strong> <span class='type'>(CL Pgm)</span> Ask Question</li>
+      <li><strong>IS931R1</strong> <span class='type'>(RPGLE Pgm)</span> Maintain Address Book</li>
+      <li><strong>IS931R2</strong> <span class='type'>(RPGLE Pgm)</span> Maintain Address Book - Add Mode</li>
+      <li><strong>IS931R3</strong> <span class='type'>(RPGLE Pgm)</span> Maintain Address Book - Change Mode</li>
+      <li><strong>IS932R1</strong> <span class='type'>(RPGLE Pgm)</span> Maintain Address Book Notes</li>
+      <li><strong>IS933R1</strong> <span class='type'>(RPGLE Pgm)</span> Set Tickler Date Range</li>
+      <li><strong>IS934C1</strong> <span class='type'>(CL Pgm)</span> Load User Profiles to Address Book</li>
+      <li><strong>IS934R1</strong> <span class='type'>(RPGLE Pgm)</span> Load User Profiles to Address Book</li>
+      <li><strong>RMVMSGX</strong> <span class='type'>(CL Pgm)</span> Remove Message</li>
+      <li><strong>SNDMSGX</strong> <span class='type'>(CL Pgm)</span> Send Message</li>
+    </ul>
+  </section>
+  <section class="list-box">
+    <h2>Files used (27)</h2>
+    <ul>
+      <li><strong>*ALL</strong> <span class='type'>(FILE)</span> </li>
+      <li><strong>ADDRESSD</strong> <span class='type'>(DSPF)</span> Address Book System</li>
+      <li><strong>ADDRESSP</strong> <span class='type'>(PF)</span> Address Book System</li>
+      <li><strong>IS503D0</strong> <span class='type'>(DSPF)</span> Display Address Book Guide</li>
+      <li><strong>IS921D3</strong> <span class='type'>(DSPF)</span> Help Text Maintenance - Change Detail</li>
+      <li><strong>IS921D5</strong> <span class='type'>(DSPF)</span> Help Text Maintenance - Display Detail</li>
+      <li><strong>IS921P1</strong> <span class='type'>(PF)</span> Help Text Header File</li>
+      <li><strong>IS921P2</strong> <span class='type'>(PF)</span> Help Text Detail File</li>
+      <li><strong>IS931D1</strong> <span class='type'>(DSPF)</span> Maintain Address Book</li>
+      <li><strong>IS931D2</strong> <span class='type'>(DSPF)</span> Maintain Address Book - Add Mode</li>
+      <li><strong>IS931D3</strong> <span class='type'>(DSPF)</span> Maintain Address Bokk - Change Mode</li>
+      <li><strong>IS931L1</strong> <span class='type'>(LF)</span> Address Book by Company Name</li>
+      <li><strong>IS931L2</strong> <span class='type'>(LF)</span> Address Book by Last Name</li>
+      <li><strong>IS931L3</strong> <span class='type'>(LF)</span> Address Book by First Name</li>
+      <li><strong>IS931P1</strong> <span class='type'>(PF)</span> Address Book</li>
+      <li><strong>IS931P2</strong> <span class='type'>(PF)</span> Address Book Next Numbers File</li>
+      <li><strong>IS931P3</strong> <span class='type'>(PF)</span> Address Book Display Preferences</li>
+      <li><strong>IS931P6</strong> <span class='type'>(PF)</span> </li>
+      <li><strong>IS931P7</strong> <span class='type'>(PF)</span> </li>
+      <li><strong>IS932D1</strong> <span class='type'>(DSPF)</span> Maintain Address Book Notes</li>
+      <li><strong>IS932P1</strong> <span class='type'>(PF)</span> Maintain Address Book Notes</li>
+      <li><strong>IS933D1</strong> <span class='type'>(DSPF)</span> Set Tickler Date  Range</li>
+      <li><strong>IS933P1</strong> <span class='type'>(PF)</span> Tickler Date Range</li>
+      <li><strong>IS934P1</strong> <span class='type'>(PF)</span> Output file for DSPUSRPRF</li>
+      <li><strong>IS954P1</strong> <span class='type'>(PF)</span> Help Text Maint - Security File</li>
+      <li><strong>QPDSPAJB</strong> <span class='type'>(FILE)</span> </li>
+      <li><strong>QSYSPRT</strong> <span class='type'>(FILE)</span> </li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>
